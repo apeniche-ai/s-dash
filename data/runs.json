@@ -173,10 +173,12 @@
     {
       "agent": "maren-v0-launch-digest",
       "timestamp": "2026-11-28T21:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Maren V0 Launch Digest...",
-      "details": null
+      "duration_seconds": 56.6,
+      "status": "success",
+      "summary": "I didn't send a message today. It's Saturday, and nothing has changed since yesterday's check, so I only saved today's notes.",
+      "details": null,
+      "cost_usd": 0.6521838,
+      "total_tokens": 3053
     },
     {
       "agent": "passive-income-research-loop",
