@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "side-income-analysis-(overnight)",
+      "timestamp": "2026-11-29T06:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Side-Income Analysis (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-11-29T03:00:00Z",
       "duration_seconds": 28.0,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 0.3703988,
       "total_tokens": 241
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-11-14T23:00:01Z",
-      "duration_seconds": 21.4,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.5594091999999999,
-      "total_tokens": 282
     }
   ]
 }
