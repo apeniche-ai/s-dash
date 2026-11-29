@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-11-29T23:01:34Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Research Loop...",
-      "details": null
+      "duration_seconds": 20.7,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.5629428000000001,
+      "total_tokens": 371
     },
     {
       "agent": "career-market-weekly-digest",
