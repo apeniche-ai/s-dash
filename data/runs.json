@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-11-29T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 113.2,
+      "status": "success",
+      "summary": "I scanned 8 sources: Hacker News Show, Ask and front page, Lobsters, the Rails forum, and the Anthropic, OpenAI and Google changelogs. All 5 possible ideas failed the filter, so I wrote no findings. T",
+      "details": null,
+      "cost_usd": 1.0699504,
+      "total_tokens": 5346
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
