@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-11-29T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "side-income-delivery-(morning)",
       "timestamp": "2026-11-29T14:00:01Z",
       "duration_seconds": 21.6,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 0.5650402000000001,
       "total_tokens": 475
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-11-15T08:00:01Z",
-      "duration_seconds": 127.8,
-      "status": "success",
-      "summary": "I scanned 6 sources: Hacker News (Show HN, Ask HN and the front page), Lobsters, and the Anthropic, OpenAI and Google changelogs, which count as one source. All 5 ideas failed the filter, so I wrote n",
-      "details": null,
-      "cost_usd": 1.1106846,
-      "total_tokens": 7318
     }
   ]
 }
