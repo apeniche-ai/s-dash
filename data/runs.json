@@ -173,10 +173,12 @@
     {
       "agent": "career-market-weekly-digest",
       "timestamp": "2026-11-29T23:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Career Market Weekly Digest...",
-      "details": null
+      "duration_seconds": 94.0,
+      "status": "success",
+      "summary": "I sent this week's career digest to Amaury on Telegram in the assistant channel. Telegram confirmed delivery.",
+      "details": null,
+      "cost_usd": 1.1673866,
+      "total_tokens": 5962
     },
     {
       "agent": "maren-v0-launch-digest",
