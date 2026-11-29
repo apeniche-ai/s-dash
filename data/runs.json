@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "career-market-weekly-digest",
+      "timestamp": "2026-11-29T23:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Career Market Weekly Digest...",
+      "details": null
+    },
+    {
       "agent": "maren-v0-launch-digest",
       "timestamp": "2026-11-29T21:00:00Z",
       "duration_seconds": 57.3,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 0.5658580000000001,
       "total_tokens": 545
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-11-15T14:30:01Z",
-      "duration_seconds": 20.4,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.37259380000000003,
-      "total_tokens": 340
     }
   ]
 }
