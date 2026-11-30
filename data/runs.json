@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-11-30T17:15:01Z",
+      "duration_seconds": 1.0,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T17:00:01Z",
       "duration_seconds": 369.8,
@@ -4841,16 +4849,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-16T18:00:02Z",
-      "duration_seconds": 289.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5011 [6607] {EXAM} Accounts billing page in the admin → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.746863,
-      "total_tokens": 10627
     }
   ]
 }
