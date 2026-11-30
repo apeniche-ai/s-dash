@@ -173,10 +173,12 @@
     {
       "agent": "slack-watch",
       "timestamp": "2026-11-30T20:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Slack Watch...",
-      "details": null
+      "duration_seconds": 46.1,
+      "status": "success",
+      "summary": "alarmed 1 item: 🔴 DM from a dev teammate. The wildcard SSL certificate for *.blog.targettestprep.com expires in a few days. They asked when you can talk, or whether they can get a free Cloudflare one",
+      "details": null,
+      "cost_usd": 0.3096822,
+      "total_tokens": 1399
     },
     {
       "agent": "admissions-pr-reviewer",
