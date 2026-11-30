@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T19:00:24Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 277.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5074 [TTPAI-438] Fix the AI Dashboard counting a running third Score Analyzer try as failed → Approved + Browser QA Skipped (local Rails env blocked)",
+      "details": null,
+      "cost_usd": 1.236659,
+      "total_tokens": 7399
     },
     {
       "agent": "passive-income-research-loop",
