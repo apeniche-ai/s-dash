@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "weekly-coaching-digest",
+      "timestamp": "2026-11-30T01:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Weekly Coaching Digest...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-11-29T23:01:34Z",
       "duration_seconds": 20.7,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 1.2349839999999996,
       "total_tokens": 7287
-    },
-    {
-      "agent": "maren-v0-launch-digest",
-      "timestamp": "2026-11-15T21:00:00Z",
-      "duration_seconds": 59.9,
-      "status": "success",
-      "summary": "I didn't message Amaury today. It's Sunday, and nothing on Maren V0 has changed since yesterday.",
-      "details": null,
-      "cost_usd": 0.6542638000000001,
-      "total_tokens": 3170
     }
   ]
 }
