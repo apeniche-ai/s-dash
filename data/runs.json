@@ -173,10 +173,12 @@
     {
       "agent": "weekly-coaching-digest",
       "timestamp": "2026-11-30T01:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly Coaching Digest...",
-      "details": null
+      "duration_seconds": 48.7,
+      "status": "success",
+      "summary": "I didn't send Amaury a digest this week (Nov 22–29), because there was nothing coaching-related to reflect back. His only message this week was on Friday, about PR #4929, and that's work. The rule is ",
+      "details": null,
+      "cost_usd": 0.6264776,
+      "total_tokens": 1604
     },
     {
       "agent": "passive-income-research-loop",
