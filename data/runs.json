@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T20:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 183.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5076 [TTPAI-454] Counts the cost of reading a student's upload as chatbot cost → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.1601438000000002,
+      "total_tokens": 5761
     },
     {
       "agent": "pr-reviewer",
