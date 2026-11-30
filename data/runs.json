@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T20:30:49Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 329.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5082 [6670] Send purchase links of plans that are not for sale to the plans page, and mark those plans in the admin → Changes Requested (free-trial links without a matching active Bil",
+      "details": null,
+      "cost_usd": 1.4233141999999999,
+      "total_tokens": 10840
     },
     {
       "agent": "slack-watch",
