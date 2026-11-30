@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T18:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 292.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5073 [TTPAI-437] Fix the AI Dashboard counting tutoring prep calls as AI use → Approved + Browser QA Skipped (local Rails env blocked)",
+      "details": null,
+      "cost_usd": 1.3414884000000005,
+      "total_tokens": 7092
     },
     {
       "agent": "pr-reviewer",
