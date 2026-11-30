@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T14:33:46Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 280.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4883 [TTPAI-242][6292] Consolidates exercise bank and tabbed new example → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.3822804,
+      "total_tokens": 9055
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
