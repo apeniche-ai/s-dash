@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 369.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5071 [6662] Give referrers their two free weeks from BillingCore when Recurly is turned off → Changes Requested (Recurly LiveTeach student whose OnDemand course outlasts the class get",
+      "details": null,
+      "cost_usd": 1.7608446,
+      "total_tokens": 16699
     },
     {
       "agent": "pr-reviewer",
