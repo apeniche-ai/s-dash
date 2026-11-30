@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-11-30T03:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-11-30T02:30:00Z",
       "duration_seconds": 12.6,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 0.9837085999999999,
       "total_tokens": 8017
-    },
-    {
-      "agent": "weekly-coaching-digest",
-      "timestamp": "2026-11-16T01:30:01Z",
-      "duration_seconds": 61.7,
-      "status": "success",
-      "summary": "I didn't send Amaury a coaching digest this week (Nov 9–15). There was nothing from him to reflect back.",
-      "details": null,
-      "cost_usd": 0.6728344,
-      "total_tokens": 2029
     }
   ]
 }
