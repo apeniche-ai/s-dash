@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 305.5,
+      "status": "success",
+      "summary": "Reviewed 1 PR: #4883 [TTPAI-242][6292] Consolidates exercise bank and tabbed new example → Changes Requested (a bare \"<\" before a variable that is also an HTML tag name, like \"0<p and p<1\", still cuts",
+      "details": null,
+      "cost_usd": 2.1111621999999994,
+      "total_tokens": 16955
     },
     {
       "agent": "passive-income-discovery-scan",
