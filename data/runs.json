@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T16:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 372.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5064 [TTPAI-450] Refuse Support KB saves from a page opened before the answer changed → Approved + Browser QA Skipped (missing local gems — needs bundle install)",
+      "details": null,
+      "cost_usd": 1.8016116000000004,
+      "total_tokens": 13303
     },
     {
       "agent": "pr-reviewer",
