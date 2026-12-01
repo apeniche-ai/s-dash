@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T12:30:25Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 260.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5085 [TTPAI-455] Logs a chat turn that sends an unread upload again as a turn with an attachment → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.1805914000000002,
+      "total_tokens": 5792
     },
     {
       "agent": "daily-todo-digest",
