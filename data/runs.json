@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-01T14:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-01T13:30:27Z",
       "duration_seconds": 138.1,
       "status": "success",
@@ -4861,14 +4869,6 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-11-17T15:00:02Z",
-      "duration_seconds": 1.4,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-17T14:30:23Z",
       "duration_seconds": 1.4,
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
