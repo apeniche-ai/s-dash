@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T17:30:29Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 166.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5086 [TTPAI-462] Fix admin Settings losing 11 text fields on save → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.3238562,
+      "total_tokens": 6816
     },
     {
       "agent": "slack-watch",
