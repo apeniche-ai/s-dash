@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T18:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 308.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416/419] Admin AI Dashboard: Cost & Quality Tabs → Approved + Browser QA Skipped (local Rails env needs bundle install)",
+      "details": null,
+      "cost_usd": 1.6848532000000003,
+      "total_tokens": 10533
     },
     {
       "agent": "pr-reviewer",
