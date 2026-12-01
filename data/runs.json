@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T19:00:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 186.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5088 [6671] Stop saved cards from saving on load and match duplicates on removed cards → Approved + Browser QA Skipped (local Rails env needs bundle install)",
+      "details": null,
+      "cost_usd": 1.5098824000000004,
+      "total_tokens": 9742
     },
     {
       "agent": "passive-income-research-loop",
