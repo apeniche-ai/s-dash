@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T13:01:39Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 335.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5086 [TTPAI-462] Fix admin Settings losing 11 text fields on save → Changes Requested (time_per_question is cached per process, so a saved value only takes effect on restart) + Browse",
+      "details": null,
+      "cost_usd": 1.5677546,
+      "total_tokens": 11324
     },
     {
       "agent": "pr-follow-up-check",
