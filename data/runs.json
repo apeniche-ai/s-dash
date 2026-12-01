@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T12:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 221.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5084 [TTPAI-440] Fix a retried chart question rejected as a slot collision → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.2160078,
+      "total_tokens": 6269
     },
     {
       "agent": "pr-reviewer",
