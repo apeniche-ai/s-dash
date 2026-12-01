@@ -173,10 +173,12 @@
     {
       "agent": "maren-v0-launch-digest",
       "timestamp": "2026-12-01T21:06:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Maren V0 Launch Digest...",
-      "details": null
+      "duration_seconds": 104.4,
+      "status": "success",
+      "summary": "I sent today's Maren update to Amaury's assistant channel, and Telegram confirmed it went through. Today's log is saved too.",
+      "details": null,
+      "cost_usd": 0.8050149999999999,
+      "total_tokens": 5119
     },
     {
       "agent": "pr-reviewer",
