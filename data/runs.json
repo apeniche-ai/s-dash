@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-01T17:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-01T17:15:01Z",
       "duration_seconds": 1.1,
@@ -4873,14 +4881,6 @@
       "details": null,
       "cost_usd": 0.5537226,
       "total_tokens": 283
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-17T18:30:01Z",
-      "duration_seconds": 1.1,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
