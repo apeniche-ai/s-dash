@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-01T20:15:01Z",
+      "duration_seconds": 0.9,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T20:00:02Z",
       "duration_seconds": 1.2,
@@ -4877,16 +4885,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "maren-v0-launch-digest",
-      "timestamp": "2026-11-17T21:00:01Z",
-      "duration_seconds": 150.9,
-      "status": "success",
-      "summary": "I sent today's Maren V0 digest to the assistant channel, and it was delivered. I also saved today's log.",
-      "details": null,
-      "cost_usd": 0.8290588,
-      "total_tokens": 5240
     }
   ]
 }
