@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-follow-up-check",
+      "timestamp": "2026-12-01T13:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Follow-up Check...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T12:30:25Z",
       "duration_seconds": 260.2,
@@ -4861,16 +4869,6 @@
       "details": null,
       "cost_usd": 2.675671199999999,
       "total_tokens": 21265
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-17T13:30:26Z",
-      "duration_seconds": 326.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416] Admin AI Dashboard: the page, the menu item, and the Cost tab → Changes Requested (new ai_sessions query has no supporting index; PR description still empty) + Browse",
-      "details": null,
-      "cost_usd": 2.4602748,
-      "total_tokens": 19059
     }
   ]
 }
