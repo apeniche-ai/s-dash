@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 167.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5083 [6672] Fix the study plan spec that fails at random on CI → Approved + Browser QA Skipped (spec-only)",
+      "details": null,
+      "cost_usd": 1.2584541999999999,
+      "total_tokens": 6980
     },
     {
       "agent": "pr-reviewer",
