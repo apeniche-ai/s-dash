@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-01T15:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 328.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5090 [6659] Mark the payment methods moved from Recurly for BillingCore 0.58.0 → Changes Requested (own new spec fails until the Gemfile is bumped to BillingCore v0.58.0; schema.rb li",
+      "details": null,
+      "cost_usd": 1.3877578,
+      "total_tokens": 9362
     },
     {
       "agent": "pr-reviewer",
