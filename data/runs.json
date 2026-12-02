@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T18:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 291.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5097 [6677] Limit the Bootcamp permission to Bootcamp class pages → Approved + Browser QA Skipped (env: missing gems)",
+      "details": null,
+      "cost_usd": 1.4906470000000005,
+      "total_tokens": 10403
     },
     {
       "agent": "pr-reviewer",
