@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T18:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 194.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5095 [6673] Show in admin whether a saved card is credit, debit or prepaid → Approved + Browser QA Skipped (env: missing gems)",
+      "details": null,
+      "cost_usd": 1.5603939999999998,
+      "total_tokens": 9926
     },
     {
       "agent": "pr-reviewer",
