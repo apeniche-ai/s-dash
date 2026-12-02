@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 182.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5033 [TTPAI-410] Take reported questions out of practice → Approved + Browser QA Skipped (local Rails bundle needs `bundle install`)",
+      "details": null,
+      "cost_usd": 1.3464022000000004,
+      "total_tokens": 7758
     },
     {
       "agent": "pr-reviewer",
