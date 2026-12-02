@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T12:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 290.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5086 [TTPAI-462] Fix admin Settings losing 11 text fields on save → Approved + Browser QA Skipped (local Rails env missing gems)",
+      "details": null,
+      "cost_usd": 1.5040033999999998,
+      "total_tokens": 9928
     },
     {
       "agent": "pr-reviewer",
