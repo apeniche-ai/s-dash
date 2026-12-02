@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T15:30:17Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 316.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5033 [TTPAI-410] Take reported questions out of practice → Approved + Browser QA Skipped (local bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.4737796,
+      "total_tokens": 8863
     },
     {
       "agent": "pr-reviewer",
