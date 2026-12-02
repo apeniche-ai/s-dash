@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-02T11:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-02T11:00:24Z",
       "duration_seconds": 351.9,
       "status": "success",
@@ -4875,16 +4883,6 @@
       "details": null,
       "cost_usd": 0.8385882000000001,
       "total_tokens": 3112
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-18T12:30:19Z",
-      "duration_seconds": 211.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5030 [TTPAI-421] Fix onboarding skip and Begin failing silently → Approved + Browser QA Skipped (env: local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.1668543999999998,
-      "total_tokens": 6188
     }
   ]
 }
