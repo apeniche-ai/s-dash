@@ -173,10 +173,12 @@
     {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-02T02:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Goal Progress Reconciliation...",
-      "details": null
+      "duration_seconds": 12.1,
+      "status": "success",
+      "summary": "I ran tonight's goal check (Tuesday, Dec 1, 9:30 PM). No goal tasks changed, so I didn't send Amaury a Telegram message.",
+      "details": null,
+      "cost_usd": 0.3690162,
+      "total_tokens": 239
     },
     {
       "agent": "slack-watch",
