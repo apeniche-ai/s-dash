@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T13:01:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 303.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5039 [TTPAI-424] Check the teaching in verbal solutions → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.6594635999999996,
+      "total_tokens": 9922
     },
     {
       "agent": "pr-follow-up-check",
