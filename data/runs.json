@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T12:30:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 257.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5091 [TTPAI-474] Fix a chart question staying hidden after an import retry → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.1504427999999998,
+      "total_tokens": 5159
     },
     {
       "agent": "daily-todo-digest",
