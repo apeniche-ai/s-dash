@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-02T17:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 344.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5096 [6668] Run billing jobs first and alert when the job queue backs up → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.613811,
+      "total_tokens": 13256
     },
     {
       "agent": "pr-reviewer",
