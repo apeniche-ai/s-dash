@@ -173,10 +173,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-02T13:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 80.0,
+      "status": "success",
+      "summary": "Nothing sent today. The list of stuck PRs is exactly the same as the one that went to the pr-reviews channel yesterday, and Amaury's rules say not to re-send a list that hasn't changed.",
+      "details": null,
+      "cost_usd": 0.6662575999999999,
+      "total_tokens": 2008
     },
     {
       "agent": "pr-reviewer",
