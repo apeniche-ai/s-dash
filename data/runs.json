@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-02T10:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-02T08:00:01Z",
       "duration_seconds": 99.6,
@@ -4875,16 +4883,6 @@
       "details": null,
       "cost_usd": 1.9200637999999999,
       "total_tokens": 13824
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-18T11:00:23Z",
-      "duration_seconds": 411.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5025 [TTPAI-419] Admin AI Dashboard: the Quality tab → Approved + Browser QA Skipped (local Rails setup still missing gems)",
-      "details": null,
-      "cost_usd": 2.7969706,
-      "total_tokens": 20209
     }
   ]
 }
