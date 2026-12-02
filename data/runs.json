@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-02T14:00:02Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-02T13:30:30Z",
       "duration_seconds": 224.3,
       "status": "success",
@@ -4883,16 +4891,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-18T14:30:24Z",
-      "duration_seconds": 240.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5025 [TTPAI-419] Admin AI Dashboard: the Quality tab → Approved + Browser QA Skipped (local Rails bundle missing gems) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.2515632,
-      "total_tokens": 7723
     }
   ]
 }
