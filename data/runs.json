@@ -173,10 +173,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-03T12:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 21.2,
+      "status": "success",
+      "summary": "I sent today's digest to the assistant channel, and Telegram confirmed it went out.",
+      "details": null,
+      "cost_usd": 0.2962812,
+      "total_tokens": 979
     },
     {
       "agent": "pr-reviewer",
