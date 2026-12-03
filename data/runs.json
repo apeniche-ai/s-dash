@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T19:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 177.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Approved + Browser QA Skipped (AI-generated output, can't reproduce on demand)",
+      "details": null,
+      "cost_usd": 1.415676,
+      "total_tokens": 10959
     },
     {
       "agent": "pr-reviewer",
