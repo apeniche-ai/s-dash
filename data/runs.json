@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T22:00:10Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 274.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5110 [6682] Update lessons for Pearson VUE water bottle rules → Approved + Browser QA Skipped (local Rails env missing gems)",
+      "details": null,
+      "cost_usd": 1.1388846,
+      "total_tokens": 6680
     },
     {
       "agent": "pr-reviewer",
