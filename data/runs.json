@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-03T14:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-03T14:15:02Z",
       "duration_seconds": 0.9,
@@ -4903,16 +4911,6 @@
       "details": null,
       "cost_usd": 1.5311284,
       "total_tokens": 8229
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-19T15:30:01Z",
-      "duration_seconds": 297.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5036 [6621] Swap GRE and SAT Step 1 illustration topic → Approved + Browser QA Skipped (local gems missing, needs bundle install; local app runs as GMAT only)",
-      "details": null,
-      "cost_usd": 1.4137336,
-      "total_tokens": 8674
     }
   ]
 }
