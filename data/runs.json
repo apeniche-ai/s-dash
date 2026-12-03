@@ -173,10 +173,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-03T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 61.4,
+      "status": "success",
+      "summary": "silent: no checks were due tonight and nothing new was found, so nothing is queued for the morning. The next scheduled check is the Forward job board on Dec 8.",
+      "details": null,
+      "cost_usd": 0.9103112,
+      "total_tokens": 2262
     },
     {
       "agent": "passive-income-research-loop",
