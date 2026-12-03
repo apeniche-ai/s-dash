@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-03T22:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-03T22:00:10Z",
       "duration_seconds": 274.4,
       "status": "success",
@@ -4925,16 +4933,6 @@
       "details": null,
       "cost_usd": 0.555718,
       "total_tokens": 248
-    },
-    {
-      "agent": "goal-progress-reconciliation",
-      "timestamp": "2026-11-20T02:30:01Z",
-      "duration_seconds": 12.8,
-      "status": "success",
-      "summary": "I ran tonight's goal check (Thursday, Nov 19, 9:30 PM). No goal tasks changed, so I didn't send Amaury a message.",
-      "details": null,
-      "cost_usd": 0.3704864,
-      "total_tokens": 259
     }
   ]
 }
