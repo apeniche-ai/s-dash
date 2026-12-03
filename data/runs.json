@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T16:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 172.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5108 [6680] Let tutors adjust session duration within 48 hours → Approved + Browser QA Skipped (bundle not installed)",
+      "details": null,
+      "cost_usd": 1.2713466,
+      "total_tokens": 6378
     },
     {
       "agent": "pr-reviewer",
