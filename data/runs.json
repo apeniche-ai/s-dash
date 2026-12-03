@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T14:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 347.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5090 [6659] Mark the payment methods moved from Recurly for BillingCore 0.58.0 → Changes Requested (still pins BillingCore v0.57.0, so 3 of its own specs fail and the schema columns w",
+      "details": null,
+      "cost_usd": 1.7437927999999998,
+      "total_tokens": 11129
     },
     {
       "agent": "admissions-pr-reviewer",
