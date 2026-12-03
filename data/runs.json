@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-03T14:15:02Z",
+      "duration_seconds": 0.9,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T14:00:01Z",
       "duration_seconds": 277.1,
@@ -4905,16 +4913,6 @@
       "details": null,
       "cost_usd": 1.4137336,
       "total_tokens": 8674
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-19T15:00:02Z",
-      "duration_seconds": 274.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5035 [TTP-6622] Replace the new example loader → Approved + Browser QA Skipped (local gems missing, needs bundle install)",
-      "details": null,
-      "cost_usd": 1.5902876,
-      "total_tokens": 10029
     }
   ]
 }
