@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T15:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 184.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5090 [6659] Mark the payment methods moved from Recurly for BillingCore 0.58.0 → Approved + Browser QA Skipped (bundle not installed)",
+      "details": null,
+      "cost_usd": 1.4154078000000005,
+      "total_tokens": 8915
     },
     {
       "agent": "pr-reviewer",
