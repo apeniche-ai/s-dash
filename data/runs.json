@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T13:01:39Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 256.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5104 [TTPAI-477] Fix the Cost tab counting the chat content check file read under Without attachments → Approved + Browser QA Skipped (local bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.2589414,
+      "total_tokens": 7180
     },
     {
       "agent": "pr-follow-up-check",
