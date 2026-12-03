@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-03T17:30:27Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 190.1,
+      "status": "success",
+      "summary": "No PRs to review — 64 open, all skipped (labeled/draft)",
+      "details": null,
+      "cost_usd": 0.927506,
+      "total_tokens": 2609
     },
     {
       "agent": "slack-watch",
