@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-03T21:03:05Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "maren-v0-launch-digest",
       "timestamp": "2026-12-03T21:00:00Z",
       "duration_seconds": 183.1,
@@ -4925,14 +4933,6 @@
       "details": null,
       "cost_usd": 0.5592816,
       "total_tokens": 427
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-19T22:30:01Z",
-      "duration_seconds": 1.2,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
