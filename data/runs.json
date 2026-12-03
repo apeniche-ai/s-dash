@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-03T17:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-03T17:15:02Z",
       "duration_seconds": 1.2,
@@ -4911,16 +4919,6 @@
       "details": null,
       "cost_usd": 0.5593594000000001,
       "total_tokens": 419
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-19T18:30:02Z",
-      "duration_seconds": 131.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5035 [TTP-6622] Replace the new example loader → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.2951957999999997,
-      "total_tokens": 5903
     }
   ]
 }
