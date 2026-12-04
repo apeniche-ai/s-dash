@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-follow-up-check",
+      "timestamp": "2026-12-04T13:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Follow-up Check...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T12:30:24Z",
       "duration_seconds": 424.7,
@@ -4927,14 +4935,6 @@
       "details": null,
       "cost_usd": 1.2483056,
       "total_tokens": 6889
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-20T13:30:25Z",
-      "duration_seconds": 1.4,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
