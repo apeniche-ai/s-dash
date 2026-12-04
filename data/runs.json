@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 242.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5111 [6681] Add Affirm as a payment option at checkout → Changes Requested (switching from the Affirm tab back to the saved card charges that card in Affirm mode, leaving the subscrip",
+      "details": null,
+      "cost_usd": 2.2541642,
+      "total_tokens": 14438
     },
     {
       "agent": "pr-reviewer",
