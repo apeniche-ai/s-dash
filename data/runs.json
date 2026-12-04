@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-04T17:30:28Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-04T17:30:01Z",
       "duration_seconds": 26.8,
@@ -4933,16 +4941,6 @@
       "details": null,
       "cost_usd": 1.6104668,
       "total_tokens": 10250
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-11-20T19:00:01Z",
-      "duration_seconds": 23.9,
-      "status": "success",
-      "summary": "The five \"new candidates\" are just the nightly scan reports for Nov 16–20, and every one of them wrote zero findings. The state memory is healthy (4 days old), and both MentalTune threads are still wa",
-      "details": null,
-      "cost_usd": 0.5610046000000001,
-      "total_tokens": 350
     }
   ]
 }
