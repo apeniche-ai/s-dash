@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T13:01:19Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 300.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5116 [TTPAI-473] Stop table cells marked \"nowrap\" from showing their raw HTML in the question text the AI reads → Changes Requested (the new boolean-attribute regex reads \"n<a multipl",
+      "details": null,
+      "cost_usd": 1.4560936000000002,
+      "total_tokens": 10879
     },
     {
       "agent": "pr-follow-up-check",
