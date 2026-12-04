@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T16:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 286.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5111 [6681] Add Affirm as a payment option at checkout → Approved + Browser QA Skipped (local app can't start: gems missing)",
+      "details": null,
+      "cost_usd": 1.52742,
+      "total_tokens": 7986
     },
     {
       "agent": "pr-reviewer",
