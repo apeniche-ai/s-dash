@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-04T11:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T10:30:02Z",
       "duration_seconds": 242.6,
@@ -4925,16 +4933,6 @@
       "details": null,
       "cost_usd": 1.8785483999999997,
       "total_tokens": 12815
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-20T11:31:17Z",
-      "duration_seconds": 360.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5037 [6624] Some billing plans renew or end differently than they did in Recurly → Changes Requested (data migration drops the unpaid payments on live OnDemand monthly subscriptions) ",
-      "details": null,
-      "cost_usd": 1.9599932000000002,
-      "total_tokens": 18094
     }
   ]
 }
