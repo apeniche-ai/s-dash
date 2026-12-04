@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-04T10:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-04T10:00:02Z",
       "duration_seconds": 310.9,
       "status": "success",
@@ -4925,16 +4933,6 @@
       "details": null,
       "cost_usd": 1.9599932000000002,
       "total_tokens": 18094
-    },
-    {
-      "agent": "performance-check-in-(fri)",
-      "timestamp": "2026-11-20T11:30:01Z",
-      "duration_seconds": 75.1,
-      "status": "success",
-      "summary": "I sent Amaury his Friday coaching note in the Coaching channel, and Telegram confirmed it was delivered.",
-      "details": null,
-      "cost_usd": 0.8784636,
-      "total_tokens": 3819
     }
   ]
 }
