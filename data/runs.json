@@ -173,10 +173,12 @@
     {
       "agent": "performance-check-in-(fri)",
       "timestamp": "2026-12-04T11:35:57Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Performance Check-in (Fri)...",
-      "details": null
+      "duration_seconds": 69.1,
+      "status": "success",
+      "summary": "I sent this Friday's coaching note to the Coaching channel, and Telegram confirmed it was delivered.",
+      "details": null,
+      "cost_usd": 0.8318637999999999,
+      "total_tokens": 3634
     },
     {
       "agent": "pr-reviewer",
