@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-04T11:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-04T11:00:22Z",
       "duration_seconds": 163.5,
       "status": "success",
@@ -4925,16 +4933,6 @@
       "details": null,
       "cost_usd": 1.577693,
       "total_tokens": 10900
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-11-20T12:30:01Z",
-      "duration_seconds": 19.9,
-      "status": "success",
-      "summary": "I didn't send a digest today. The open list is unchanged from yesterday: three MentalTune items, all waiting on you, and none I can do myself.",
-      "details": null,
-      "cost_usd": 0.288391,
-      "total_tokens": 1067
     }
   ]
 }
