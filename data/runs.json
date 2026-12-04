@@ -172,6 +172,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-04T15:00:01Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-04T14:30:26Z",
       "duration_seconds": 286.9,
       "status": "success",
@@ -4935,16 +4943,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-20T16:30:04Z",
-      "duration_seconds": 273.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5043 [6645] Keep declined charge-first renewals on the Recurly migration page → Approved + Browser QA Skipped (local Rails gems missing)",
-      "details": null,
-      "cost_usd": 1.5207084000000002,
-      "total_tokens": 8415
     }
   ]
 }
