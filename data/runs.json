@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T13:30:25Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 217.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5116 [TTPAI-473] Stop table cells marked \"nowrap\" from showing their raw HTML in the question text the AI reads → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.1091507999999999,
+      "total_tokens": 4955
     },
     {
       "agent": "slack-watch",
