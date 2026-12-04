@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T11:00:22Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 163.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5112 [TTPAI-467] Fix one broken KB answer change stopping deploys → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.418125,
+      "total_tokens": 8535
     },
     {
       "agent": "passive-income-research-loop",
