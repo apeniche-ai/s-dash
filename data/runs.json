@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T12:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 299.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5114 [TTPAI-468] Keep a skip saved while the video job runs → Changes Requested (archive_assets! reload makes the skip guard overwrite a mid-run skip on words with a clip) + Browser Q",
+      "details": null,
+      "cost_usd": 1.439367,
+      "total_tokens": 11406
     },
     {
       "agent": "performance-check-in-(fri)",
