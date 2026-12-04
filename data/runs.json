@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 274.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5114 [TTPAI-468] Keep a skip saved while the video job runs → Changes Requested (refresh_text! second pass overwrites a skip saved during the first pass) + Browser QA Skipped (backend",
+      "details": null,
+      "cost_usd": 1.3973159999999998,
+      "total_tokens": 10227
     },
     {
       "agent": "pr-reviewer",
