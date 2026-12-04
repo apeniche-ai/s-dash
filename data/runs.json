@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-04T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 102.7,
+      "status": "success",
+      "summary": "I scanned 9 sources and nothing passed the filter, so I wrote no findings. The sources were Hacker News (Show HN, Ask HN and the front page), Lobsters, Ruby Weekly #829, Postgres Weekly, and the Anthr",
+      "details": null,
+      "cost_usd": 0.9872944,
+      "total_tokens": 5340
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
