@@ -171,6 +171,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-04T12:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T12:00:02Z",
       "duration_seconds": 299.1,
@@ -4925,16 +4933,6 @@
       "details": null,
       "cost_usd": 0.2422352,
       "total_tokens": 206
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-20T13:01:23Z",
-      "duration_seconds": 219.5,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5037 [6624] Some billing plans renew or end differently than they did in Recurly → Approved + Browser QA Skipped (local env blocked)",
-      "details": null,
-      "cost_usd": 1.3009947999999996,
-      "total_tokens": 6364
     }
   ]
 }
