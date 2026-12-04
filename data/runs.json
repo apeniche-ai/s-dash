@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-04T12:30:24Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 424.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5115 [TTPAI-478] Link each key formula to the lessons that teach or use it, and keeps the links current → Approved + Browser QA Skipped (no screen in ticket, local env missing gems)",
+      "details": null,
+      "cost_usd": 2.1939760000000006,
+      "total_tokens": 21005
     },
     {
       "agent": "daily-todo-digest",
