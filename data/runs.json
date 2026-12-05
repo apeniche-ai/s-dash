@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-05T08:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-05T07:00:01Z",
       "duration_seconds": 52.1,
@@ -4917,16 +4925,6 @@
       "details": null,
       "cost_usd": 0.407616,
       "total_tokens": 2861
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-11-21T14:30:01Z",
-      "duration_seconds": 28.8,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.5269962,
-      "total_tokens": 633
     }
   ]
 }
