@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-05T03:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-05T02:30:01Z",
       "duration_seconds": 13.2,
@@ -4917,16 +4925,6 @@
       "details": null,
       "cost_usd": 0.5600776,
       "total_tokens": 291
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-11-21T08:00:01Z",
-      "duration_seconds": 125.6,
-      "status": "success",
-      "summary": "I checked 10 sources and 9 worked. Six possible ideas came up and none passed the filter, so I wrote no findings. The closest was Rails developers having trouble testing Hotwire pages, but two free to",
-      "details": null,
-      "cost_usd": 1.3158623999999997,
-      "total_tokens": 6144
     }
   ]
 }
