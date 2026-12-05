@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "system-health-audit",
+      "timestamp": "2026-12-05T15:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running System Health Audit...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-05T14:30:29Z",
       "duration_seconds": 26.3,
@@ -4917,16 +4925,6 @@
       "details": null,
       "cost_usd": 0.5603098000000001,
       "total_tokens": 294
-    },
-    {
-      "agent": "maren-v0-launch-digest",
-      "timestamp": "2026-11-21T21:00:01Z",
-      "duration_seconds": 65.4,
-      "status": "success",
-      "summary": "I didn't send a digest today. It's Saturday, and nothing changed that matters for the launch. I saved today's log.",
-      "details": null,
-      "cost_usd": 0.6935714,
-      "total_tokens": 3490
     }
   ]
 }
