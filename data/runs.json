@@ -24,14 +24,6 @@
       "schedule": "0 2 * * *",
       "description": "9 AM and 3 PM daily — rotate one research avenue (AI-work listings, fractional market, exec-search/board, LatAm ecosystem, events/deadlines, bet re-verification), verify adversarially, surface only findings that pass the full evidence bar. Silent runs are the norm."
     },
-    "maren-v0-launch-digest": {
-      "id": "01KZVABGJJ7YW2W9B57BTC00MN",
-      "name": "Maren V0 Launch Digest",
-      "agent": "maren-launch",
-      "status": "enabled",
-      "schedule": "0 16 * * *",
-      "description": "Daily 4:00 PM Bogotá (5 PM ET) — Maren V0 launch status to the assistant channel: done count vs required pace, PRs waiting on Amaury's merge, stuck tickets, Jira↔GitHub mismatches. Temporary job; retire after Maren V0 ships."
-    },
     "side-income-analysis-(overnight)": {
       "id": "01KZ6RWA5HZ1T8SHMXR7P0JSW4",
       "name": "Side-Income Analysis (overnight)",
@@ -46,7 +38,7 @@
       "agent": "passive-income-scout",
       "status": "enabled",
       "schedule": "0 3 * * *",
-      "description": "Daily 3 AM — silent outside-signal scanner. Writes 0-3 filtered candidates to memory for the passive-income loop to consume. Never notifies Amaury directly."
+      "description": "Daily 3 AM research for new passive-income opportunities. At most one idea a day reaches Amaury as a no-decision brainstorm (held until 8:15 AM Bogotá); every sent idea is logged so nothing repeats. Separate from MentalTune."
     },
     "career-market-weekly-digest": {
       "id": "01KRMBP8QF66A23BMMNE23XDE1",
@@ -61,16 +53,16 @@
       "name": "Weekly VP Performance Edge",
       "agent": "vp-edge-scout",
       "status": "enabled",
-      "schedule": "0 7 * * 1",
-      "description": "Mondays 7 AM — one tactical VPE tip before weekly goal review."
+      "schedule": "30 8 * * 1",
+      "description": "Mondays 8:30 AM Bogotá — one VPE skill brief: what the market values now, evidence across industries, and a first step."
     },
     "daily-todo-digest": {
       "id": "01KQSZ07KRF02Y1WK0055S5NJB",
       "name": "Daily Todo Digest",
       "agent": "assistant",
       "status": "enabled",
-      "schedule": "30 7 * * 1-5",
-      "description": "Personal-assistant morning digest: surface today's todos + execute the doable subset"
+      "schedule": "15 8 * * 1-5",
+      "description": "Personal-assistant morning digest: surface today's todos + execute the doable subset. Silent when nothing changed."
     },
     "slack-watch": {
       "id": "01KQB12KYEDT04HRBWMF0R6A7T",
@@ -149,7 +141,7 @@
       "name": "Weekly Team Shipping Report",
       "agent": "team-intel",
       "status": "enabled",
-      "schedule": "45 7 * * 1",
+      "schedule": "15 8 * * 1",
       "description": "Monday morning team shipping & velocity report with size-weighted stats, WIP visibility, and review activity"
     },
     "performance-check-in-(fri)": {
@@ -157,7 +149,7 @@
       "name": "Performance Check-in (Fri)",
       "agent": "performance-coach",
       "status": "enabled",
-      "schedule": "30 6 * * 5",
+      "schedule": "15 8 * * 5",
       "description": "Morning interactive coaching session — questions, exercises, and pattern tracking"
     },
     "weekly-goal-review": {
