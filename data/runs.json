@@ -165,10 +165,12 @@
     {
       "agent": "system-health-audit",
       "timestamp": "2026-12-05T15:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running System Health Audit...",
-      "details": null
+      "duration_seconds": 33.1,
+      "status": "success",
+      "summary": "The audit found nothing new that is broken or degraded. I created no suggestions and sent no Telegram message. The overall score is 9/10, the same as last week.",
+      "details": null,
+      "cost_usd": 0.40594040000000003,
+      "total_tokens": 2583
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
