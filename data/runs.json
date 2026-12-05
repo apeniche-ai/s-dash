@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-research-(overnight)",
+      "timestamp": "2026-12-05T07:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Research (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-05T03:00:01Z",
       "duration_seconds": 21.5,
@@ -4917,16 +4925,6 @@
       "details": null,
       "cost_usd": 0.5269962,
       "total_tokens": 633
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-11-21T11:00:01Z",
-      "duration_seconds": 20.9,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.5600776,
-      "total_tokens": 291
     }
   ]
 }
