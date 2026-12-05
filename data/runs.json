@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-05T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 186.7,
+      "status": "success",
+      "summary": "I sent one idea today: a web app that turns Interactive Brokers, Trii or Hapi statements into the peso figures Colombians need for their DIAN tax return and Form 160. Spain already has at least three ",
+      "details": null,
+      "cost_usd": 1.5310150000000002,
+      "total_tokens": 9283
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
