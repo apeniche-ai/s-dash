@@ -165,10 +165,13 @@
     {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-06T14:30:07Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Delivery (morning)...",
-      "details": null
+      "duration_seconds": 67.8,
+      "status": "error",
+      "summary": "",
+      "details": null,
+      "errors": [
+        "System sleep detected mid-run (gap of 35.4s between heartbeat ticks). Aborting; next scheduled tick will run cleanly."
+      ]
     },
     {
       "agent": "side-income-delivery-(morning)",
