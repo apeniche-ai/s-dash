@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-06T23:02:29Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "career-market-weekly-digest",
       "timestamp": "2026-12-06T23:00:07Z",
       "duration_seconds": 142.2,
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.8708344000000001,
       "total_tokens": 6565
-    },
-    {
-      "agent": "weekly-coaching-digest",
-      "timestamp": "2026-11-23T01:30:00Z",
-      "duration_seconds": 57.8,
-      "status": "success",
-      "summary": "I didn't send Amaury a digest this week (Nov 16–22). He didn't send any coaching messages this week, so there was nothing for the digest to reflect back. The rule is no digest when he has fewer than 2",
-      "details": null,
-      "cost_usd": 0.6761474000000001,
-      "total_tokens": 2111
     }
   ]
 }
