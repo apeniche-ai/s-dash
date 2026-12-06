@@ -165,10 +165,12 @@
     {
       "agent": "side-income-delivery-(morning)",
       "timestamp": "2026-12-06T14:00:06Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Side-Income Delivery (morning)...",
-      "details": null
+      "duration_seconds": 85.7,
+      "status": "success",
+      "summary": "**Not sent.** The Soren tool server didn't connect (it timed out after 30 seconds), so I couldn't look up the queued message or send anything to Telegram.",
+      "details": null,
+      "cost_usd": 0.4054542,
+      "total_tokens": 377
     },
     {
       "agent": "passive-income-research-loop",
