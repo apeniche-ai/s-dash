@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-06T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 44.3,
+      "status": "success",
+      "summary": "silent: tonight is part of a planned pause that runs Dec 5 to 7, and there's still no news from Amaury on his applications, so I queued nothing; the next real check is the Forward job board on Dec 8.",
+      "details": null,
+      "cost_usd": 0.5523872000000001,
+      "total_tokens": 1511
     },
     {
       "agent": "side-income-analysis-(overnight)",
