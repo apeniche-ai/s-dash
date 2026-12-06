@@ -165,10 +165,12 @@
     {
       "agent": "side-income-analysis-(overnight)",
       "timestamp": "2026-12-06T06:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Side-Income Analysis (overnight)...",
-      "details": null
+      "duration_seconds": 84.6,
+      "status": "success",
+      "summary": "queued — the dollar is up about 6% against the peso since mid-November (Friday's official rate was 3,517, up from about 3,310), which crosses the 3% bar, while the plan itself is still at $0 after 18 ",
+      "details": null,
+      "cost_usd": 0.7154432,
+      "total_tokens": 3898
     },
     {
       "agent": "passive-income-research-loop",
