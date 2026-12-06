@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-06T14:31:36Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Delivery (morning)...",
-      "details": null
+      "duration_seconds": 82.6,
+      "status": "success",
+      "summary": "I couldn't check whether anything was waiting to go out, because the Soren tool server didn't connect (it timed out after 30 seconds). Nothing was sent and nothing was written. I'm not reporting \"noth",
+      "details": null,
+      "cost_usd": 0.3871742,
+      "total_tokens": 231
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
