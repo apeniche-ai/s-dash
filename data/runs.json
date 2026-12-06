@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "career-market-weekly-digest",
+      "timestamp": "2026-12-06T23:00:07Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Career Market Weekly Digest...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-06T19:00:08Z",
       "duration_seconds": 111.1,
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.6761474000000001,
       "total_tokens": 2111
-    },
-    {
-      "agent": "career-market-weekly-digest",
-      "timestamp": "2026-11-22T23:00:23Z",
-      "duration_seconds": 72.3,
-      "status": "success",
-      "summary": "I sent this week's career digest to Amaury on Telegram, in the assistant channel.",
-      "details": null,
-      "cost_usd": 1.0578421999999998,
-      "total_tokens": 4763
     }
   ]
 }
