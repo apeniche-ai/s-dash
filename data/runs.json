@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "side-income-analysis-(overnight)",
+      "timestamp": "2026-12-06T06:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Side-Income Analysis (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-06T03:00:02Z",
       "duration_seconds": 69.9,
@@ -4917,16 +4925,6 @@
       "details": null,
       "cost_usd": 1.2235061999999999,
       "total_tokens": 10067
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-11-22T07:00:01Z",
-      "duration_seconds": 71.5,
-      "status": "success",
-      "summary": "silent: there's nothing to send Amaury. Medellín has no investor or tech-leader event in December he could register for. Smart Capital, the one candidate, appears to have already happened, and the cit",
-      "details": null,
-      "cost_usd": 0.9302054000000001,
-      "total_tokens": 3634
     }
   ]
 }
