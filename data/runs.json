@@ -165,10 +165,12 @@
     {
       "agent": "career-market-weekly-digest",
       "timestamp": "2026-12-06T23:00:07Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Career Market Weekly Digest...",
-      "details": null
+      "duration_seconds": 142.2,
+      "status": "success",
+      "summary": "**I didn't send this week's career digest.** The Soren tool server timed out after 30 seconds, so I had no way to send the Telegram message or save anything to memory. Two other agents hit the same fa",
+      "details": null,
+      "cost_usd": 0.9614064,
+      "total_tokens": 4221
     },
     {
       "agent": "passive-income-research-loop",
