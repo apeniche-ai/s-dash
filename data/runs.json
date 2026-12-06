@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-06T14:31:36Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
+      "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-06T14:30:07Z",
       "duration_seconds": 67.8,
       "status": "error",
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.563048,
       "total_tokens": 378
-    },
-    {
-      "agent": "maren-v0-launch-digest",
-      "timestamp": "2026-11-22T21:00:00Z",
-      "duration_seconds": 63.4,
-      "status": "success",
-      "summary": "I didn't send a digest today. It's Sunday and nothing changed for the launch. I saved today's log.",
-      "details": null,
-      "cost_usd": 0.647981,
-      "total_tokens": 2843
     }
   ]
 }
