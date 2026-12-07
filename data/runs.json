@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T13:32:57Z",
+      "duration_seconds": 3.0,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-07T13:31:30Z",
       "duration_seconds": 85.5,
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 1.1552546,
       "total_tokens": 5396
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-23T13:30:33Z",
-      "duration_seconds": 274.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5042 [TTPAI-423] Rewrite a failed bank question, check the copy, and swap it in on a pass → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.6877198000000004,
-      "total_tokens": 10807
     }
   ]
 }
