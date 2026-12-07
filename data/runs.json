@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T20:00:04Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 602.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5119 [6688] Upgrade Ruby, Rails and gems for security fixes → Approved + Browser QA Skipped (local Rails env can't boot)",
+      "details": null,
+      "cost_usd": 1.6462416000000002,
+      "total_tokens": 12135
     },
     {
       "agent": "pr-reviewer",
