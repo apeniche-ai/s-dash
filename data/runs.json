@@ -165,10 +165,12 @@
     {
       "agent": "weekly-team-shipping-report",
       "timestamp": "2026-12-07T13:16:08Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly Team Shipping Report...",
-      "details": null
+      "duration_seconds": 184.8,
+      "status": "success",
+      "summary": "I sent this week's shipping report (Nov 30 – Dec 7) to the Team Intel channel, and Telegram confirmed it went out.",
+      "details": null,
+      "cost_usd": 1.0012912,
+      "total_tokens": 12020
     },
     {
       "agent": "daily-todo-digest",
