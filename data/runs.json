@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 247.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5017 [TTPAI-400] Check a banked lesson summary when two students report it → Changes Requested (enqueue_resync still undefined until #5000 merges; PR's own job spec fails) + Browser Q",
+      "details": null,
+      "cost_usd": 1.3088562,
+      "total_tokens": 7807
     },
     {
       "agent": "pr-reviewer",
