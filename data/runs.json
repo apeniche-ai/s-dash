@@ -163,6 +163,16 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-07T11:00:23Z",
+      "duration_seconds": 21.6,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.5578500000000001,
+      "total_tokens": 351
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T10:30:02Z",
       "duration_seconds": 247.8,
@@ -4918,16 +4928,6 @@
       "details": null,
       "cost_usd": 1.8342009999999997,
       "total_tokens": 10530
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-11-23T11:00:00Z",
-      "duration_seconds": 18.4,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.551932,
-      "total_tokens": 157
     }
   ]
 }
