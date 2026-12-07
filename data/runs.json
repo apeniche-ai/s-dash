@@ -165,10 +165,12 @@
     {
       "agent": "weekly-vp-performance-edge",
       "timestamp": "2026-12-07T13:30:08Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly VP Performance Edge...",
-      "details": null
+      "duration_seconds": 87.0,
+      "status": "success",
+      "summary": "I didn't send this week's brief. The Soren tool server didn't connect (it timed out after 30 seconds), so this run had no way to do the three things the brief needs:",
+      "details": null,
+      "cost_usd": 0.3543902,
+      "total_tokens": 719
     },
     {
       "agent": "weekly-team-shipping-report",
