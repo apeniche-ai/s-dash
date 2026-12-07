@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T12:30:04Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-07T12:00:03Z",
       "duration_seconds": 225.1,
       "status": "success",
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 2.1652120000000004,
       "total_tokens": 16083
-    },
-    {
-      "agent": "weekly-vp-performance-edge",
-      "timestamp": "2026-11-23T12:04:39Z",
-      "duration_seconds": 104.8,
-      "status": "success",
-      "summary": "I sent this week's tip to the career channel, and Telegram confirmed it went through on the first try. I also saved it so a future week won't repeat it.",
-      "details": null,
-      "cost_usd": 0.8464907999999998,
-      "total_tokens": 4901
     }
   ]
 }
