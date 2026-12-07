@@ -165,10 +165,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-07T13:00:08Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 222.1,
+      "status": "success",
+      "summary": "I didn't send a Telegram message this run because no PR became stuck since the last check.",
+      "details": null,
+      "cost_usd": 0.6851130000000001,
+      "total_tokens": 2938
     },
     {
       "agent": "pr-reviewer",
