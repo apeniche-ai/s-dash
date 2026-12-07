@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-07T13:15:11Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T13:03:49Z",
       "duration_seconds": 406.9,
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.7155386,
       "total_tokens": 2922
-    },
-    {
-      "agent": "weekly-team-shipping-report",
-      "timestamp": "2026-11-23T12:45:01Z",
-      "duration_seconds": 106.3,
-      "status": "success",
-      "summary": "I sent this week's shipping report (Nov 16–23) to the Team Intel channel, and Telegram confirmed it arrived.",
-      "details": null,
-      "cost_usd": 0.8685470000000001,
-      "total_tokens": 8910
     }
   ]
 }
