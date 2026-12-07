@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T15:30:02Z",
+      "duration_seconds": 2.0,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-07T15:00:01Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4908,16 +4916,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-23T15:30:02Z",
-      "duration_seconds": 253.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5049 [TTPAI-431] Fix Maren forgetting the last real session → Approved + Browser QA Skipped (local env missing gems)",
-      "details": null,
-      "cost_usd": 1.2632541999999998,
-      "total_tokens": 6518
     }
   ]
 }
