@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 303.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.4034492000000003,
+      "total_tokens": 9383
     },
     {
       "agent": "pr-reviewer",
