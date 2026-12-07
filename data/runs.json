@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T12:00:03Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-07T11:30:02Z",
       "duration_seconds": 303.3,
       "status": "success",
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.8464907999999998,
       "total_tokens": 4901
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-23T12:00:04Z",
-      "duration_seconds": 278.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5042 [TTPAI-423] Rewrite a failed bank question, check the copy, and swap it in on a pass → Changes Requested (required measured run still TODO; writer path skips remaining repair att",
-      "details": null,
-      "cost_usd": 2.0806050000000003,
-      "total_tokens": 20274
     }
   ]
 }
