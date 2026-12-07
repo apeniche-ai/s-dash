@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T10:00:04Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 253.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5060 [6655] Keeps the whole Recurly history of every account before Recurly is turned off → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.2920398,
+      "total_tokens": 6923
     },
     {
       "agent": "passive-income-discovery-scan",
