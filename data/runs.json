@@ -165,10 +165,12 @@
     {
       "agent": "slack-watch",
       "timestamp": "2026-12-07T13:31:30Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Slack Watch...",
-      "details": null
+      "duration_seconds": 85.5,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.234451,
+      "total_tokens": 219
     },
     {
       "agent": "weekly-vp-performance-edge",
