@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T13:03:49Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-07T13:00:08Z",
       "duration_seconds": 222.1,
@@ -4918,16 +4926,6 @@
       "details": null,
       "cost_usd": 0.8685470000000001,
       "total_tokens": 8910
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-11-23T12:35:43Z",
-      "duration_seconds": 24.0,
-      "status": "success",
-      "summary": "I sent one short digest to the assistant channel. It lists the three open todos, all MentalTune items that only you can do:",
-      "details": null,
-      "cost_usd": 0.31401979999999996,
-      "total_tokens": 1654
     }
   ]
 }
