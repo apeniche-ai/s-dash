@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-07T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 51.9,
+      "status": "success",
+      "summary": "silent — tonight was the last night of the planned Dec 2–7 pause; I didn't research anything new, queued nothing, and I still don't know whether Amaury has heard back on Mercor, micro1, Techstars or M",
+      "details": null,
+      "cost_usd": 0.5841826000000001,
+      "total_tokens": 1836
     },
     {
       "agent": "passive-income-research-loop",
