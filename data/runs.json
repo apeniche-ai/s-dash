@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T20:30:34Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 271.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5120 [6691] Remove the hardcoded cookie key → Approved + Browser QA Skipped (local Rails env can't boot)",
+      "details": null,
+      "cost_usd": 1.3042082000000002,
+      "total_tokens": 11546
     },
     {
       "agent": "slack-watch",
