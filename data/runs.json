@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T17:31:33Z",
+      "duration_seconds": 2.9,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-07T17:30:07Z",
       "duration_seconds": 89.1,
@@ -4905,14 +4913,6 @@
       "agent": "pr-reviewer",
       "timestamp": "2026-11-23T18:00:01Z",
       "duration_seconds": 1.4,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-23T17:30:28Z",
-      "duration_seconds": 1.6,
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
