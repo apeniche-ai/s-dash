@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-07T14:30:09Z",
+      "duration_seconds": 1.9,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-07T14:15:05Z",
       "duration_seconds": 3.1,
@@ -4912,16 +4920,6 @@
       "details": null,
       "cost_usd": 0.4469496,
       "total_tokens": 396
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-23T14:30:03Z",
-      "duration_seconds": 209.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5047 [TTPAI-428] Stop saving a refused lesson summary as the word \"refused\" and showing it to students → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.3573454000000005,
-      "total_tokens": 5988
     }
   ]
 }
