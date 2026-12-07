@@ -173,10 +173,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-07T13:15:11Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 60.1,
+      "status": "success",
+      "summary": "I sent the Monday digest to the assistant channel on Telegram, and Telegram confirmed it went out. I sent it only because it's Monday, which is the weekly full-list day. Nothing is due and nothing cha",
+      "details": null,
+      "cost_usd": 0.3268576,
+      "total_tokens": 1640
     },
     {
       "agent": "pr-reviewer",
