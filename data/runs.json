@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-07T12:30:04Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 335.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5113 [TTPAI-479] Add a HELD tab to keep or delete practice questions the judge held back → Changes Requested (a reviewer's Delete doesn't stop the drain banking the question after a j",
+      "details": null,
+      "cost_usd": 1.8889498,
+      "total_tokens": 13561
     },
     {
       "agent": "pr-reviewer",
