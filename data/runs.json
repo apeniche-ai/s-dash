@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-08T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 54.0,
+      "status": "success",
+      "summary": "silent: the Forward contractor board now lists only one open role, a 40-hour-a-week program manager job that doesn't fit his 5–10 hours. I logged this in my research notes and queued nothing.",
+      "details": null,
+      "cost_usd": 0.8320134,
+      "total_tokens": 2930
     },
     {
       "agent": "passive-income-research-loop",
