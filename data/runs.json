@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T11:00:23Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 256.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5102 [6678] Add Data Insights and Critical Reasoning tiles → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.2593911999999998,
+      "total_tokens": 7674
     },
     {
       "agent": "passive-income-research-loop",
