@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 173.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5093 [TTPAI-453] Fixes retries paying Runway for a new clip after a failed download → Approved + Browser QA Skipped (paid Runway background job, local env can't boot Rails)",
+      "details": null,
+      "cost_usd": 1.5945106,
+      "total_tokens": 9683
     },
     {
       "agent": "pr-reviewer",
