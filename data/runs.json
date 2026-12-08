@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T14:30:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 320.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5113 [TTPAI-479] Add a HELD tab to keep or delete practice questions the judge held back → Approved + Browser QA Skipped (local dev server down)",
+      "details": null,
+      "cost_usd": 1.4639882000000004,
+      "total_tokens": 8373
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
