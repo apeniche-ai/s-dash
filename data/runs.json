@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 578.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4883 [TTPAI-242][6292] Consolidates exercise bank and tabbed new example → Changes Requested (Amaury's blocker 2 still open: chat messages like \"one more hint\" still use up one of the",
+      "details": null,
+      "cost_usd": 2.8374836,
+      "total_tokens": 22522
     },
     {
       "agent": "pr-reviewer",
