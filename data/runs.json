@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T19:00:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 215.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.401462,
+      "total_tokens": 6749
     },
     {
       "agent": "passive-income-research-loop",
