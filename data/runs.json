@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T12:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 249.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5117 [TTPAI-480] Store each Quantitative Comparison question in the knowledge base with its Quantity A, Quantity B and answer choices → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.3406185999999998,
+      "total_tokens": 7460
     },
     {
       "agent": "pr-reviewer",
