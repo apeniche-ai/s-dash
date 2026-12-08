@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-research-(overnight)",
+      "timestamp": "2026-12-08T07:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Research (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-08T03:00:01Z",
       "duration_seconds": 41.6,
@@ -4914,16 +4922,6 @@
       "details": null,
       "cost_usd": 0.550786,
       "total_tokens": 194
-    },
-    {
-      "agent": "goal-progress-reconciliation",
-      "timestamp": "2026-11-24T02:30:01Z",
-      "duration_seconds": 13.2,
-      "status": "success",
-      "summary": "I ran tonight's goal check (Monday, Nov 23, 9:30 PM). No goal tasks changed, so I didn't send Amaury a message.",
-      "details": null,
-      "cost_usd": 0.369831,
-      "total_tokens": 203
     }
   ]
 }
