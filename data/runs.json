@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-08T11:00:23Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-08T11:00:00Z",
       "duration_seconds": 21.7,
@@ -4914,16 +4922,6 @@
       "details": null,
       "cost_usd": 0.5528298,
       "total_tokens": 158
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-24T10:30:03Z",
-      "duration_seconds": 332.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416/419] Admin AI Dashboard: Cost & Quality Tabs → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 2.0735840000000003,
-      "total_tokens": 12347
     }
   ]
 }
