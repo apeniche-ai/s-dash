@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T15:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 253.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5121 [6692] Reduce memory use on every page → Approved + Browser QA Skipped (local dev env missing gems)",
+      "details": null,
+      "cost_usd": 1.348556,
+      "total_tokens": 9768
     },
     {
       "agent": "pr-reviewer",
