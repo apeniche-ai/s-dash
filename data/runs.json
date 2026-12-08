@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-08T13:01:46Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-08T13:00:00Z",
       "duration_seconds": 104.7,
@@ -4914,16 +4922,6 @@
       "details": null,
       "cost_usd": 0.3123118,
       "total_tokens": 1665
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-24T12:30:03Z",
-      "duration_seconds": 249.5,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5050 [TTPAI-429] Stop Make Flashcards and Summarize from using up a trial message when they produce nothing → Approved + Browser QA Skipped (local env missing gems)",
-      "details": null,
-      "cost_usd": 1.5163882000000002,
-      "total_tokens": 8185
     }
   ]
 }
