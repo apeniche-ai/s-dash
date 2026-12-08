@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T21:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 208.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5129 [Snyk] Fix for 7 vulnerabilities → Changes Requested (Gemfile.lock never updated, so every CI job fails on install; the listed vulnerabilities aren't fixed; conflicts with approv",
+      "details": null,
+      "cost_usd": 1.0701733999999998,
+      "total_tokens": 6083
     },
     {
       "agent": "pr-reviewer",
