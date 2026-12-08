@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-08T14:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 319.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Changes Requested (inequality choice accepted for a rounded bound lets a second also-tr",
+      "details": null,
+      "cost_usd": 1.8665846000000001,
+      "total_tokens": 15766
     },
     {
       "agent": "pr-reviewer",
