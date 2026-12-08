@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-08T13:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-08T13:15:00Z",
       "duration_seconds": 19.7,
@@ -4914,16 +4922,6 @@
       "details": null,
       "cost_usd": 1.8099676,
       "total_tokens": 10532
-    },
-    {
-      "agent": "pr-follow-up-check",
-      "timestamp": "2026-11-24T13:00:02Z",
-      "duration_seconds": 71.4,
-      "status": "success",
-      "summary": "No message sent. The list of stalled PRs is exactly the same as yesterday's, and sending it again would just repeat an unchanged list.",
-      "details": null,
-      "cost_usd": 0.6363190000000001,
-      "total_tokens": 1884
     }
   ]
 }
