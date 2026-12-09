@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-09T14:30:23Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-09T14:30:01Z",
       "duration_seconds": 20.9,
@@ -4942,16 +4950,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-25T14:00:02Z",
-      "duration_seconds": 385.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5056 [TTPAI-433] Fix Maren scrolling to a chapter flashcards card instead of the new lesson one → Changes Requested (missing the JS feature spec the ticket requires) + Browser QA Skip",
-      "details": null,
-      "cost_usd": 1.7263406000000001,
-      "total_tokens": 13138
     }
   ]
 }
