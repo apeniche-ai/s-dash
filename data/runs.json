@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-09T15:00:02Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-09T14:30:23Z",
       "duration_seconds": 209.5,
       "status": "success",
@@ -4944,14 +4952,6 @@
       "details": null,
       "cost_usd": 1.2192242,
       "total_tokens": 6617
-    },
-    {
-      "agent": "admissions-pr-reviewer",
-      "timestamp": "2026-11-25T14:15:02Z",
-      "duration_seconds": 1.4,
-      "status": "success",
-      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
