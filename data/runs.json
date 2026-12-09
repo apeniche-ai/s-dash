@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-09T14:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-09T13:30:24Z",
       "duration_seconds": 362.6,
       "status": "success",
@@ -4944,16 +4952,6 @@
       "details": null,
       "cost_usd": 0.24047580000000002,
       "total_tokens": 177
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-25T13:01:21Z",
-      "duration_seconds": 272.9,
-      "status": "success",
-      "summary": "Two overnight batch entries are waiting to go in this morning's digest. Still waiting on CI for #5033.",
-      "details": null,
-      "cost_usd": 1.4904749999999996,
-      "total_tokens": 9148
     }
   ]
 }
