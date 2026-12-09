@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-09T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 230.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5123 [TTPAI-492] Fix the Maren input placeholder is cut through the middle for long lesson titles → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.5066229999999998,
+      "total_tokens": 10008
     },
     {
       "agent": "pr-reviewer",
