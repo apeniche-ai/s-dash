@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-09T20:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-09T20:00:02Z",
       "duration_seconds": 1.2,
@@ -4934,16 +4942,6 @@
       "details": null,
       "cost_usd": 1.6003220000000005,
       "total_tokens": 11701
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-25T19:00:24Z",
-      "duration_seconds": 350.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5059 [6654] Import every redeemable Recurly coupon ahead of time → Changes Requested (re-runs leave bulk codes and coupons that Recurly used up or switched off still usable in Billing",
-      "details": null,
-      "cost_usd": 1.8250309999999998,
-      "total_tokens": 16475
     }
   ]
 }
