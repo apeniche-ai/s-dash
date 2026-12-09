@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-09T08:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-09T07:00:00Z",
       "duration_seconds": 56.1,
@@ -4936,16 +4944,6 @@
       "details": null,
       "cost_usd": 0.5543344,
       "total_tokens": 314
-    },
-    {
-      "agent": "goal-progress-reconciliation",
-      "timestamp": "2026-11-25T02:30:00Z",
-      "duration_seconds": 14.9,
-      "status": "success",
-      "summary": "I ran tonight's goal check (Tuesday, Nov 24, 9:30 PM). No goal tasks changed, so I didn't send Amaury a message.",
-      "details": null,
-      "cost_usd": 0.3692074,
-      "total_tokens": 205
     }
   ]
 }
