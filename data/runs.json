@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-09T23:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-09T23:00:01Z",
       "duration_seconds": 22.5,
@@ -4928,16 +4936,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-25T21:30:02Z",
-      "duration_seconds": 244.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5056 [TTPAI-433] Fix Maren scrolling to a chapter flashcards card instead of the new lesson one → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.3800976,
-      "total_tokens": 6568
     }
   ]
 }
