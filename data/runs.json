@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-09T14:30:23Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 209.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5132 [TTPAI-488] Fix multi-page PDFs passing the chat guard when the file check times out → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.2037957999999997,
+      "total_tokens": 6253
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
