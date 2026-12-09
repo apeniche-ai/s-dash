@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-09T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 56.1,
+      "status": "success",
+      "summary": "silent: tonight was a planned rest night with no check due (Singulier runs Dec 10), nothing new came from Amaury, and I queued nothing.",
+      "details": null,
+      "cost_usd": 0.6839678,
+      "total_tokens": 2465
     },
     {
       "agent": "passive-income-research-loop",
