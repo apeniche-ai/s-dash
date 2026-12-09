@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-09T10:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-09T10:00:02Z",
       "duration_seconds": 453.6,
       "status": "success",
@@ -4936,16 +4944,6 @@
       "details": null,
       "cost_usd": 1.2288122,
       "total_tokens": 6123
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-11-25T07:00:00Z",
-      "duration_seconds": 83.4,
-      "status": "success",
-      "summary": "silent: tonight's one new find was a [24-MAG AI-evaluation contractor role](https://careers-page.com/24-mag/job/5W7W9XXR) that starts at $100/hr, below the $150 floor. [Lemon.io](https://lemon.io/for-",
-      "details": null,
-      "cost_usd": 0.9132999999999999,
-      "total_tokens": 3099
     }
   ]
 }
