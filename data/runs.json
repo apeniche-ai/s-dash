@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T12:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 269.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4832 [TTPAI-313/351/326/340/308/343/344/354/357/377/383/384/375/386/325/321/310/367/376/387/401/402/403][6537][6415] AI Fixes: Cost Reporting, Chat Content Guard, Chat Section Access,",
+      "details": null,
+      "cost_usd": 1.1988888,
+      "total_tokens": 7443
     },
     {
       "agent": "pr-reviewer",
