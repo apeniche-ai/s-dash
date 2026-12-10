@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-10T19:00:26Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-10T19:00:00Z",
       "duration_seconds": 24.1,
@@ -4934,16 +4942,6 @@
       "details": null,
       "cost_usd": 0.8100601999999999,
       "total_tokens": 2246
-    },
-    {
-      "agent": "slack-watch",
-      "timestamp": "2026-11-26T17:36:35Z",
-      "duration_seconds": 24.0,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.255554,
-      "total_tokens": 367
     }
   ]
 }
