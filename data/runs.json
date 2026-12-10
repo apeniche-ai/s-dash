@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T11:00:25Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 396.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5103 [TTPAI-465] Reserve the trial message at the tap → Approved + Browser QA Skipped (dev server down)",
+      "details": null,
+      "cost_usd": 1.7666609999999998,
+      "total_tokens": 13708
     },
     {
       "agent": "passive-income-research-loop",
