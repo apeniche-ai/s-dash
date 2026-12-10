@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T14:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 198.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5137 [6696] Adds Verbal subsection dropdown and fixes chapter numbering in Visual Learning → Approved + Browser QA Skipped (local env can't boot Rails)",
+      "details": null,
+      "cost_usd": 1.5452568000000002,
+      "total_tokens": 10862
     },
     {
       "agent": "pr-reviewer",
