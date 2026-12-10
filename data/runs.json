@@ -165,10 +165,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-10T13:15:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 19.8,
+      "status": "success",
+      "summary": "I sent no digest today because nothing met the send rule.",
+      "details": null,
+      "cost_usd": 0.3006946,
+      "total_tokens": 888
     },
     {
       "agent": "pr-reviewer",
