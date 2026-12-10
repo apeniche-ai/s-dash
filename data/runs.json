@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 497.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416/419] Admin AI Dashboard: Cost & Quality Tabs → Changes Requested (merging the base branch broke 4 of the PR's own exercise specs; the Cost tab charges batch calls at f",
+      "details": null,
+      "cost_usd": 2.4904300000000004,
+      "total_tokens": 20750
     },
     {
       "agent": "pr-reviewer",
