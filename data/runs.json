@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-10T17:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-10T16:30:02Z",
       "duration_seconds": 179.7,
       "status": "success",
@@ -4934,16 +4942,6 @@
       "details": null,
       "cost_usd": 1.9118588000000003,
       "total_tokens": 10640
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-26T15:00:02Z",
-      "duration_seconds": 374.5,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5057 [TTPAI-448] Judge and bank multi-source reasoning examples stored under the older type name → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.7756420000000002,
-      "total_tokens": 11638
     }
   ]
 }
