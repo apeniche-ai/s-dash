@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-10T16:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-10T15:30:01Z",
       "duration_seconds": 202.4,
       "status": "success",
@@ -4932,16 +4940,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-11-26T14:30:01Z",
-      "duration_seconds": 21.1,
-      "status": "success",
-      "summary": "Tonight's ledger entry 85 says silent, nothing queued. The only pending message (Techstars, Oct 19) is from weeks ago and the ledger says \"do not re-surface.\"",
-      "details": null,
-      "cost_usd": 0.45735699999999996,
-      "total_tokens": 355
     }
   ]
 }
