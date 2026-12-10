@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-10T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 62.1,
+      "status": "success",
+      "summary": "silent — tonight's live check of Singulier (a firm that hires freelance tech experts to vet companies for investors) found its freelance CTO role still not reposted: all 9 openings are full-time roles",
+      "details": null,
+      "cost_usd": 0.7523254,
+      "total_tokens": 2954
     },
     {
       "agent": "passive-income-research-loop",
