@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-10T17:15:02Z",
+      "duration_seconds": 1.0,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T17:00:02Z",
       "duration_seconds": 165.8,
@@ -4934,16 +4942,6 @@
       "details": null,
       "cost_usd": 1.3081612000000002,
       "total_tokens": 7960
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-26T15:30:02Z",
-      "duration_seconds": 339.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5059 [6654] Import every redeemable Recurly coupon ahead of time → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.9118588000000003,
-      "total_tokens": 10640
     }
   ]
 }
