@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-10T13:15:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T13:01:26Z",
       "duration_seconds": 275.2,
@@ -4932,16 +4940,6 @@
       "details": null,
       "cost_usd": 0.3269158,
       "total_tokens": 1569
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-26T12:00:02Z",
-      "duration_seconds": 255.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5061 [TTPAI-449] Stops a slow Sync all from overwriting a newer save's chunks → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.2118000000000002,
-      "total_tokens": 6154
     }
   ]
 }
