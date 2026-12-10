@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 257.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5017 [TTPAI-400] Check a banked lesson summary when two students report it → Changes Requested (still waiting on the same merge: `enqueue_resync` is undefined until #5000 lands, so 4 ",
+      "details": null,
+      "cost_usd": 1.4152986,
+      "total_tokens": 10327
     },
     {
       "agent": "passive-income-discovery-scan",
