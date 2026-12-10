@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 316.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5124 [TTPAI-484] Fix wrong KB answer restores and stuck migrations → Approved + Browser QA Skipped (local env down)",
+      "details": null,
+      "cost_usd": 1.5394743999999998,
+      "total_tokens": 10297
     },
     {
       "agent": "pr-reviewer",
