@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-10T13:30:31Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 292.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5136 [TTPAI-494] Tell Maren the student's multi-part choices → Approved + Browser QA Skipped (local env can't boot Rails)",
+      "details": null,
+      "cost_usd": 1.6432267999999999,
+      "total_tokens": 11997
     },
     {
       "agent": "slack-watch",
