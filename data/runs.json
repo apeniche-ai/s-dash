@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-10T12:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-10T11:30:02Z",
       "duration_seconds": 316.8,
       "status": "success",
@@ -4932,16 +4940,6 @@
       "details": null,
       "cost_usd": 0.5580996,
       "total_tokens": 312
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-26T10:30:03Z",
-      "duration_seconds": 283.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5033 [TTPAI-410] Take reported questions out of practice → Approved + Browser QA Skipped (local env missing gems) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.4334838000000003,
-      "total_tokens": 6725
     }
   ]
 }
