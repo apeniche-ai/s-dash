@@ -164,6 +164,16 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T16:33:13Z",
+      "duration_seconds": 190.9,
+      "status": "success",
+      "summary": "No PRs to review — 73 open, all skipped (labeled/draft)",
+      "details": null,
+      "cost_usd": 0.9874066,
+      "total_tokens": 3850
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T16:00:02Z",
       "duration_seconds": 180.9,
       "status": "success",
@@ -4952,16 +4962,6 @@
       "details": null,
       "cost_usd": 0.45775579999999993,
       "total_tokens": 427
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T14:30:01Z",
-      "duration_seconds": 249.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5070 [6661] Make the admin coupons list load fast, also when filtering → Changes Requested (shows 20 coupons per page instead of the 50 the ticket specifies) + Browser QA Skipped (loc",
-      "details": null,
-      "cost_usd": 1.4414216000000002,
-      "total_tokens": 8863
     }
   ]
 }
