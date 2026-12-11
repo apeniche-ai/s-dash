@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T22:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T21:30:01Z",
       "duration_seconds": 283.5,
       "status": "success",
@@ -4954,16 +4962,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T20:00:01Z",
-      "duration_seconds": 370.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5071 [6662] Give referrers their two free weeks from BillingCore when Recurly is turned off → Changes Requested (referrers with a Recurly OnDemand plan still running lose OnDemand acc",
-      "details": null,
-      "cost_usd": 1.7372976000000002,
-      "total_tokens": 14549
     }
   ]
 }
