@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T13:30:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 212.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5144 [TTPAI-498] Tell Maren the Table Analysis and GRE picks → Approved + Browser QA Skipped (local Rails env still needs bundle install)",
+      "details": null,
+      "cost_usd": 1.6792996000000002,
+      "total_tokens": 12004
     },
     {
       "agent": "slack-watch",
