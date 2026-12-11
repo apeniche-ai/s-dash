@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T12:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 369.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5142 [TTPAI-489] Add an admin chat guard log and a setting to switch refusals off → Approved + Browser QA Skipped (local dev server down)",
+      "details": null,
+      "cost_usd": 1.6288441999999994,
+      "total_tokens": 12959
     },
     {
       "agent": "pr-reviewer",
