@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T12:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T12:00:01Z",
       "duration_seconds": 369.6,
       "status": "success",
@@ -4952,16 +4960,6 @@
       "details": null,
       "cost_usd": 0.5650458,
       "total_tokens": 581
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T10:30:01Z",
-      "duration_seconds": 217.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4838 [TTPAI-368/409][6423][6432][6504][6508][6476][6563][6547][6475][6493] Fixes outside AI for students → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.5277708,
-      "total_tokens": 10425
     }
   ]
 }
