@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T18:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T18:00:02Z",
       "duration_seconds": 133.1,
       "status": "success",
@@ -4956,16 +4964,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T17:00:02Z",
-      "duration_seconds": 317.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5055 [6651] Fix what still breaks for Recurly-era accounts once Recurly is turned off → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.6029775999999998,
-      "total_tokens": 11593
     }
   ]
 }
