@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-11T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-11T14:15:01Z",
       "duration_seconds": 0.9,
@@ -4950,16 +4958,6 @@
       "details": null,
       "cost_usd": 0.2411334,
       "total_tokens": 206
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T13:01:26Z",
-      "duration_seconds": 304.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5065 [6658] Replace the India Recurly payment link at checkout with a UPI message → Approved + Browser QA Skipped (local Rails bundle still missing gems)",
-      "details": null,
-      "cost_usd": 1.5552354,
-      "total_tokens": 9898
     }
   ]
 }
