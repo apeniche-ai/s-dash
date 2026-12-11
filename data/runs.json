@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T21:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T20:30:26Z",
       "duration_seconds": 173.5,
       "status": "success",
@@ -4954,16 +4962,6 @@
       "details": null,
       "cost_usd": 1.091745,
       "total_tokens": 6428
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T19:00:24Z",
-      "duration_seconds": 130.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5040 [TTPAI-422] Bank-check every live practice question and plan the most-missed examples first → Changes Requested (duplicate migration 20261120120000 clashes with base branch; all ",
-      "details": null,
-      "cost_usd": 1.0944446,
-      "total_tokens": 5610
     }
   ]
 }
