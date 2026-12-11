@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-11T08:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 67.2,
+      "status": "success",
+      "summary": "I didn't send Amaury an idea today. I read this week's Ruby and Postgres newsletters and the Lobsters developer forum. The best lead was a tool that turns live Rails traffic into tests, but free tools",
+      "details": null,
+      "cost_usd": 0.8219731999999998,
+      "total_tokens": 3783
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
