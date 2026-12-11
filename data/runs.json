@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T11:01:16Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 478.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5140 [TTPAI-485] Share the spike rule and shows its cause → Changes Requested (ticket Part 2, closing student reports on chat answers, summaries and flashcards, is missing) + Browser ",
+      "details": null,
+      "cost_usd": 2.1667130000000006,
+      "total_tokens": 18006
     },
     {
       "agent": "passive-income-research-loop",
