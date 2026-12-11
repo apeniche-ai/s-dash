@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T19:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T19:00:18Z",
       "duration_seconds": 187.7,
       "status": "success",
@@ -4958,16 +4966,6 @@
       "details": null,
       "cost_usd": 1.7525806000000002,
       "total_tokens": 10161
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T17:30:26Z",
-      "duration_seconds": 288.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5065 [6658] Replace the India Recurly payment link at checkout with a UPI message → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.6872338000000004,
-      "total_tokens": 8478
     }
   ]
 }
