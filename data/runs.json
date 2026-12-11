@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T12:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 269.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5143 [TTPAI-495] Show a friendly message when Maren times out → Approved + Browser QA Skipped (timeout path can't be triggered from the product; local Rails env blocked)",
+      "details": null,
+      "cost_usd": 1.4735798000000004,
+      "total_tokens": 8848
     },
     {
       "agent": "pr-reviewer",
