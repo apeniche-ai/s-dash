@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T12:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T11:30:02Z",
       "duration_seconds": 290.8,
       "status": "success",
@@ -4952,16 +4960,6 @@
       "details": null,
       "cost_usd": 1.5277708,
       "total_tokens": 10425
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T10:00:02Z",
-      "duration_seconds": 283.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4832 [TTPAI-313/351/326/...][6537][6415] AI Fixes: Cost Reporting, Chat Content Guard, Chat Section Access, Figures in Chat, Student Uploads, Lesson Sync, Elo and Maren Errors → Appro",
-      "details": null,
-      "cost_usd": 1.9566468000000004,
-      "total_tokens": 14648
     }
   ]
 }
