@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-11T20:15:01Z",
+      "duration_seconds": 0.9,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T20:00:02Z",
       "duration_seconds": 267.8,
@@ -4951,17 +4959,6 @@
       "agent": "pr-reviewer",
       "timestamp": "2026-11-27T18:35:07Z",
       "duration_seconds": 16.2,
-      "status": "error",
-      "summary": "",
-      "details": null,
-      "errors": [
-        "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your session limit resets 3pm (America/Bogota)"
-      ]
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T18:30:02Z",
-      "duration_seconds": 184.9,
       "status": "error",
       "summary": "",
       "details": null,
