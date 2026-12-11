@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "performance-check-in-(fri)",
+      "timestamp": "2026-12-11T13:15:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Performance Check-in (Fri)...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T13:01:19Z",
       "duration_seconds": 227.4,
@@ -4952,16 +4960,6 @@
       "details": null,
       "cost_usd": 0.9364703999999999,
       "total_tokens": 3881
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T11:30:02Z",
-      "duration_seconds": 326.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5060 [6655] Keeps the whole Recurly history of every account before Recurly is turned off → Changes Requested (admissions purchases counted as GRE/EA Recurly history) + Browser QA Ski",
-      "details": null,
-      "cost_usd": 2.2292178,
-      "total_tokens": 20545
     }
   ]
 }
