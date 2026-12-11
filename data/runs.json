@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T21:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T21:00:01Z",
       "duration_seconds": 189.1,
       "status": "success",
@@ -4954,16 +4962,6 @@
       "details": null,
       "cost_usd": 1.7372976000000002,
       "total_tokens": 14549
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T19:30:01Z",
-      "duration_seconds": 163.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5042 [TTPAI-423] Rewrite a failed bank question, check the copy, and swap it in on a pass → Approved + Browser QA Skipped (backend-only) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.091745,
-      "total_tokens": 6428
     }
   ]
 }
