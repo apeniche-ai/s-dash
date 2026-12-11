@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 290.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5141 [TTPAI-500] Loads the December bank fill into the GMAT and GRE example banks → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.6036025999999999,
+      "total_tokens": 12534
     },
     {
       "agent": "pr-reviewer",
