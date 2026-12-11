@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T17:30:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 220.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5145 [6697] Fixes QA and staging sites showing up in search results → Approved + Browser QA Skipped (local Rails env needs bundle install)",
+      "details": null,
+      "cost_usd": 1.4543598000000002,
+      "total_tokens": 8631
     },
     {
       "agent": "slack-watch",
