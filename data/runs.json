@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T20:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-11T19:30:02Z",
       "duration_seconds": 174.7,
       "status": "success",
@@ -4958,16 +4966,6 @@
       "errors": [
         "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your session limit resets 3pm (America/Bogota)"
       ]
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-27T18:00:02Z",
-      "duration_seconds": 313.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5031 [TTPAI-415] Admin editor for the support knowledge base → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.7525806000000002,
-      "total_tokens": 10161
     }
   ]
 }
