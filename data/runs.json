@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T14:30:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 176.5,
+      "status": "success",
+      "summary": "No PRs to review — 73 open, all skipped (labeled/draft)",
+      "details": null,
+      "cost_usd": 0.873571,
+      "total_tokens": 3312
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
