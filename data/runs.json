@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-11T10:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 191.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5138 [TTPAI-483] Drops a Runway task that can no longer be read → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.2394308000000003,
+      "total_tokens": 7275
     },
     {
       "agent": "pr-reviewer",
