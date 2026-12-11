@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-11T11:01:16Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-11T11:00:01Z",
       "duration_seconds": null,
@@ -4950,16 +4958,6 @@
       "details": null,
       "cost_usd": 1.1571112000000001,
       "total_tokens": 5210
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-11-27T07:00:00Z",
-      "duration_seconds": 54.6,
-      "status": "success",
-      "summary": "silent — nothing was due tonight: every search path already has a scheduled re-check, the next being the Mercor board on Dec 1, and Amaury hasn't sent anything new since Sep 15.",
-      "details": null,
-      "cost_usd": 0.7504316,
-      "total_tokens": 2235
     }
   ]
 }
