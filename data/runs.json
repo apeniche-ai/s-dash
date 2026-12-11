@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-11T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 63.9,
+      "status": "success",
+      "summary": "silent — Toloka's live job board has one new freelance role, but it pays $55–60/hr and is limited to the EU, and the Latin America role still shows no pay or hours.",
+      "details": null,
+      "cost_usd": 0.8717838,
+      "total_tokens": 3372
     },
     {
       "agent": "passive-income-research-loop",
