@@ -165,10 +165,12 @@
     {
       "agent": "system-health-audit",
       "timestamp": "2026-12-12T15:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running System Health Audit...",
-      "details": null
+      "duration_seconds": 47.7,
+      "status": "success",
+      "summary": "Soren is mostly healthy, with one real fault: five weekly jobs were marked \"success\" but never delivered. I sent you a short Telegram note and filed one fix suggestion.",
+      "details": null,
+      "cost_usd": 0.49947100000000005,
+      "total_tokens": 4137
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
