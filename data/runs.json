@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-12T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 127.4,
+      "status": "success",
+      "summary": "I didn't send Amaury an idea today. The best lead was a tool that adds the AI-disclosure notices the new EU rules require. At least five cheap products already sell that for $5–30 a month, so it fails",
+      "details": null,
+      "cost_usd": 1.0597055999999998,
+      "total_tokens": 5946
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
