@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-12T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 65.0,
+      "status": "success",
+      "summary": "silent — tonight was a planned hold because every source I watch has a set re-check date, and the next one is the Fractional Jobs board on Tue Dec 15. Nothing queued; tonight's notes are saved for the",
+      "details": null,
+      "cost_usd": 0.8513858,
+      "total_tokens": 2277
     },
     {
       "agent": "passive-income-research-loop",
