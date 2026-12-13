@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-13T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 65.6,
+      "status": "success",
+      "summary": "silent: tonight was a planned pause, since every source I watch has a set re-check date and the next one is the Fractional Jobs board plus METR on Tue Dec 15. Nothing was queued, Amaury still hasn't s",
+      "details": null,
+      "cost_usd": 0.8431792,
+      "total_tokens": 2443
     },
     {
       "agent": "side-income-analysis-(overnight)",
