@@ -37,8 +37,8 @@
       "name": "Passive Income Discovery Scan",
       "agent": "passive-income-scout",
       "status": "enabled",
-      "schedule": "0 3 * * *",
-      "description": "Daily 3 AM research for new passive-income opportunities. One honestly-rated idea reaches Amaury every day as a no-decision brainstorm (held until 8:15 AM Bogotá); every sent idea is logged so nothing repeats. Separate from MentalTune."
+      "schedule": "0 3,6,9,12 * * *",
+      "description": "Up to four tries a day (3, 6, 9 AM, noon Bogotá) hunting for a Strong passive-income idea. Sent as soon as one is found (held until 8:15 AM); remaining tries are skipped without running Claude. If none is Strong, the noon try sends the day's best, honestly rated. Separate from MentalTune."
     },
     "career-market-weekly-digest": {
       "id": "01KRMBP8QF66A23BMMNE23XDE1",
