@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "goal-progress-reconciliation",
+      "timestamp": "2026-12-13T02:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Goal Progress Reconciliation...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-12T23:00:01Z",
       "duration_seconds": 25.7,
@@ -4964,16 +4972,6 @@
       "details": null,
       "cost_usd": 1.103112,
       "total_tokens": 6220
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-11-28T07:00:00Z",
-      "duration_seconds": 77.3,
-      "status": "success",
-      "summary": "silent: the open calls at iNNpulsa, EAFIT and Ruta N (Medellín's innovation agency) all recruit startups, not mentors, so nothing was queued; next check is the Mercor board on Dec 1.",
-      "details": null,
-      "cost_usd": 0.7333261999999999,
-      "total_tokens": 2954
     }
   ]
 }
