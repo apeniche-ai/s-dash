@@ -165,10 +165,12 @@
     {
       "agent": "side-income-analysis-(overnight)",
       "timestamp": "2026-12-13T06:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Side-Income Analysis (overnight)...",
-      "details": null
+      "duration_seconds": 83.6,
+      "status": "success",
+      "summary": "queued: last week's message about the dollar being up about 6% against the peso never reached Amaury because the morning send failed, so a refreshed copy is waiting for the morning job (ID `01M9PZVBJ2",
+      "details": null,
+      "cost_usd": 0.8559839999999999,
+      "total_tokens": 3414
     },
     {
       "agent": "passive-income-research-loop",
