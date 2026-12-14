@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-14T18:00:02Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-14T17:30:36Z",
       "duration_seconds": 1.2,
       "status": "success",
@@ -4932,17 +4940,6 @@
       "details": null,
       "cost_usd": 0.6231165999999999,
       "total_tokens": 2450
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-30T13:32:44Z",
-      "duration_seconds": 15.6,
-      "status": "error",
-      "summary": "",
-      "details": null,
-      "errors": [
-        "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your weekly limit resets 4am (America/Bogota)"
-      ]
     }
   ]
 }
