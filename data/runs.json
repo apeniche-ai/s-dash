@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-14T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-14T14:15:01Z",
       "duration_seconds": 1.1,
@@ -4954,16 +4962,6 @@
       "errors": [
         "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your weekly limit resets 4am (America/Bogota)"
       ]
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-11-30T12:30:00Z",
-      "duration_seconds": 22.7,
-      "status": "success",
-      "summary": "I sent today's digest to the assistant channel, and Telegram confirmed it went through.",
-      "details": null,
-      "cost_usd": 0.2807986,
-      "total_tokens": 1223
     }
   ]
 }
