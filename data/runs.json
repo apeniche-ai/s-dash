@@ -173,10 +173,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-14T13:15:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 30.9,
+      "status": "success",
+      "summary": "I sent a short version of the Monday digest after the first send failed. The first Telegram attempt, the full digest, returned \"fetch failed\". The retry went through, but it dropped the \"Soren added t",
+      "details": null,
+      "cost_usd": 0.3385266,
+      "total_tokens": 2279
     },
     {
       "agent": "pr-reviewer",
