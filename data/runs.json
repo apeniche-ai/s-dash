@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-14T14:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-14T13:36:11Z",
       "duration_seconds": 1.4,
@@ -4951,17 +4959,6 @@
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T11:32:18Z",
       "duration_seconds": 16.3,
-      "status": "error",
-      "summary": "",
-      "details": null,
-      "errors": [
-        "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your weekly limit resets 4am (America/Bogota)"
-      ]
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-30T11:30:01Z",
-      "duration_seconds": 16.0,
       "status": "error",
       "summary": "",
       "details": null,
