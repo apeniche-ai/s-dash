@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-14T13:01:44Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 344.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5149 [TTPAI-496] Fix KB answer keys, tables, passage edits and source-type filters → Approved + Browser QA Skipped (backend knowledge-base pipeline; local bundle missing gems)",
+      "details": null,
+      "cost_usd": 2.0177836,
+      "total_tokens": 18701
     },
     {
       "agent": "pr-follow-up-check",
