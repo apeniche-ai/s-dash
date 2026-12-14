@@ -165,10 +165,12 @@
     {
       "agent": "weekly-vp-performance-edge",
       "timestamp": "2026-12-14T13:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly VP Performance Edge...",
-      "details": null
+      "duration_seconds": 344.5,
+      "status": "success",
+      "summary": "I sent this week's brief to the career channel on the first try, and saved it to the list of past briefs so future runs won't repeat it.",
+      "details": null,
+      "cost_usd": 2.0291707999999997,
+      "total_tokens": 19559
     },
     {
       "agent": "weekly-team-shipping-report",
