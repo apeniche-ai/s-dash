@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-14T13:36:11Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-14T13:35:44Z",
       "duration_seconds": 24.8,
@@ -4954,17 +4962,6 @@
       "agent": "pr-reviewer",
       "timestamp": "2026-11-30T11:30:01Z",
       "duration_seconds": 16.0,
-      "status": "error",
-      "summary": "",
-      "details": null,
-      "errors": [
-        "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your weekly limit resets 4am (America/Bogota)"
-      ]
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-30T11:02:39Z",
-      "duration_seconds": 15.9,
       "status": "error",
       "summary": "",
       "details": null,
