@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-14T15:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 216.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5149 [TTPAI-496] Fix KB answer keys, tables, passage edits and source-type filters → Approved + Browser QA Skipped (backend-only; local env can't boot Rails)",
+      "details": null,
+      "cost_usd": 1.7149740000000002,
+      "total_tokens": 12059
     },
     {
       "agent": "pr-reviewer",
