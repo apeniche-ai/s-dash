@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-14T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 246.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5147 [TTPAI-501] Clears a failed call's error when the retried summary check stops before calling the model → Approved + Browser QA Skipped (background-job only)",
+      "details": null,
+      "cost_usd": 1.2115652000000001,
+      "total_tokens": 6894
     },
     {
       "agent": "pr-reviewer",
