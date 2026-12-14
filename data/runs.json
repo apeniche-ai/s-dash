@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-14T19:00:22Z",
+      "duration_seconds": 1.2,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-14T19:00:01Z",
       "duration_seconds": 20.4,
@@ -4930,16 +4938,6 @@
       "details": null,
       "cost_usd": 1.3822804,
       "total_tokens": 9055
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-11-30T14:30:00Z",
-      "duration_seconds": 20.3,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.4577752,
-      "total_tokens": 337
     }
   ]
 }
