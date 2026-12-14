@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-14T20:15:02Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-14T20:00:02Z",
       "duration_seconds": 1.5,
@@ -4924,16 +4932,6 @@
       "details": null,
       "cost_usd": 1.4242733999999997,
       "total_tokens": 9887
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-30T15:30:01Z",
-      "duration_seconds": 300.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5060 [6655] Keeps the whole Recurly history of every account before Recurly is turned off → Changes Requested (imported Recurly payments get newer ids than the migration's placeholder",
-      "details": null,
-      "cost_usd": 1.8911528000000002,
-      "total_tokens": 17489
     }
   ]
 }
