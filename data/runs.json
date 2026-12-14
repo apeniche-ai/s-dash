@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-14T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 244.4,
+      "status": "success",
+      "summary": "queued: a part-time CTO/advisor role on Braintrust (job 18187) that I checked on the live pages tonight. It pays $150–220/hr for about 5 hrs/week after a paid trial, and Braintrust pays Colombian bank",
+      "details": null,
+      "cost_usd": 2.223855199999999,
+      "total_tokens": 16934
     },
     {
       "agent": "passive-income-research-loop",
