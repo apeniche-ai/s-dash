@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "weekly-team-shipping-report",
+      "timestamp": "2026-12-14T13:15:31Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Weekly Team Shipping Report...",
+      "details": null
+    },
+    {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-14T13:15:00Z",
       "duration_seconds": null,
@@ -4960,17 +4968,6 @@
       "details": null,
       "cost_usd": 0.550735,
       "total_tokens": 164
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-11-30T10:32:27Z",
-      "duration_seconds": 15.8,
-      "status": "error",
-      "summary": "",
-      "details": null,
-      "errors": [
-        "Claude Code rate limited: You've hit your monthly spend limit · raise it at claude.ai/settings/usage?from=cc_cli_limit_message · your weekly limit resets 4am (America/Bogota)"
-      ]
     }
   ]
 }
