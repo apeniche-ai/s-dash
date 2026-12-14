@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-14T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 122.3,
+      "status": "success",
+      "summary": "No idea went to Amaury this run. It was the first of today's four tries (3 AM Bogotá), and nothing reached \"Strong\", so I saved the best candidate for the later tries.",
+      "details": null,
+      "cost_usd": 1.1265658,
+      "total_tokens": 7693
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
