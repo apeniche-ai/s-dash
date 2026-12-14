@@ -165,10 +165,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-14T13:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 102.9,
+      "status": "success",
+      "summary": "I sent one alert to the PR Reviews channel on Telegram, and it was delivered.",
+      "details": null,
+      "cost_usd": 0.7594260000000002,
+      "total_tokens": 3380
     },
     {
       "agent": "pr-reviewer",
