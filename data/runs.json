@@ -165,10 +165,12 @@
     {
       "agent": "weekly-goal-review",
       "timestamp": "2026-12-14T14:05:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly Goal Review...",
-      "details": null
+      "duration_seconds": 26.1,
+      "status": "success",
+      "summary": "I didn't send Amaury anything this week. Nothing changed, and an unchanged status report isn't supposed to go out.",
+      "details": null,
+      "cost_usd": 0.5717750000000001,
+      "total_tokens": 1460
     },
     {
       "agent": "pr-reviewer",
