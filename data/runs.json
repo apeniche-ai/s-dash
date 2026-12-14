@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-14T12:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-14T12:00:01Z",
       "duration_seconds": 199.5,
       "status": "success",
@@ -4964,16 +4972,6 @@
       "details": null,
       "cost_usd": 1.3304242,
       "total_tokens": 7777
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-11-30T07:00:00Z",
-      "duration_seconds": 50.7,
-      "status": "success",
-      "summary": "silent: I held as planned because no check was due tonight, and nothing new has come from Amaury since Sep 15; tomorrow's run does the Mercor listings check.",
-      "details": null,
-      "cost_usd": 0.6053744000000001,
-      "total_tokens": 1814
     }
   ]
 }
