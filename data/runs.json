@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T12:30:03Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 367.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5139 [TTPAI-500] Fill and judge the GMAT and GRE exercise bank from the ranked list → Approved + Browser QA Skipped (offline data migrations only)",
+      "details": null,
+      "cost_usd": 1.2697710000000002,
+      "total_tokens": 6995
     },
     {
       "agent": "pr-reviewer",
