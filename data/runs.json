@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T15:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 195.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5153 [6701] Speed up the note highlighting pass on lessons → Approved + Browser QA Skipped (env: local bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.1251584000000001,
+      "total_tokens": 5084
     },
     {
       "agent": "pr-reviewer",
