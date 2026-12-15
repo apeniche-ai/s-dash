@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T14:03:15Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-15T14:00:01Z",
       "duration_seconds": 192.1,
@@ -4924,16 +4932,6 @@
       "details": null,
       "cost_usd": 1.3611457999999999,
       "total_tokens": 6945
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T10:00:02Z",
-      "duration_seconds": 303.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5031 [TTPAI-415] Admin editor for the support knowledge base → Approved + Browser QA Skipped (local Rails env can't boot) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.4442450000000002,
-      "total_tokens": 8402
     }
   ]
 }
