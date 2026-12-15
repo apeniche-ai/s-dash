@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T16:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-15T16:00:02Z",
       "duration_seconds": 245.3,
       "status": "success",
@@ -4922,16 +4930,6 @@
       "details": null,
       "cost_usd": 0.6644769999999999,
       "total_tokens": 2608
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T12:30:25Z",
-      "duration_seconds": 260.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5085 [TTPAI-455] Logs a chat turn that sends an unread upload again as a turn with an attachment → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.1805914000000002,
-      "total_tokens": 5792
     }
   ]
 }
