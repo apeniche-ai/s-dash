@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T19:00:55Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 199.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5160 [6701] Stop rendering the lesson when a note is edited → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
+      "details": null,
+      "cost_usd": 1.1621876,
+      "total_tokens": 5100
     },
     {
       "agent": "passive-income-research-loop",
