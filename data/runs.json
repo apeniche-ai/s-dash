@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-15T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 71.9,
+      "status": "success",
+      "summary": "None of today's four tries found a Strong idea, so this noon try sent the best one of the day, rated \"Worth a look\": a paid Rails gem that copies a small slice of production Postgres into a dev databa",
+      "details": null,
+      "cost_usd": 0.8152572,
+      "total_tokens": 3885
     },
     {
       "agent": "pr-reviewer",
