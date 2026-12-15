@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T18:00:04Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 222.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5158 [6701] Run fewer queries when the study plan refreshes → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
+      "details": null,
+      "cost_usd": 1.2011958000000003,
+      "total_tokens": 6759
     },
     {
       "agent": "slack-watch",
