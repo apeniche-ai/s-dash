@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T13:31:09Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 261.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416/419] Admin AI Dashboard: Cost & Quality Tabs → Approved + Browser QA Skipped (local bundle missing gems) (⚠️ no Jira context)",
+      "details": null,
+      "cost_usd": 1.3681234000000002,
+      "total_tokens": 7958
     },
     {
       "agent": "slack-watch",
