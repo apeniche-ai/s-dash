@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T11:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 696.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Changes Requested (the PR's own RubyLLM guard spec fails since master ",
+      "details": null,
+      "cost_usd": 2.3143393999999997,
+      "total_tokens": 19523
     },
     {
       "agent": "pr-reviewer",
