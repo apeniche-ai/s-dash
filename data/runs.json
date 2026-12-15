@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T20:30:30Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-15T20:30:01Z",
       "duration_seconds": 28.1,
@@ -4926,14 +4934,6 @@
       "details": null,
       "cost_usd": 0.2451408,
       "total_tokens": 271
-    },
-    {
-      "agent": "admissions-pr-reviewer",
-      "timestamp": "2026-12-01T17:15:01Z",
-      "duration_seconds": 1.1,
-      "status": "success",
-      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
