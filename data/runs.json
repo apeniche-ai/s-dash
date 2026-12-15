@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T18:30:04Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 207.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5159 [6701] Compute lesson example numbers once per lesson → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
+      "details": null,
+      "cost_usd": 1.1581360000000003,
+      "total_tokens": 5710
     },
     {
       "agent": "pr-reviewer",
