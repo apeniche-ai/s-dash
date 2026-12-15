@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T20:00:05Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-15T19:30:04Z",
       "duration_seconds": 289.6,
       "status": "success",
@@ -4922,16 +4930,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T16:00:01Z",
-      "duration_seconds": 349.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5082 [6670] Send dead purchase links to the plans page → Approved + Browser QA Skipped (local env missing gems)",
-      "details": null,
-      "cost_usd": 1.4130518000000003,
-      "total_tokens": 7022
     }
   ]
 }
