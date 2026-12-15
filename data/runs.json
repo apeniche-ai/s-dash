@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T16:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 245.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5155 [6701] Load Chapter Tests page data in a few queries → Approved + Browser QA Skipped (env: local bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.189751,
+      "total_tokens": 5551
     },
     {
       "agent": "pr-reviewer",
