@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-15T14:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T13:31:09Z",
       "duration_seconds": 261.2,
@@ -4924,16 +4932,6 @@
       "details": null,
       "cost_usd": 1.4442450000000002,
       "total_tokens": 8402
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-01T08:00:01Z",
-      "duration_seconds": 90.9,
-      "status": "success",
-      "summary": "I scanned 7 sources (Hacker News Show, Ask and front page, Lobsters, and the Anthropic, OpenAI and Google changelogs) and wrote no findings. All 5 possible ideas failed the filter: a repeat of the com",
-      "details": null,
-      "cost_usd": 1.0171174,
-      "total_tokens": 4656
     }
   ]
 }
