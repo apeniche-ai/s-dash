@@ -165,10 +165,12 @@
     {
       "agent": "slack-watch",
       "timestamp": "2026-12-15T13:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Slack Watch...",
-      "details": null
+      "duration_seconds": 65.1,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.2440664,
+      "total_tokens": 249
     },
     {
       "agent": "daily-todo-digest",
