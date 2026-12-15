@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T12:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 280.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5151 [6701] Stop asking S3 if a vocab picture exists → Approved + Browser QA Skipped (local env missing gems)",
+      "details": null,
+      "cost_usd": 1.6569315999999996,
+      "total_tokens": 10059
     },
     {
       "agent": "pr-reviewer",
