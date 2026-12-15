@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T15:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-15T15:00:02Z",
       "duration_seconds": 195.8,
       "status": "success",
@@ -4922,16 +4930,6 @@
       "details": null,
       "cost_usd": 0.3048544,
       "total_tokens": 1184
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T12:00:02Z",
-      "duration_seconds": 221.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5084 [TTPAI-440] Fix a retried chart question rejected as a slot collision → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.2160078,
-      "total_tokens": 6269
     }
   ]
 }
