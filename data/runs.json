@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-15T19:00:55Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-15T19:00:02Z",
       "duration_seconds": 52.0,
@@ -4922,16 +4930,6 @@
       "details": null,
       "cost_usd": 1.3877578,
       "total_tokens": 9362
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T15:00:02Z",
-      "duration_seconds": 336.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5088 [6671] Stop saved cards from saving on load and match duplicates on removed cards → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.5827786,
-      "total_tokens": 10162
     }
   ]
 }
