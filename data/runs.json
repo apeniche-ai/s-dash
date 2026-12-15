@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T20:00:05Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 282.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5162 [6701] Close five small security holes → Approved + Browser QA Skipped (local Rails can't boot until `bundle install`)",
+      "details": null,
+      "cost_usd": 1.4389308,
+      "total_tokens": 8768
     },
     {
       "agent": "pr-reviewer",
