@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T17:30:03Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 488.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5157 [6701] Remove unused work from frequent background requests → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
+      "details": null,
+      "cost_usd": 1.5480554,
+      "total_tokens": 9350
     },
     {
       "agent": "admissions-pr-reviewer",
