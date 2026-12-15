@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-15T13:15:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-15T13:02:35Z",
       "duration_seconds": 220.4,
@@ -4924,16 +4932,6 @@
       "details": null,
       "cost_usd": 0.5495110000000001,
       "total_tokens": 152
-    },
-    {
-      "agent": "goal-progress-reconciliation",
-      "timestamp": "2026-12-01T02:30:00Z",
-      "duration_seconds": 13.0,
-      "status": "success",
-      "summary": "I ran tonight's goal check (Monday, Nov 30, 9:30 PM). No goal tasks changed, so I didn't send a Telegram message.",
-      "details": null,
-      "cost_usd": 0.3686214,
-      "total_tokens": 203
     }
   ]
 }
