@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T14:30:02Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-16T14:30:02Z",
       "duration_seconds": null,
@@ -4922,16 +4930,6 @@
       "details": null,
       "cost_usd": 0.31338799999999994,
       "total_tokens": 1722
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T12:00:02Z",
-      "duration_seconds": 290.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5086 [TTPAI-462] Fix admin Settings losing 11 text fields on save → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.5040033999999998,
-      "total_tokens": 9928
     }
   ]
 }
