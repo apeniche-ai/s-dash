@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T18:30:01Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-16T18:00:02Z",
       "duration_seconds": 1.5,
       "status": "success",
@@ -4910,16 +4918,6 @@
       "details": null,
       "cost_usd": 1.4737796,
       "total_tokens": 8863
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T15:00:02Z",
-      "duration_seconds": 267.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5033 [TTPAI-410] Take reported questions out of practice → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.1396470000000003,
-      "total_tokens": 5420
     }
   ]
 }
