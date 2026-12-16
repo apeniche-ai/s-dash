@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T19:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-16T19:00:34Z",
       "duration_seconds": 337.0,
       "status": "success",
@@ -4908,16 +4916,6 @@
       "details": null,
       "cost_usd": 1.613811,
       "total_tokens": 13256
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T16:30:02Z",
-      "duration_seconds": 249.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5094 [TTPAI-471] Stop the bank import from bringing back the original text of a question an editor rewrote → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.3101508000000002,
-      "total_tokens": 6797
     }
   ]
 }
