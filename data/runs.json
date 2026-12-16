@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T10:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-16T10:00:02Z",
       "duration_seconds": 243.8,
       "status": "success",
@@ -4930,16 +4938,6 @@
       "details": null,
       "cost_usd": 0.8050149999999999,
       "total_tokens": 5119
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-01T21:00:01Z",
-      "duration_seconds": 381.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5060 [6655] Keeps the whole Recurly history of every account before Recurly is turned off → Approved + Browser QA Skipped (admin-only, needs imported Recurly data)",
-      "details": null,
-      "cost_usd": 2.2259838000000003,
-      "total_tokens": 15879
     }
   ]
 }
