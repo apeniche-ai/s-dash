@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-16T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 100.0,
+      "status": "success",
+      "summary": "silent: I checked all 169 live listings on the Braintrust job board (a freelance marketplace), and none pays over $150/hr while also being open to Colombia, so there's nothing to send.",
+      "details": null,
+      "cost_usd": 1.06599,
+      "total_tokens": 6121
     },
     {
       "agent": "passive-income-research-loop",
