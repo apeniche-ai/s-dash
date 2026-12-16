@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-16T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 105.0,
+      "status": "success",
+      "summary": "I didn't send anything on this 9 AM try because nothing reached Strong. I checked today's Postgres Weekly (a year-in-review issue with nothing new) and searched recent Hacker News comments for people ",
+      "details": null,
+      "cost_usd": 1.0076226,
+      "total_tokens": 4743
     },
     {
       "agent": "pr-reviewer",
