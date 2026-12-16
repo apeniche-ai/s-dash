@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-16T08:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 198.5,
+      "status": "success",
+      "summary": "Nothing was sent on this first try (3 AM), because the best idea I found only rates \"Long shot\". I saved it for the later tries: a paid Rails add-on that lets a software company export each customer's",
+      "details": null,
+      "cost_usd": 1.2645024000000002,
+      "total_tokens": 10509
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
