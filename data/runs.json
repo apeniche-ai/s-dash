@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T16:30:01Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-16T16:00:02Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4916,16 +4924,6 @@
       "details": null,
       "cost_usd": 0.2389692,
       "total_tokens": 206
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T13:01:21Z",
-      "duration_seconds": 303.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5039 [TTPAI-424] Check the teaching in verbal solutions → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.6594635999999996,
-      "total_tokens": 9922
     }
   ]
 }
