@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-16T11:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 124.3,
+      "status": "success",
+      "summary": "I didn't send anything on this 6 AM try because nothing new came close to Strong. I checked Zapier's Postgres listing, recurring Upwork jobs, and Anthropic's notes from Dec 15–16. Each lead ran into a",
+      "details": null,
+      "cost_usd": 1.3110466,
+      "total_tokens": 7777
     },
     {
       "agent": "pr-reviewer",
