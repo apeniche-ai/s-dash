@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-16T14:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-16T14:01:46Z",
       "duration_seconds": 1.3,
@@ -4926,16 +4934,6 @@
       "details": null,
       "cost_usd": 1.1874074000000001,
       "total_tokens": 5332
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T11:00:24Z",
-      "duration_seconds": 351.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5042 [TTPAI-423] Rewrite a failed bank question, check the copy, and swap it in on a pass → Approved + Browser QA Skipped (local Rails bundle needs `bundle install`)",
-      "details": null,
-      "cost_usd": 1.8954414000000002,
-      "total_tokens": 13830
     }
   ]
 }
