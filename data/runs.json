@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-16T20:00:02Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-16T19:30:02Z",
       "duration_seconds": 194.9,
       "status": "success",
@@ -4908,16 +4916,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-02T17:00:02Z",
-      "duration_seconds": 344.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5096 [6668] Run billing jobs first and alert when the job queue backs up → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.613811,
-      "total_tokens": 13256
     }
   ]
 }
