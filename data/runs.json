@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-16T19:00:34Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 337.0,
+      "status": "success",
+      "summary": "Waiting for the last two CI jobs on #5139 to finish before I submit the verdict.",
+      "details": null,
+      "cost_usd": 1.6106627999999998,
+      "total_tokens": 11431
     },
     {
       "agent": "passive-income-research-loop",
