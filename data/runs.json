@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-16T11:02:30Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 339.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5166 [TTPAI-315] Removes specs that cannot fail from #4631 → Approved + Browser QA Skipped (test-only)",
+      "details": null,
+      "cost_usd": 1.289402,
+      "total_tokens": 7948
     },
     {
       "agent": "passive-income-research-loop",
