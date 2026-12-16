@@ -165,10 +165,12 @@
     {
       "agent": "slack-watch",
       "timestamp": "2026-12-16T17:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Slack Watch...",
-      "details": null
+      "duration_seconds": 27.0,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.2527298,
+      "total_tokens": 206
     },
     {
       "agent": "admissions-pr-reviewer",
