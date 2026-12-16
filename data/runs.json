@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-16T11:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-16T10:30:01Z",
       "duration_seconds": 187.2,
@@ -4930,16 +4938,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "maren-v0-launch-digest",
-      "timestamp": "2026-12-01T21:06:21Z",
-      "duration_seconds": 104.4,
-      "status": "success",
-      "summary": "I sent today's Maren update to Amaury's assistant channel, and Telegram confirmed it went through. Today's log is saved too.",
-      "details": null,
-      "cost_usd": 0.8050149999999999,
-      "total_tokens": 5119
     }
   ]
 }
