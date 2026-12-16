@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-16T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 52.9,
+      "status": "success",
+      "summary": "No try found a Strong idea today, so this noon try sent the day's best idea rated \"Worth a look.\" It's a paid Rails add-on that gives small hiring, lending and rental apps the steps Colorado's new AI ",
+      "details": null,
+      "cost_usd": 0.6444658,
+      "total_tokens": 3129
     },
     {
       "agent": "pr-reviewer",
