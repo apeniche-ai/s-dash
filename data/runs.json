@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-17T14:30:24Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 177.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5134 [TTPAI-482] Rebuild a KB question when its correct answer changes and give the generator fallback the full QC question → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.3358952,
+      "total_tokens": 7122
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
