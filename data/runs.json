@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-17T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 140.8,
+      "status": "success",
+      "summary": "silent: I checked every part-time CTO listing open to Latin America that showed up tonight. The best one, at Empirical (a Latin American contracting firm), is live, but it's an unpaid talent pool and ",
+      "details": null,
+      "cost_usd": 1.6105474000000002,
+      "total_tokens": 9225
     },
     {
       "agent": "passive-income-research-loop",
