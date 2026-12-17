@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-17T14:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-17T14:01:55Z",
       "duration_seconds": 315.3,
@@ -4898,16 +4906,6 @@
       "details": null,
       "cost_usd": 0.2962812,
       "total_tokens": 979
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-03T12:00:02Z",
-      "duration_seconds": 448.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5103 [TTPAI-465] Reserve the trial message at the tap → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.8850984000000002,
-      "total_tokens": 12750
     }
   ]
 }
