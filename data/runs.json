@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-17T14:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-17T14:15:01Z",
       "duration_seconds": 0.8,
@@ -4896,16 +4904,6 @@
       "details": null,
       "cost_usd": 2.2475759999999996,
       "total_tokens": 17024
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-12-03T12:30:01Z",
-      "duration_seconds": 21.2,
-      "status": "success",
-      "summary": "I sent today's digest to the assistant channel, and Telegram confirmed it went out.",
-      "details": null,
-      "cost_usd": 0.2962812,
-      "total_tokens": 979
     }
   ]
 }
