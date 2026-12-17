@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-17T14:01:55Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 315.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Approved + Browser QA Skipped (new commits only change tests and lint)",
+      "details": null,
+      "cost_usd": 1.6111022000000002,
+      "total_tokens": 9386
     },
     {
       "agent": "passive-income-discovery-scan",
