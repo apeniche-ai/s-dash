@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-17T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 113.4,
+      "status": "success",
+      "summary": "Try 3 didn't find a Strong idea, so Amaury got nothing this round. The best idea is still the Sage 50 developer API from try 2, but I've lowered its rating. Apideck, a funded company that sells connec",
+      "details": null,
+      "cost_usd": 1.2981486,
+      "total_tokens": 7934
     },
     {
       "agent": "slack-watch",
