@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-17T17:15:01Z",
+      "duration_seconds": 0.9,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-17T17:01:01Z",
       "duration_seconds": 1.4,
@@ -4890,16 +4898,6 @@
       "details": null,
       "cost_usd": 0.4911214,
       "total_tokens": 498
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-03T14:30:01Z",
-      "duration_seconds": 347.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5090 [6659] Mark the payment methods moved from Recurly for BillingCore 0.58.0 → Changes Requested (still pins BillingCore v0.57.0, so 3 of its own specs fail and the schema columns w",
-      "details": null,
-      "cost_usd": 1.7437927999999998,
-      "total_tokens": 11129
     }
   ]
 }
