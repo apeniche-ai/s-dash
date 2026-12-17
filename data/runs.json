@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-17T11:00:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 122.3,
+      "status": "success",
+      "summary": "Try 2 found no Strong idea, so Amaury got nothing this round. I saved the best candidate for the 9 AM and noon tries. It's a self-serve developer API for Sage 50, an old desktop accounting program. Th",
+      "details": null,
+      "cost_usd": 1.1436178,
+      "total_tokens": 6904
     },
     {
       "agent": "passive-income-research-loop",
