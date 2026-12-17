@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-17T15:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 347.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5167 [6417] Enforce student upload privacy in code → Approved + Browser QA Skipped (local Rails bundle out of date)",
+      "details": null,
+      "cost_usd": 1.710771,
+      "total_tokens": 8912
     },
     {
       "agent": "pr-reviewer",
