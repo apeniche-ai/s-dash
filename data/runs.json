@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-17T13:02:13Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-17T13:00:01Z",
       "duration_seconds": 131.5,
@@ -4900,16 +4908,6 @@
       "details": null,
       "cost_usd": 1.6371129999999996,
       "total_tokens": 8046
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-03T08:00:00Z",
-      "duration_seconds": 128.6,
-      "status": "success",
-      "summary": "I scanned 9 sources and no ideas passed the filter, so I wrote no findings. The sources were Hacker News (Show, Ask and the front page), Lobsters, Ruby Weekly, Postgres Weekly, and the Anthropic, Open",
-      "details": null,
-      "cost_usd": 1.1242998,
-      "total_tokens": 6795
     }
   ]
 }
