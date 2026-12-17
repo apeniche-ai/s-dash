@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-17T17:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-17T17:15:01Z",
       "duration_seconds": 0.9,
@@ -4888,16 +4896,6 @@
       "details": null,
       "cost_usd": 1.7703872000000003,
       "total_tokens": 12459
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-12-03T14:35:48Z",
-      "duration_seconds": 25.1,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.4911214,
-      "total_tokens": 498
     }
   ]
 }
