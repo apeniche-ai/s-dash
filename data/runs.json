@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-17T15:30:01Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-17T15:00:02Z",
       "duration_seconds": 347.6,
       "status": "success",
@@ -4896,16 +4904,6 @@
       "details": null,
       "cost_usd": 0.2407884,
       "total_tokens": 206
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-03T13:01:39Z",
-      "duration_seconds": 256.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5104 [TTPAI-477] Fix the Cost tab counting the chat content check file read under Without attachments → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.2589414,
-      "total_tokens": 7180
     }
   ]
 }
