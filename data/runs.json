@@ -165,10 +165,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-17T13:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 131.5,
+      "status": "success",
+      "summary": "I didn't send anything today. All 10 stuck PRs were already in an earlier alert, and none are newly stuck.",
+      "details": null,
+      "cost_usd": 0.9979792,
+      "total_tokens": 3472
     },
     {
       "agent": "pr-reviewer",
