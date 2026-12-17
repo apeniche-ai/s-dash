@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-17T22:00:02Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-17T21:30:02Z",
       "duration_seconds": 1.6,
       "status": "success",
@@ -4870,16 +4878,6 @@
       "details": null,
       "cost_usd": 1.0340144000000002,
       "total_tokens": 2959
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-03T19:30:02Z",
-      "duration_seconds": 177.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Approved + Browser QA Skipped (AI-generated output, can't reproduce on demand)",
-      "details": null,
-      "cost_usd": 1.415676,
-      "total_tokens": 10959
     }
   ]
 }
