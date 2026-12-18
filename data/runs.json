@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-18T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 128.6,
+      "status": "success",
+      "summary": "Nothing sent: this was try 1 of 4 (3 AM Bogotá) and it didn't turn up a Strong idea. The best find is saved for the 6 AM try, rated \"Worth a look\": a phone app for countries that are switching on aver",
+      "details": null,
+      "cost_usd": 1.2831374,
+      "total_tokens": 8092
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
