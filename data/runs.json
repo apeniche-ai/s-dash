@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-follow-up-check",
+      "timestamp": "2026-12-18T13:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Follow-up Check...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-18T12:30:02Z",
       "duration_seconds": 371.2,
@@ -4868,16 +4876,6 @@
       "details": null,
       "cost_usd": 2.2541642,
       "total_tokens": 14438
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T10:00:02Z",
-      "duration_seconds": 310.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5053 [6593] Add Key Formulas to the Lesson Tools sidebar and the Key Formulas Hub → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.5092894000000003,
-      "total_tokens": 9419
     }
   ]
 }
