@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-18T10:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-18T08:00:01Z",
       "duration_seconds": 128.6,
@@ -4868,16 +4876,6 @@
       "details": null,
       "cost_usd": 2.1172958,
       "total_tokens": 15609
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-03T22:00:10Z",
-      "duration_seconds": 274.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5110 [6682] Update lessons for Pearson VUE water bottle rules → Approved + Browser QA Skipped (local Rails env missing gems)",
-      "details": null,
-      "cost_usd": 1.1388846,
-      "total_tokens": 6680
     }
   ]
 }
