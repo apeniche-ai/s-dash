@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-18T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-18T14:15:02Z",
       "duration_seconds": 1.5,
@@ -4866,16 +4874,6 @@
       "details": null,
       "cost_usd": 1.4560936000000002,
       "total_tokens": 10879
-    },
-    {
-      "agent": "pr-follow-up-check",
-      "timestamp": "2026-12-04T13:00:01Z",
-      "duration_seconds": 77.2,
-      "status": "success",
-      "summary": "I didn't send a Telegram message this run, because no PR became stuck since the last check.",
-      "details": null,
-      "cost_usd": 0.626555,
-      "total_tokens": 1889
     }
   ]
 }
