@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-18T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 124.2,
+      "status": "success",
+      "summary": "Nothing sent on this run. This was the third of today's four tries (9 AM Bogotá), and it didn't find a Strong idea.",
+      "details": null,
+      "cost_usd": 1.0473138000000002,
+      "total_tokens": 6552
     },
     {
       "agent": "pr-reviewer",
