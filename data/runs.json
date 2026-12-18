@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-18T14:15:02Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-18T14:02:06Z",
       "duration_seconds": 313.7,
@@ -4868,16 +4876,6 @@
       "details": null,
       "cost_usd": 0.626555,
       "total_tokens": 1889
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T12:30:24Z",
-      "duration_seconds": 424.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5115 [TTPAI-478] Link each key formula to the lessons that teach or use it, and keeps the links current → Approved + Browser QA Skipped (no screen in ticket, local env missing gems)",
-      "details": null,
-      "cost_usd": 2.1939760000000006,
-      "total_tokens": 21005
     }
   ]
 }
