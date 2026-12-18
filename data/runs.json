@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-18T16:00:02Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-18T15:30:03Z",
       "duration_seconds": 1.7,
       "status": "success",
@@ -4862,16 +4870,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T14:00:01Z",
-      "duration_seconds": 274.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5114 [TTPAI-468] Keep a skip saved while the video job runs → Changes Requested (refresh_text! second pass overwrites a skip saved during the first pass) + Browser QA Skipped (backend",
-      "details": null,
-      "cost_usd": 1.3973159999999998,
-      "total_tokens": 10227
     }
   ]
 }
