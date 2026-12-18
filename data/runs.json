@@ -165,10 +165,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-18T13:16:10Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 18.8,
+      "status": "success",
+      "summary": "I didn't send a digest today, because nothing has changed since the last one.",
+      "details": null,
+      "cost_usd": 0.28363320000000003,
+      "total_tokens": 716
     },
     {
       "agent": "performance-check-in-(fri)",
