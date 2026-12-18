@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-18T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 206.5,
+      "status": "success",
+      "summary": "silent — I went through all 398 open roles on micro1, a platform that pays experts to check AI output. One role fits him well: a $240–280/hr software engineer role reviewing AI-written design and migr",
+      "details": null,
+      "cost_usd": 1.6468786000000002,
+      "total_tokens": 11445
     },
     {
       "agent": "passive-income-research-loop",
