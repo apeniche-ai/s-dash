@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-18T03:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Research Loop...",
-      "details": null
+      "duration_seconds": 28.1,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.5733788000000001,
+      "total_tokens": 462
     },
     {
       "agent": "goal-progress-reconciliation",
