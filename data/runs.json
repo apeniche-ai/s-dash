@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-18T18:00:02Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-18T17:30:29Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4860,16 +4868,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T16:30:02Z",
-      "duration_seconds": 286.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5111 [6681] Add Affirm as a payment option at checkout → Approved + Browser QA Skipped (local app can't start: gems missing)",
-      "details": null,
-      "cost_usd": 1.52742,
-      "total_tokens": 7986
     }
   ]
 }
