@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-18T14:02:06Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 313.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5167 [6417] Enforce student upload privacy in code → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.8326504000000001,
+      "total_tokens": 12418
     },
     {
       "agent": "passive-income-discovery-scan",
