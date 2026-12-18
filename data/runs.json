@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-18T10:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 169.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5126 [TTPAI-358] Staff see struggling students from a daily saved check → Approved + Browser QA Skipped (local env broken)",
+      "details": null,
+      "cost_usd": 1.3170902,
+      "total_tokens": 6328
     },
     {
       "agent": "passive-income-discovery-scan",
