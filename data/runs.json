@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-18T13:30:28Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-18T13:30:00Z",
       "duration_seconds": 26.5,
@@ -4868,16 +4876,6 @@
       "details": null,
       "cost_usd": 1.439367,
       "total_tokens": 11406
-    },
-    {
-      "agent": "performance-check-in-(fri)",
-      "timestamp": "2026-12-04T11:35:57Z",
-      "duration_seconds": 69.1,
-      "status": "success",
-      "summary": "I sent this Friday's coaching note to the Coaching channel, and Telegram confirmed it was delivered.",
-      "details": null,
-      "cost_usd": 0.8318637999999999,
-      "total_tokens": 3634
     }
   ]
 }
