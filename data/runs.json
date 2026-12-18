@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-18T13:16:10Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "performance-check-in-(fri)",
       "timestamp": "2026-12-18T13:15:00Z",
       "duration_seconds": 68.9,
@@ -4868,16 +4876,6 @@
       "details": null,
       "cost_usd": 1.945557,
       "total_tokens": 13270
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T11:00:22Z",
-      "duration_seconds": 163.5,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5112 [TTPAI-467] Fix one broken KB answer change stopping deploys → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.418125,
-      "total_tokens": 8535
     }
   ]
 }
