@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-18T15:30:03Z",
+      "duration_seconds": 1.7,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-18T15:00:02Z",
       "duration_seconds": 2.1,
       "status": "success",
@@ -4864,16 +4872,6 @@
       "details": null,
       "cost_usd": 1.3973159999999998,
       "total_tokens": 10227
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-04T13:30:25Z",
-      "duration_seconds": 217.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5116 [TTPAI-473] Stop table cells marked \"nowrap\" from showing their raw HTML in the question text the AI reads → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.1091507999999999,
-      "total_tokens": 4955
     }
   ]
 }
