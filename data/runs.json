@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-19T14:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-19T11:02:42Z",
       "duration_seconds": 25.3,
@@ -4866,16 +4874,6 @@
       "details": null,
       "cost_usd": 0.6576135999999999,
       "total_tokens": 1893
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-12-05T03:00:01Z",
-      "duration_seconds": 21.5,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.5561376000000001,
-      "total_tokens": 156
     }
   ]
 }
