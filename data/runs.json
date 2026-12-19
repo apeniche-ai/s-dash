@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-19T23:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
+      "agent": "passive-income-research-loop",
       "timestamp": "2026-12-19T19:00:01Z",
       "duration_seconds": 23.1,
       "status": "success",
@@ -4866,16 +4874,6 @@
       "details": null,
       "cost_usd": 0.5495302000000001,
       "total_tokens": 110
-    },
-    {
-      "agent": "system-health-audit",
-      "timestamp": "2026-12-05T15:00:01Z",
-      "duration_seconds": 33.1,
-      "status": "success",
-      "summary": "The audit found nothing new that is broken or degraded. I created no suggestions and sent no Telegram message. The overall score is 9/10, the same as last week.",
-      "details": null,
-      "cost_usd": 0.40594040000000003,
-      "total_tokens": 2583
     }
   ]
 }
