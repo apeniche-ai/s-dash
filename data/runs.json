@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-19T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 205.4,
+      "status": "success",
+      "summary": "I sent nothing on try 1 (3 AM) because nothing reached Strong. I saved the best candidate for the later tries, rated \"Worth a look\" at the low end. It's a quotes-and-invoices phone app for Spanish tra",
+      "details": null,
+      "cost_usd": 1.3043686,
+      "total_tokens": 9514
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
