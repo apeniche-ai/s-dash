@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-20T14:00:21Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "side-income-delivery-(morning)",
       "timestamp": "2026-12-20T14:00:01Z",
       "duration_seconds": 20.4,
@@ -4866,16 +4874,6 @@
       "errors": [
         "System sleep detected mid-run (gap of 35.4s between heartbeat ticks). Aborting; next scheduled tick will run cleanly."
       ]
-    },
-    {
-      "agent": "side-income-delivery-(morning)",
-      "timestamp": "2026-12-06T14:00:06Z",
-      "duration_seconds": 85.7,
-      "status": "success",
-      "summary": "**Not sent.** The Soren tool server didn't connect (it timed out after 30 seconds), so I couldn't look up the queued message or send anything to Telegram.",
-      "details": null,
-      "cost_usd": 0.4054542,
-      "total_tokens": 377
     }
   ]
 }
