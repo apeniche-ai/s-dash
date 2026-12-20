@@ -165,10 +165,12 @@
     {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-20T02:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Goal Progress Reconciliation...",
-      "details": null
+      "duration_seconds": 17.4,
+      "status": "success",
+      "summary": "I ran tonight's goal check (Saturday, Dec 19, 9:30 PM). No goal tasks changed, so I didn't send Amaury a Telegram message.",
+      "details": null,
+      "cost_usd": 0.38130359999999996,
+      "total_tokens": 250
     },
     {
       "agent": "passive-income-research-loop",
