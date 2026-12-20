@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-20T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 76.4,
+      "status": "success",
+      "summary": "No try today found a Strong idea, so this noon try sent Amaury the day's best one, rated \"Worth a look.\" It's a paid API that gives developers eBay sold prices. It copies SoldComps, which made $83k in",
+      "details": null,
+      "cost_usd": 0.7866144000000003,
+      "total_tokens": 4247
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
