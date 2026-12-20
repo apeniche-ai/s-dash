@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-20T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 174.8,
+      "status": "success",
+      "summary": "I didn't send anything on try 1 (3 AM). The best find was only a Long shot: an app that alerts second-hand resellers the moment a good deal is posted. It copies Flipify, which made $17.6k in the last ",
+      "details": null,
+      "cost_usd": 1.6604511999999998,
+      "total_tokens": 9989
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
