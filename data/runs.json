@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-21T20:30:29Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-21T20:30:00Z",
       "duration_seconds": 27.8,
@@ -4879,16 +4887,6 @@
       "details": null,
       "cost_usd": 0.36826180000000003,
       "total_tokens": 240
-    },
-    {
-      "agent": "slack-watch",
-      "timestamp": "2026-12-07T23:30:01Z",
-      "duration_seconds": 24.3,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.2399606,
-      "total_tokens": 206
     }
   ]
 }
