@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-21T11:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 282.1,
+      "status": "success",
+      "summary": "Try 2 (6 AM) found nothing strong, so I sent Amaury nothing. Every new lead was already crowded: German and Belgian e-invoicing apps for Shopify stores, tools that let Claude mail a physical letter, A",
+      "details": null,
+      "cost_usd": 1.5383632000000003,
+      "total_tokens": 10776
     },
     {
       "agent": "pr-reviewer",
