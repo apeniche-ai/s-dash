@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-21T17:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 52.3,
+      "status": "success",
+      "summary": "No try today found a Strong idea, so on this final try I sent Amaury the day's best, rated \"Worth a look\": nightly backups with one-click restore for apps built on Base44, sold to people on plans that",
+      "details": null,
+      "cost_usd": 0.6799450000000001,
+      "total_tokens": 2871
     },
     {
       "agent": "pr-reviewer",
