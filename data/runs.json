@@ -165,10 +165,12 @@
     {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-21T13:16:44Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Daily Todo Digest...",
-      "details": null
+      "duration_seconds": 24.7,
+      "status": "success",
+      "summary": "I sent the Monday digest, because the weekly full-list rule applies today. Nothing is due and nothing changed.",
+      "details": null,
+      "cost_usd": 0.3335346,
+      "total_tokens": 1567
     },
     {
       "agent": "weekly-team-shipping-report",
