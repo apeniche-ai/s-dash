@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-21T11:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-21T10:30:02Z",
       "duration_seconds": 197.0,
@@ -4865,16 +4873,6 @@
       "details": null,
       "cost_usd": 1.4034492000000003,
       "total_tokens": 9383
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-07T11:00:23Z",
-      "duration_seconds": 184.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5014 [6569] Add the Error Tracker empty state → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.4688045999999995,
-      "total_tokens": 7938
     }
   ]
 }
