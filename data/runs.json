@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-21T10:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-21T08:00:00Z",
       "duration_seconds": 122.0,
@@ -4865,16 +4873,6 @@
       "details": null,
       "cost_usd": 0.5578500000000001,
       "total_tokens": 351
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-07T10:30:02Z",
-      "duration_seconds": 247.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5017 [TTPAI-400] Check a banked lesson summary when two students report it → Changes Requested (enqueue_resync still undefined until #5000 merges; PR's own job spec fails) + Browser Q",
-      "details": null,
-      "cost_usd": 1.3088562,
-      "total_tokens": 7807
     }
   ]
 }
