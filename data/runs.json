@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-21T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 195.2,
+      "status": "success",
+      "summary": "Try 3 (9 AM) didn't find a Strong idea, so nothing went to Amaury. I checked new travel, real-estate and finance businesses, fax tools for ChatGPT, and recent Hacker News threads. The best new lead wa",
+      "details": null,
+      "cost_usd": 1.3635889999999997,
+      "total_tokens": 9399
     },
     {
       "agent": "pr-reviewer",
