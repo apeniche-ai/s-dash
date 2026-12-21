@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-21T15:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 234.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5100 [6676] Drop the plan code config vars that no longer decide what a plan sells (part 3 of 3) → Approved + Browser QA Skipped (local Rails env missing gems)",
+      "details": null,
+      "cost_usd": 1.3509271999999999,
+      "total_tokens": 6425
     },
     {
       "agent": "pr-reviewer",
