@@ -165,10 +165,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2026-12-21T13:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 83.9,
+      "status": "success",
+      "summary": "I sent one message to the PR Reviews channel. PR #5142 has just become stuck, so it was the only one worth flagging.",
+      "details": null,
+      "cost_usd": 0.6482597999999999,
+      "total_tokens": 2086
     },
     {
       "agent": "pr-reviewer",
