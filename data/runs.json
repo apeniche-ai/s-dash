@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-21T14:30:21Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 369.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4832 [TTPAI-313/…][6537][6415] AI Fixes: Cost Reporting, Chat Content Guard, Chat Section Access, Figures in Chat, Student Uploads, Lesson Sync, Elo and Maren Errors → Changes Request",
+      "details": null,
+      "cost_usd": 1.9564704,
+      "total_tokens": 15175
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
