@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-21T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 117.1,
+      "status": "success",
+      "summary": "silent: A.Team, a network that matches senior engineers with client projects, failed his limits. Its own pages say most projects are full-time (about 40 hours a week), I found no project as small as 5",
+      "details": null,
+      "cost_usd": 1.278306,
+      "total_tokens": 6423
     },
     {
       "agent": "passive-income-research-loop",
