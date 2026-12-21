@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-21T11:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 192.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5165 [6701] Speed up the slowest student pages → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.2778689999999997,
+      "total_tokens": 6603
     },
     {
       "agent": "pr-reviewer",
