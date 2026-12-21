@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-21T17:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-21T17:15:01Z",
       "duration_seconds": 0.9,
@@ -4879,16 +4887,6 @@
       "details": null,
       "cost_usd": 1.6462416000000002,
       "total_tokens": 12135
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-07T19:30:08Z",
-      "duration_seconds": 629.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5118 [6689] Restrict CKEditor access to authorized staff → Approved + Browser QA Skipped (Playwright server didn't connect)",
-      "details": null,
-      "cost_usd": 1.8181986,
-      "total_tokens": 13234
     }
   ]
 }
