@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T18:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 246.1,
+      "status": "success",
+      "summary": "CI is still running on #5053. The background check will wake me when it finishes, and then I'll submit the review.",
+      "details": null,
+      "cost_usd": 1.6855026,
+      "total_tokens": 10312
     },
     {
       "agent": "pr-reviewer",
