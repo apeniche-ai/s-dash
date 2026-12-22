@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-22T22:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-22T21:30:02Z",
       "duration_seconds": 235.5,
       "status": "success",
@@ -4871,16 +4879,6 @@
       "details": null,
       "cost_usd": 2.164974,
       "total_tokens": 17126
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-09T10:00:02Z",
-      "duration_seconds": 453.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4883 [TTPAI-242][6292] Consolidates exercise bank and tabbed new example → Changes Requested (duplicate migration version 20261022120000 clashes with epic/ttpai-onboarding) + Browser ",
-      "details": null,
-      "cost_usd": 1.9689215999999998,
-      "total_tokens": 16594
     }
   ]
 }
