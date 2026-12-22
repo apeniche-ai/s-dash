@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-22T08:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-22T07:00:00Z",
       "duration_seconds": 261.5,
@@ -4873,16 +4881,6 @@
       "details": null,
       "cost_usd": 1.3406185999999998,
       "total_tokens": 7460
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T12:00:02Z",
-      "duration_seconds": 458.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Approved + Browser QA Skipped (no user-visible change since last appro",
-      "details": null,
-      "cost_usd": 2.109451000000001,
-      "total_tokens": 16598
     }
   ]
 }
