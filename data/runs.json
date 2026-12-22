@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-22T17:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T16:30:02Z",
       "duration_seconds": 1.4,
@@ -4863,16 +4871,6 @@
       "details": null,
       "cost_usd": 1.303329,
       "total_tokens": 6166
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T19:00:21Z",
-      "duration_seconds": 215.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5109 [TTPAI-481] Fix correct Personalized Examples being rejected as having duplicate options → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.401462,
-      "total_tokens": 6749
     }
   ]
 }
