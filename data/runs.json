@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-22T03:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-22T02:30:00Z",
       "duration_seconds": 16.9,
@@ -4873,16 +4881,6 @@
       "details": null,
       "cost_usd": 2.8374836,
       "total_tokens": 22522
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T11:00:23Z",
-      "duration_seconds": 256.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5102 [6678] Add Data Insights and Critical Reasoning tiles → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.2593911999999998,
-      "total_tokens": 7674
     }
   ]
 }
