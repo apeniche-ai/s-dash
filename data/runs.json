@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T14:30:30Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 220.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5174 [6728] Give Intercom only the signed-in student's data → Approved + Browser QA Skipped (local bundle not installed)",
+      "details": null,
+      "cost_usd": 1.283471,
+      "total_tokens": 8060
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
