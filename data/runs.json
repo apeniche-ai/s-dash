@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T22:30:12Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 235.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Approved + Browser QA Skipped (style-only change since my last approva",
+      "details": null,
+      "cost_usd": 1.2546766,
+      "total_tokens": 7393
     },
     {
       "agent": "pr-reviewer",
