@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T20:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 246.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5170 [6703] Add 2026 Wrapped year recap → Approved + Browser QA Skipped (local gems out of date)",
+      "details": null,
+      "cost_usd": 1.6015782,
+      "total_tokens": 10219
     },
     {
       "agent": "pr-reviewer",
