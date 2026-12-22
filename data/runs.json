@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-22T13:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-22T13:15:00Z",
       "duration_seconds": 18.0,
@@ -4869,16 +4877,6 @@
       "details": null,
       "cost_usd": 1.348556,
       "total_tokens": 9768
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T15:00:01Z",
-      "duration_seconds": 286.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5119 [6688] [6689] [6691] Security upgrades and fixes → Approved + Browser QA Skipped (local dev env missing gems)",
-      "details": null,
-      "cost_usd": 1.6669947999999997,
-      "total_tokens": 11113
     }
   ]
 }
