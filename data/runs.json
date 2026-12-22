@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T13:30:27Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 181.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4832 [TTPAI-313/…][6537][6415] AI Fixes: Cost Reporting, Chat Content Guard, Chat Section Access, Figures in Chat, Student Uploads, Lesson Sync, Elo and Maren Errors → Approved + Brow",
+      "details": null,
+      "cost_usd": 1.388165,
+      "total_tokens": 8214
     },
     {
       "agent": "slack-watch",
