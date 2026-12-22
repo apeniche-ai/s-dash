@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-22T08:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 152.6,
+      "status": "success",
+      "summary": "Try 1 of 4 found no Strong idea, so nothing went to Amaury. I saved the best find for the later tries, rated Long shot: a small alert for software makers who sell in the EU. Under the EU's Cyber Resil",
+      "details": null,
+      "cost_usd": 1.2401822,
+      "total_tokens": 8864
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
