@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T14:02:47Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 324.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5098 [6676] Let admins set what each billing plan sells → Approved + Browser QA Skipped (local bundle not installed)",
+      "details": null,
+      "cost_usd": 2.5560017999999993,
+      "total_tokens": 14737
     },
     {
       "agent": "passive-income-discovery-scan",
