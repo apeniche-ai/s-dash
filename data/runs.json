@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T21:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 266.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5098 [6676] Let admins set what each billing plan sells → Changes Requested (migration version 20261202150000 now duplicates one merged to master via #4883, failing CI database setup)",
+      "details": null,
+      "cost_usd": 1.5825536,
+      "total_tokens": 12559
     },
     {
       "agent": "pr-reviewer",
