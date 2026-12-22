@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-22T16:00:01Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-22T15:30:01Z",
       "duration_seconds": 1.1,
       "status": "success",
@@ -4867,16 +4875,6 @@
       "details": null,
       "cost_usd": 0.558812,
       "total_tokens": 332
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T18:30:02Z",
-      "duration_seconds": 366.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5122 [TTPAI-487] Fix the HELD tab acting on the wrong question when two share text → Approved + Browser QA Skipped (local Rails bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.8102413999999998,
-      "total_tokens": 13486
     }
   ]
 }
