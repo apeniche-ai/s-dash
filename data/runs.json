@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-22T14:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T14:02:47Z",
       "duration_seconds": 324.7,
@@ -4869,16 +4877,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T17:00:02Z",
-      "duration_seconds": 383.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5121 [6692] Reduce memory use on every page → Approved + Browser QA Skipped (local Rails bundle not installed)",
-      "details": null,
-      "cost_usd": 2.937616199999999,
-      "total_tokens": 23453
     }
   ]
 }
