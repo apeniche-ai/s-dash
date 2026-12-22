@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-22T14:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Delivery (morning)...",
-      "details": null
+      "duration_seconds": 29.1,
+      "status": "success",
+      "summary": "I didn't send anything. The two messages the overnight run had saved for delivery (the CornerStone CTO role and the clinical-trials tech lead role) already went out on Dec 14 and Dec 15. Nothing new h",
+      "details": null,
+      "cost_usd": 0.5591678,
+      "total_tokens": 517
     },
     {
       "agent": "admissions-pr-reviewer",
