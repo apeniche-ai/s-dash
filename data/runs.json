@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-22T23:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-22T23:00:01Z",
       "duration_seconds": 25.2,
@@ -4871,16 +4879,6 @@
       "details": null,
       "cost_usd": 1.23102,
       "total_tokens": 7492
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-09T11:00:24Z",
-      "duration_seconds": 314.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5128 [TTPAI-491] Open the answer pills for a typed reasoning label → Approved + Browser QA Skipped (local Rails bundle not installed)",
-      "details": null,
-      "cost_usd": 1.7963002000000001,
-      "total_tokens": 11812
     }
   ]
 }
