@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-22T21:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 235.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5090 [6659] Ask for a new payment method when a saved card or PayPal is removed outside the app → Approved + Browser QA Skipped (local env missing gems)",
+      "details": null,
+      "cost_usd": 1.8406090000000002,
+      "total_tokens": 10970
     },
     {
       "agent": "pr-reviewer",
