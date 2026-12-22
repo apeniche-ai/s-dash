@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-22T11:02:31Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-22T11:00:00Z",
       "duration_seconds": 150.4,
@@ -4873,16 +4881,6 @@
       "details": null,
       "cost_usd": 0.2790936,
       "total_tokens": 775
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-08T13:01:46Z",
-      "duration_seconds": 348.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4832 [TTPAI-313/351/326/340/308/343/344/354/357/377/383/384/375/386/325/321/310/367/376/387/401/402/403][6537][6415] AI Fixes: Cost Reporting, Chat Content Guard, Chat Section Access,",
-      "details": null,
-      "cost_usd": 1.5618952000000002,
-      "total_tokens": 11087
     }
   ]
 }
