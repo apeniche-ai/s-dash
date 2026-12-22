@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-22T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 165.3,
+      "status": "success",
+      "summary": "Try 3 of 4 found nothing Strong, so nothing went to Amaury. I saved a Long shot for the noon try: a simple task app for personal users stranded when Microsoft To Do shuts down in June 2027. The best i",
+      "details": null,
+      "cost_usd": 1.5835755999999999,
+      "total_tokens": 9873
     },
     {
       "agent": "pr-reviewer",
