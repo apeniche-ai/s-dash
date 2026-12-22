@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-22T11:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 150.4,
+      "status": "success",
+      "summary": "Try 2 of 4 found no Strong idea either, so nothing went to Amaury. I saved the best find for the later tries, rated \"Worth a look\" (low end). It's a drop-in replacement for Lemon Squeezy's license-key",
+      "details": null,
+      "cost_usd": 1.3169258,
+      "total_tokens": 8591
     },
     {
       "agent": "pr-reviewer",
