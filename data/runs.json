@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-23T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 113.8,
+      "status": "success",
+      "summary": "silent: Malt, a European freelance marketplace, does accept people based in Colombia, but it fails his $150/hr floor. Its live rate data puts Ruby developers with 15+ years at about $95/hr on average,",
+      "details": null,
+      "cost_usd": 1.1310685999999999,
+      "total_tokens": 5885
     },
     {
       "agent": "passive-income-research-loop",
