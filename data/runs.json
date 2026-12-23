@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-23T14:02:49Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 188.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5179 [TTPAI-504] Makes the quant judge tolerance relative so rounded irrational witnesses pass → Changes Requested (the new tests skip the <, <= and != checks, and the ticket owner st",
+      "details": null,
+      "cost_usd": 1.1688894,
+      "total_tokens": 9168
     },
     {
       "agent": "passive-income-discovery-scan",
