@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-23T13:01:35Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 493.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5177 [6728] Fix security findings from audit → Changes Requested (impersonation still skips the Users permission; background task lookup has no owner check) + Browser QA Skipped (loca",
+      "details": null,
+      "cost_usd": 4.157113,
+      "total_tokens": 32081
     },
     {
       "agent": "pr-follow-up-check",
