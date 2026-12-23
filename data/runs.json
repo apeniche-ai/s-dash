@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-23T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 385.8,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5175 [6730] Fix crashes on student pages → Approved + Browser QA Skipped (local Rails environment can't boot)",
+      "details": null,
+      "cost_usd": 2.2540994000000008,
+      "total_tokens": 17455
     },
     {
       "agent": "passive-income-discovery-scan",
