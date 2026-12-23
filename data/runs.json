@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-23T17:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 52.3,
+      "status": "success",
+      "summary": "This was the noon try, the last one today, and no try found a Strong idea. So I sent Amaury the best idea of the day, rated \"Worth a look, low end\". It's a cheap add-on for Stripe that turns invoices ",
+      "details": null,
+      "cost_usd": 0.7002414,
+      "total_tokens": 2880
     },
     {
       "agent": "pr-reviewer",
