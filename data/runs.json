@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-23T10:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-23T08:00:00Z",
       "duration_seconds": 109.3,
@@ -4871,16 +4879,6 @@
       "details": null,
       "cost_usd": 0.27827040000000003,
       "total_tokens": 654
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-09T13:01:17Z",
-      "duration_seconds": 245.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5131 [TTPAI-242] Fix QA findings in the consolidated exercise bank and tabbed new example → Approved + Browser QA Skipped (local Rails bundle missing gems) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.8520293999999997,
-      "total_tokens": 12793
     }
   ]
 }
