@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-23T22:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-23T21:30:03Z",
       "duration_seconds": 374.0,
       "status": "success",
@@ -4889,16 +4897,6 @@
       "details": null,
       "cost_usd": 1.5394743999999998,
       "total_tokens": 10297
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T11:00:25Z",
-      "duration_seconds": 396.5,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5103 [TTPAI-465] Reserve the trial message at the tap → Approved + Browser QA Skipped (dev server down)",
-      "details": null,
-      "cost_usd": 1.7666609999999998,
-      "total_tokens": 13708
     }
   ]
 }
