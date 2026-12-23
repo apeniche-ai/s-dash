@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-23T21:30:03Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 374.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Changes Requested (today's master merge turned 4 Services specs red; o",
+      "details": null,
+      "cost_usd": 2.1184302,
+      "total_tokens": 16883
     },
     {
       "agent": "pr-reviewer",
