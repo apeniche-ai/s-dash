@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-23T21:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 394.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5053 [6593] Add Key Formulas to the Lesson Tools sidebar and the Key Formulas Hub → Approved + Browser QA Skipped (local Rails bundle broken)",
+      "details": null,
+      "cost_usd": 2.0517703999999997,
+      "total_tokens": 17913
     },
     {
       "agent": "pr-reviewer",
