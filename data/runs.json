@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-23T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 167.1,
+      "status": "success",
+      "summary": "This was the 9 AM try. Nothing I found was Strong, so I sent Amaury nothing. I saved one weak idea (\"Long shot\"): a paid tool that moves a developer's AI coding setup from Claude Code to other coding ",
+      "details": null,
+      "cost_usd": 1.3769636,
+      "total_tokens": 7816
     },
     {
       "agent": "pr-reviewer",
