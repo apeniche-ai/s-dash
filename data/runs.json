@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-23T23:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-23T23:00:00Z",
       "duration_seconds": 22.8,
@@ -4889,16 +4897,6 @@
       "details": null,
       "cost_usd": 0.6784742,
       "total_tokens": 1790
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T12:30:01Z",
-      "duration_seconds": 273.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5126 [TTPAI-358] Staff see struggling students from a daily saved check → Approved + Browser QA Skipped (local Rails bundle not installed)",
-      "details": null,
-      "cost_usd": 1.9823222000000003,
-      "total_tokens": 13237
     }
   ]
 }
