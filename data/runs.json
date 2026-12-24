@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-24T12:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-24T12:00:02Z",
       "duration_seconds": 259.7,
       "status": "success",
@@ -4891,16 +4899,6 @@
       "details": null,
       "cost_usd": 1.0138834,
       "total_tokens": 5133
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T16:00:01Z",
-      "duration_seconds": 257.5,
-      "status": "success",
-      "summary": "No PRs to review — 67 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 1.1405522,
-      "total_tokens": 5145
     }
   ]
 }
