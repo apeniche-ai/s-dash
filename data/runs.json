@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T11:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 272.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5053 [6593] Add Key Formulas to the Lesson Tools sidebar and the Key Formulas Hub → Changes Requested (the new data migration fails without its four uncommitted JSON files, so every r",
+      "details": null,
+      "cost_usd": 1.750885,
+      "total_tokens": 12258
     },
     {
       "agent": "pr-reviewer",
