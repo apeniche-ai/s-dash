@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T14:30:26Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 155.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5182 [TTPAI-515] Refresh shared Claude Code instructions → Approved + Browser QA Skipped (docs-only)",
+      "details": null,
+      "cost_usd": 1.0728802,
+      "total_tokens": 4367
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
