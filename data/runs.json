@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-24T03:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-24T02:30:00Z",
       "duration_seconds": 16.9,
@@ -4889,16 +4897,6 @@
       "details": null,
       "cost_usd": 0.3006946,
       "total_tokens": 888
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T13:01:26Z",
-      "duration_seconds": 275.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5134 [TTPAI-482] Rebuild a KB question when its correct answer changes and give the generator fallback the full QC question → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.4526406,
-      "total_tokens": 8443
     }
   ]
 }
