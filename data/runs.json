@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-24T20:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T20:00:01Z",
       "duration_seconds": 1.2,
@@ -4875,16 +4883,6 @@
       "details": null,
       "cost_usd": 0.8683833999999999,
       "total_tokens": 5847
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T10:30:01Z",
-      "duration_seconds": 191.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5138 [TTPAI-483] Drops a Runway task that can no longer be read → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.2394308000000003,
-      "total_tokens": 7275
     }
   ]
 }
