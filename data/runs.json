@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T10:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 184.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5183 [TTPAI-514/76/15/140/22/39] Keep moved KB text, apply the missing reading corrections and add the read-only KB script → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.3412412,
+      "total_tokens": 8492
     },
     {
       "agent": "pr-reviewer",
