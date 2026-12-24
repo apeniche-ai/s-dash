@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-24T23:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T22:30:01Z",
       "duration_seconds": 1.1,
@@ -4865,16 +4873,6 @@
       "details": null,
       "cost_usd": 0.8010618,
       "total_tokens": 3088
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T13:01:19Z",
-      "duration_seconds": 227.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5142 [TTPAI-489] Add an admin chat guard log and a setting to switch refusals off → Approved + Browser QA Skipped (local Rails env still needs bundle install)",
-      "details": null,
-      "cost_usd": 1.4462958,
-      "total_tokens": 9256
     }
   ]
 }
