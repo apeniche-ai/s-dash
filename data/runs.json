@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-24T21:00:01Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-24T20:30:29Z",
       "duration_seconds": 262.4,
       "status": "success",
@@ -4873,16 +4881,6 @@
       "details": null,
       "cost_usd": 1.6288441999999994,
       "total_tokens": 12959
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T11:30:02Z",
-      "duration_seconds": 290.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5141 [TTPAI-500] Loads the December bank fill into the GMAT and GRE example banks → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.6036025999999999,
-      "total_tokens": 12534
     }
   ]
 }
