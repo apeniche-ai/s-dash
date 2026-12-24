@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T12:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 168.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5053 [6593] Add Key Formulas to the Lesson Tools sidebar and the Key Formulas Hub → Changes Requested (the four ai_links JSON files are still missing, so every app's release would fai",
+      "details": null,
+      "cost_usd": 1.0045854,
+      "total_tokens": 5020
     },
     {
       "agent": "pr-reviewer",
