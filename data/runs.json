@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-24T19:30:02Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-24T19:00:31Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4879,16 +4887,6 @@
       "details": null,
       "cost_usd": 1.5852944000000002,
       "total_tokens": 10375
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-11T08:00:00Z",
-      "duration_seconds": 67.2,
-      "status": "success",
-      "summary": "I didn't send Amaury an idea today. I read this week's Ruby and Postgres newsletters and the Lobsters developer forum. The best lead was a tool that turns live Rails traffic into tests, but free tools",
-      "details": null,
-      "cost_usd": 0.8219731999999998,
-      "total_tokens": 3783
     }
   ]
 }
