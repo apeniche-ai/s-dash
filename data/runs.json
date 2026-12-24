@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T13:01:14Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 259.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5179 [TTPAI-504] Makes the quant judge tolerance relative so rounded irrational witnesses pass → Changes Requested (the 1e-6 tolerance still lets wrong answers pass around a million a",
+      "details": null,
+      "cost_usd": 1.7647214,
+      "total_tokens": 13900
     },
     {
       "agent": "pr-follow-up-check",
