@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-24T17:15:01Z",
+      "duration_seconds": 1.2,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T17:01:16Z",
       "duration_seconds": 1.4,
@@ -4887,16 +4895,6 @@
       "details": null,
       "cost_usd": 2.776934,
       "total_tokens": 22788
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T22:00:02Z",
-      "duration_seconds": 193.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5131 [TTPAI-242] Fix QA findings in the consolidated exercise bank and tabbed new example → Approved + Browser QA Skipped (local env can't boot Rails) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.4177809999999997,
-      "total_tokens": 8627
     }
   ]
 }
