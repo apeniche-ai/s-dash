@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T15:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 387.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5185 [6733] Check ownership, plan coverage and label fit before saving bookmarks and flags → Approved + Browser QA Skipped (local Rails bundle incomplete)",
+      "details": null,
+      "cost_usd": 2.775059,
+      "total_tokens": 22034
     },
     {
       "agent": "pr-reviewer",
