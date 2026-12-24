@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-24T17:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T16:30:02Z",
       "duration_seconds": 1.5,
@@ -4889,16 +4897,6 @@
       "details": null,
       "cost_usd": 0.9939712,
       "total_tokens": 4259
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-10T21:00:02Z",
-      "duration_seconds": 204.5,
-      "status": "success",
-      "summary": "No PRs to review — 68 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 0.9415084000000001,
-      "total_tokens": 4554
     }
   ]
 }
