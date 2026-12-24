@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-24T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 133.1,
+      "status": "success",
+      "summary": "silent: nothing in Colombia fits right now. Ruta N has no open call for outside experts. Its investor community expects members to actually invest. Endeavor's mentors join by invitation only, and the ",
+      "details": null,
+      "cost_usd": 1.3318868000000004,
+      "total_tokens": 6550
     },
     {
       "agent": "passive-income-research-loop",
