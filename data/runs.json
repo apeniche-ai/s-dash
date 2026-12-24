@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T12:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 259.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5173 [6583] Stop bots from skipping the checkout reCAPTCHA through the free diagnostic → Approved + Browser QA Skipped (local env blocked)",
+      "details": null,
+      "cost_usd": 1.2837416,
+      "total_tokens": 8373
     },
     {
       "agent": "pr-reviewer",
