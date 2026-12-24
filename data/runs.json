@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T14:02:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 186.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5180 [TTPAI-505] Keep AI multi-source reasoning example on close and Previous/Next → Approved + Browser QA Skipped (local env missing gems)",
+      "details": null,
+      "cost_usd": 1.4931986,
+      "total_tokens": 7272
     },
     {
       "agent": "passive-income-discovery-scan",
