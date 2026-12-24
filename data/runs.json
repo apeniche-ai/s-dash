@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-24T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 246.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Changes Requested (the spec fix only moves the ai_assist_exercises id ",
+      "details": null,
+      "cost_usd": 1.4966644,
+      "total_tokens": 12593
     },
     {
       "agent": "passive-income-discovery-scan",
