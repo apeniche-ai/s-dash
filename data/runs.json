@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-25T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 59.4,
+      "status": "success",
+      "summary": "This was the noon try, the last one today, and no try found a Strong idea. So I sent Amaury the best idea of the day, rated \"Worth a look, low end\": a seasonal website selling a personal AI video and ",
+      "details": null,
+      "cost_usd": 0.7464157999999999,
+      "total_tokens": 3080
     },
     {
       "agent": "pr-reviewer",
