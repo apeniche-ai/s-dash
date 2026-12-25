@@ -173,10 +173,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-25T11:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 170.8,
+      "status": "success",
+      "summary": "Try 2 of 4 (6 AM Bogotá) found nothing rated Strong, so Amaury got no message. The best idea of the day is still the one from the 3 AM try: a website selling personalized AI \"Santa\" videos and calls, ",
+      "details": null,
+      "cost_usd": 1.2545410000000001,
+      "total_tokens": 8043
     },
     {
       "agent": "pr-reviewer",
