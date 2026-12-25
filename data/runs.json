@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-25T18:30:02Z",
+      "duration_seconds": 1.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-25T18:00:01Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4833,16 +4841,6 @@
       "details": null,
       "cost_usd": 0.5498344000000001,
       "total_tokens": 248
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-12T08:00:01Z",
-      "duration_seconds": 127.4,
-      "status": "success",
-      "summary": "I didn't send Amaury an idea today. The best lead was a tool that adds the AI-disclosure notices the new EU rules require. At least five cheap products already sell that for $5–30 a month, so it fails",
-      "details": null,
-      "cost_usd": 1.0597055999999998,
-      "total_tokens": 5946
     }
   ]
 }
