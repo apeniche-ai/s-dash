@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "daily-todo-digest",
+      "timestamp": "2026-12-25T13:15:59Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Daily Todo Digest...",
+      "details": null
+    },
+    {
       "agent": "performance-check-in-(fri)",
       "timestamp": "2026-12-25T13:15:00Z",
       "duration_seconds": null,
@@ -4853,16 +4861,6 @@
       "details": null,
       "cost_usd": 0.9759362,
       "total_tokens": 3505
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T18:00:02Z",
-      "duration_seconds": 133.1,
-      "status": "success",
-      "summary": "No PRs to review — 74 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 1.0763947999999999,
-      "total_tokens": 4403
     }
   ]
 }
