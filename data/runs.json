@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-25T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 168.7,
+      "status": "success",
+      "summary": "Try 3 (9 AM) didn't find a Strong idea, so Amaury got no message. I saved a Long shot for the noon try: a paid family-tree research helper built on open AI models, aimed at people who keep getting blo",
+      "details": null,
+      "cost_usd": 1.2223156,
+      "total_tokens": 7754
     },
     {
       "agent": "pr-reviewer",
