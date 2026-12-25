@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "performance-check-in-(fri)",
+      "timestamp": "2026-12-25T13:15:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Performance Check-in (Fri)...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-25T13:01:43Z",
       "duration_seconds": 1.5,
@@ -4855,16 +4863,6 @@
       "details": null,
       "cost_usd": 1.0763947999999999,
       "total_tokens": 4403
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T17:30:26Z",
-      "duration_seconds": 220.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5145 [6697] Fixes QA and staging sites showing up in search results → Approved + Browser QA Skipped (local Rails env needs bundle install)",
-      "details": null,
-      "cost_usd": 1.4543598000000002,
-      "total_tokens": 8631
     }
   ]
 }
