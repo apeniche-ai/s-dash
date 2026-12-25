@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-25T23:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-25T22:30:02Z",
       "duration_seconds": 1.4,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.4998086,
       "total_tokens": 499
-    },
-    {
-      "agent": "side-income-delivery-(morning)",
-      "timestamp": "2026-12-13T14:00:01Z",
-      "duration_seconds": 55.3,
-      "status": "success",
-      "summary": "sent",
-      "details": null,
-      "cost_usd": 0.8113324000000001,
-      "total_tokens": 2639
     }
   ]
 }
