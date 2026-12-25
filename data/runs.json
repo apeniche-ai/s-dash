@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-25T23:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-25T23:00:00Z",
       "duration_seconds": 23.8,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.5451588,
       "total_tokens": 110
-    },
-    {
-      "agent": "opportunity-scout-delivery-(morning)",
-      "timestamp": "2026-12-13T14:30:00Z",
-      "duration_seconds": 26.4,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.4998086,
-      "total_tokens": 499
     }
   ]
 }
