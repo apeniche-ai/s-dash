@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-25T12:30:01Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-25T12:00:02Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4857,16 +4865,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T17:00:02Z",
-      "duration_seconds": 337.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5139 [TTPAI-500] Fill and judge the GMAT and GRE exercise bank from the ranked list → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.2260638000000001,
-      "total_tokens": 7795
     }
   ]
 }
