@@ -173,10 +173,12 @@
     {
       "agent": "performance-check-in-(fri)",
       "timestamp": "2026-12-25T13:15:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Performance Check-in (Fri)...",
-      "details": null
+      "duration_seconds": 57.6,
+      "status": "success",
+      "summary": "I sent nothing to Amaury today, on purpose.",
+      "details": null,
+      "cost_usd": 0.8198742,
+      "total_tokens": 1745
     },
     {
       "agent": "pr-reviewer",
