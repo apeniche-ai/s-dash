@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-25T08:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-25T07:00:01Z",
       "duration_seconds": 136.8,
@@ -4865,16 +4873,6 @@
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-11T14:00:02Z",
-      "duration_seconds": 262.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5137 [6696] Adds Verbal subsection dropdown and fixes chapter numbering in Visual Learning → Approved + Browser QA Skipped (local Rails env needs bundle install)",
-      "details": null,
-      "cost_usd": 1.333899,
-      "total_tokens": 8515
     }
   ]
 }
