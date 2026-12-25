@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-25T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 136.8,
+      "status": "success",
+      "summary": "silent: nothing queued. The best find was Empirical, a firm that places part-time CTOs and is open to Latin America, with tiers of 10 hours a month or less. But its pay isn't published, the listing is",
+      "details": null,
+      "cost_usd": 1.4549960000000002,
+      "total_tokens": 6570
     },
     {
       "agent": "passive-income-research-loop",
