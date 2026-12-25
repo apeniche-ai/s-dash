@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-25T20:15:01Z",
+      "duration_seconds": 0.8,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-25T20:00:01Z",
       "duration_seconds": 1.2,
@@ -4825,16 +4833,6 @@
       "details": null,
       "cost_usd": 0.37011,
       "total_tokens": 268
-    },
-    {
-      "agent": "passive-income-research-loop",
-      "timestamp": "2026-12-12T23:00:01Z",
-      "duration_seconds": 25.7,
-      "status": "success",
-      "summary": "The tick brief flagged ACTION_REQUIRED=yes, but the only trigger was one new discovery item. That item is the scout's own run record saying it sent nothing today because no idea cleared its bar. There",
-      "details": null,
-      "cost_usd": 0.552367,
-      "total_tokens": 357
     }
   ]
 }
