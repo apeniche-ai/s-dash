@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-26T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 96.1,
+      "status": "success",
+      "summary": "silent: none of the fractional-CTO firms that hire in Latin America publish a pay rate of $150/hr or more for 5–10 hours a week (Tecla needs 10–25 hours a week, the Shae Group listing is closed, and T",
+      "details": null,
+      "cost_usd": 1.1880064000000001,
+      "total_tokens": 5052
     },
     {
       "agent": "passive-income-research-loop",
