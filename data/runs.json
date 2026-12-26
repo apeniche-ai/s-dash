@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-26T11:04:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-26T11:00:00Z",
       "duration_seconds": null,
@@ -4811,16 +4819,6 @@
       "details": null,
       "cost_usd": 0.5512832,
       "total_tokens": 109
-    },
-    {
-      "agent": "goal-progress-reconciliation",
-      "timestamp": "2026-12-14T02:30:00Z",
-      "duration_seconds": 12.4,
-      "status": "success",
-      "summary": "I ran tonight's goal check (Sunday, Dec 13, 9:30 PM). No goal tasks changed, so I didn't send Amaury a Telegram message.",
-      "details": null,
-      "cost_usd": 0.3707172,
-      "total_tokens": 210
     }
   ]
 }
