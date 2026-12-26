@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-26T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 185.1,
+      "status": "success",
+      "summary": "I found no Strong idea on this 9 AM try, so nothing went to Amaury. I also downgraded the day's leading idea, the Lovable/Bolt-to-Elementor converter, to a Long shot. Its main competitor, WPConvert, n",
+      "details": null,
+      "cost_usd": 1.259159,
+      "total_tokens": 7631
     },
     {
       "agent": "passive-income-research-loop",
