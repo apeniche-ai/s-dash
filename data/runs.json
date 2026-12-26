@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-26T08:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-26T07:00:00Z",
       "duration_seconds": 96.1,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.8783738,
       "total_tokens": 6148
-    },
-    {
-      "agent": "weekly-coaching-digest",
-      "timestamp": "2026-12-14T01:30:01Z",
-      "duration_seconds": 65.3,
-      "status": "success",
-      "summary": "I didn't send Amaury a coaching digest this week (Dec 6–13), because there was nothing coaching-related to reflect back.",
-      "details": null,
-      "cost_usd": 0.7001614,
-      "total_tokens": 2113
     }
   ]
 }
