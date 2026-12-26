@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-26T08:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 182.7,
+      "status": "success",
+      "summary": "This was the 3 AM try, so nothing went to Amaury. I didn't find a Strong idea.",
+      "details": null,
+      "cost_usd": 1.7035184000000005,
+      "total_tokens": 9994
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
