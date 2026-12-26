@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-26T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-26T14:00:00Z",
       "duration_seconds": 185.1,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 1.1265658,
       "total_tokens": 7693
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-12-14T07:00:01Z",
-      "duration_seconds": 244.4,
-      "status": "success",
-      "summary": "queued: a part-time CTO/advisor role on Braintrust (job 18187) that I checked on the live pages tonight. It pays $150–220/hr for about 5 hrs/week after a paid trial, and Braintrust pays Colombian bank",
-      "details": null,
-      "cost_usd": 2.223855199999999,
-      "total_tokens": 16934
     }
   ]
 }
