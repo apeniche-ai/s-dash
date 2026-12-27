@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-27T19:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-27T17:00:01Z",
       "duration_seconds": 329.7,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 1.1992996,
       "total_tokens": 9572
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T10:30:02Z",
-      "duration_seconds": 246.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5147 [TTPAI-501] Clears a failed call's error when the retried summary check stops before calling the model → Approved + Browser QA Skipped (background-job only)",
-      "details": null,
-      "cost_usd": 1.2115652000000001,
-      "total_tokens": 6894
     }
   ]
 }
