@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T19:00:28Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 279.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5190 [6703] Speed up share image, fixes QA issues → Approved + Browser QA Skipped (local gems not installed)",
+      "details": null,
+      "cost_usd": 1.242842,
+      "total_tokens": 7891
     },
     {
       "agent": "passive-income-research-loop",
