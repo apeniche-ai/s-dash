@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-28T17:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 67.3,
+      "status": "success",
+      "summary": "On this final noon try I sent Amaury today's idea, rated Long shot: an AI voice agent that calls companies like health insurers, banks and phone carriers in Spanish, waits on hold and connects the use",
+      "details": null,
+      "cost_usd": 0.7389924,
+      "total_tokens": 3084
     },
     {
       "agent": "pr-reviewer",
