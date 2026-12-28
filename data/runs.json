@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "weekly-coaching-digest",
+      "timestamp": "2026-12-28T01:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Weekly Coaching Digest...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-27T23:01:21Z",
       "duration_seconds": 29.3,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.9264406,
       "total_tokens": 2804
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T11:02:54Z",
-      "duration_seconds": 187.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5148 [TTPAI-499] Name the selected sentence for Maren → Approved + Browser QA Skipped (local env missing gems)",
-      "details": null,
-      "cost_usd": 1.3446950000000002,
-      "total_tokens": 7562
     }
   ]
 }
