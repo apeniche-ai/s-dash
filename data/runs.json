@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-28T23:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-28T23:00:01Z",
       "duration_seconds": 25.7,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 1.6569315999999996,
       "total_tokens": 10059
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T11:30:01Z",
-      "duration_seconds": 696.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #4631 [TTPAI-76/15/140/22] Agentic Chatbot: Persistent Sessions, Study Tools, All-Exam Launch and Cost Tracking → Changes Requested (the PR's own RubyLLM guard spec fails since master ",
-      "details": null,
-      "cost_usd": 2.3143393999999997,
-      "total_tokens": 19523
     }
   ]
 }
