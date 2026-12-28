@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-28T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 168.1,
+      "status": "success",
+      "summary": "I didn't send Amaury anything on this third try (9 AM Bogotá), because nothing I found counts as Strong. I saved one Long shot: a cheap \"harden my app\" security check for small software companies, sin",
+      "details": null,
+      "cost_usd": 1.0355497999999999,
+      "total_tokens": 6479
     },
     {
       "agent": "pr-reviewer",
