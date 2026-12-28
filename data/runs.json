@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-28T11:05:53Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-28T11:05:29Z",
       "duration_seconds": 22.7,
@@ -4815,14 +4823,6 @@
       "details": null,
       "cost_usd": 0.9599634000000001,
       "total_tokens": 5486
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T13:36:11Z",
-      "duration_seconds": 1.4,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
