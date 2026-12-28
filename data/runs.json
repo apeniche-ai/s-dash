@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "goal-progress-reconciliation",
+      "timestamp": "2026-12-28T02:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Goal Progress Reconciliation...",
+      "details": null
+    },
+    {
       "agent": "passive-income-state-consolidation",
       "timestamp": "2026-12-28T02:00:00Z",
       "duration_seconds": 106.0,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.837903,
       "total_tokens": 3346
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T12:00:01Z",
-      "duration_seconds": 199.5,
-      "status": "success",
-      "summary": "No PRs to review — 77 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 0.8480754,
-      "total_tokens": 2360
     }
   ]
 }
