@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-28T11:05:29Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-28T11:00:00Z",
       "duration_seconds": null,
@@ -4811,16 +4819,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "slack-watch",
-      "timestamp": "2026-12-14T13:35:44Z",
-      "duration_seconds": 24.8,
-      "status": "success",
-      "summary": "silent",
-      "details": null,
-      "cost_usd": 0.24315199999999998,
-      "total_tokens": 206
     }
   ]
 }
