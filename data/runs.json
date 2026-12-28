@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T12:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 271.1,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5189 [6734] Fix unfinished diagnostic redirect and keep account, billing and help pages open → Changes Requested (the whole-test timer now counts the intro screen, because the test is",
+      "details": null,
+      "cost_usd": 1.6384071999999998,
+      "total_tokens": 13933
     },
     {
       "agent": "pr-reviewer",
