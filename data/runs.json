@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-follow-up-check",
+      "timestamp": "2026-12-28T13:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Follow-up Check...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T12:30:01Z",
       "duration_seconds": 148.9,
@@ -4819,14 +4827,6 @@
       "details": null,
       "cost_usd": 0.6860807999999998,
       "total_tokens": 2403
-    },
-    {
-      "agent": "admissions-pr-reviewer",
-      "timestamp": "2026-12-14T14:15:01Z",
-      "duration_seconds": 1.1,
-      "status": "success",
-      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
