@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-state-consolidation",
+      "timestamp": "2026-12-28T02:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income State Consolidation...",
+      "details": null
+    },
+    {
       "agent": "weekly-coaching-digest",
       "timestamp": "2026-12-28T01:30:00Z",
       "duration_seconds": 64.2,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.8480754,
       "total_tokens": 2360
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T11:30:02Z",
-      "duration_seconds": 98.3,
-      "status": "success",
-      "summary": "No PRs to review — 77 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 0.9264406,
-      "total_tokens": 2804
     }
   ]
 }
