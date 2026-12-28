@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-28T11:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-28T11:05:53Z",
       "duration_seconds": 224.3,
       "status": "success",
@@ -4815,16 +4823,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-14T14:00:01Z",
-      "duration_seconds": 86.7,
-      "status": "success",
-      "summary": "Try 3 of 4 today (9 AM Bogotá). Nothing reached \"Strong,\" so nothing was sent to Amaury.",
-      "details": null,
-      "cost_usd": 0.9599634000000001,
-      "total_tokens": 5486
     }
   ]
 }
