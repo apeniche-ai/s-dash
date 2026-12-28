@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-28T13:36:47Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-28T13:36:21Z",
       "duration_seconds": 24.5,
@@ -4825,14 +4833,6 @@
       "details": null,
       "cost_usd": 0.7073647999999999,
       "total_tokens": 3308
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T16:30:01Z",
-      "duration_seconds": 1.2,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
