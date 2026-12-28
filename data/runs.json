@@ -165,10 +165,12 @@
     {
       "agent": "weekly-coaching-digest",
       "timestamp": "2026-12-28T01:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Weekly Coaching Digest...",
-      "details": null
+      "duration_seconds": 64.2,
+      "status": "success",
+      "summary": "I didn't send a coaching digest this week (Dec 20–27). There was no coaching material from Amaury to reflect back.",
+      "details": null,
+      "cost_usd": 0.6890598,
+      "total_tokens": 1749
     },
     {
       "agent": "passive-income-research-loop",
