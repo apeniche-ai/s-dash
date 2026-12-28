@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-28T23:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T22:30:01Z",
       "duration_seconds": 1.2,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 2.3143393999999997,
       "total_tokens": 19523
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T11:02:37Z",
-      "duration_seconds": 148.7,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5150 [6701] Stop asking S3 if an instructor picture exists → Approved + Browser QA Skipped (local env missing gems)",
-      "details": null,
-      "cost_usd": 1.1419445999999998,
-      "total_tokens": 5924
     }
   ]
 }
