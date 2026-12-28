@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T12:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 148.9,
+      "status": "success",
+      "summary": "I'm still waiting on the last CI job for PR #5189, the one that runs the new request specs. When it finishes, the background check I started will pick things up and I'll submit the verdict.",
+      "details": null,
+      "cost_usd": 1.3768762000000003,
+      "total_tokens": 7555
     },
     {
       "agent": "pr-reviewer",
