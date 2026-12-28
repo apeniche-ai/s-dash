@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-28T10:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 217.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #4495 [5879] Fix Safari interaction lag and wrong option selection on macOS Tahoe → Approved + Browser QA Skipped (environment error: Rails won't boot, needs bundle install)",
+      "details": null,
+      "cost_usd": 1.1770273999999998,
+      "total_tokens": 7272
     },
     {
       "agent": "passive-income-discovery-scan",
