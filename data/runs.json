@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "weekly-team-shipping-report",
+      "timestamp": "2026-12-28T13:15:23Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Weekly Team Shipping Report...",
+      "details": null
+    },
+    {
       "agent": "daily-todo-digest",
       "timestamp": "2026-12-28T13:15:00Z",
       "duration_seconds": 22.8,
@@ -4821,16 +4829,6 @@
       "details": null,
       "cost_usd": 1.7149740000000002,
       "total_tokens": 12059
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T15:00:02Z",
-      "duration_seconds": 243.9,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5090 [6659] Ask for a new payment method when a saved card or PayPal is removed outside the app → Approved + Browser QA Skipped (backend task + email; local env can't boot Rails)",
-      "details": null,
-      "cost_usd": 1.5457458000000002,
-      "total_tokens": 10965
     }
   ]
 }
