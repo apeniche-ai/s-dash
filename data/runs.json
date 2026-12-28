@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-28T10:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-28T10:00:01Z",
       "duration_seconds": 217.9,
       "status": "success",
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 2.0291707999999997,
       "total_tokens": 19559
-    },
-    {
-      "agent": "weekly-team-shipping-report",
-      "timestamp": "2026-12-14T13:15:31Z",
-      "duration_seconds": 106.8,
-      "status": "success",
-      "summary": "I sent this week's shipping report (Dec 7–14) to the Team Intel channel, and Telegram confirmed it arrived.",
-      "details": null,
-      "cost_usd": 0.8642934,
-      "total_tokens": 8584
     }
   ]
 }
