@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-28T03:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-28T02:30:00Z",
       "duration_seconds": 16.0,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.7594260000000002,
       "total_tokens": 3380
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-14T12:30:01Z",
-      "duration_seconds": 101.5,
-      "status": "success",
-      "summary": "No PRs to review — 77 open, all skipped (labeled/draft)",
-      "details": null,
-      "cost_usd": 0.837903,
-      "total_tokens": 3346
     }
   ]
 }
