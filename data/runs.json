@@ -165,10 +165,12 @@
     {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-28T02:30:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Goal Progress Reconciliation...",
-      "details": null
+      "duration_seconds": 16.0,
+      "status": "success",
+      "summary": "Tonight's goal check found nothing to update. Every goal task is either already marked done or has nothing new to match it, so I sent no Telegram message.",
+      "details": null,
+      "cost_usd": 0.3832764,
+      "total_tokens": 253
     },
     {
       "agent": "passive-income-state-consolidation",
