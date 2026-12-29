@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T20:30:26Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "slack-watch",
       "timestamp": "2026-12-29T20:30:00Z",
       "duration_seconds": 24.4,
@@ -4809,16 +4817,6 @@
       "details": null,
       "cost_usd": 1.7377780000000005,
       "total_tokens": 11206
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "duration_seconds": 198.5,
-      "status": "success",
-      "summary": "Nothing was sent on this first try (3 AM), because the best idea I found only rates \"Long shot\". I saved it for the later tries: a paid Rails add-on that lets a software company export each customer's",
-      "details": null,
-      "cost_usd": 1.2645024000000002,
-      "total_tokens": 10509
     }
   ]
 }
