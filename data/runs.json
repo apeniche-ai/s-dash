@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 293.2,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5018 [6570] Add the Whiteboard Walkthrough lesson tool → Approved + Browser QA Skipped (local Rails environment can't boot: gems out of date)",
+      "details": null,
+      "cost_usd": 1.4742326,
+      "total_tokens": 8152
     },
     {
       "agent": "passive-income-discovery-scan",
