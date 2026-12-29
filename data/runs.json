@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T13:01:25Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 407.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5189 [6734] Fix onboarding diagnostic redirect and Maren icon covering NEXT → Approved + Browser QA Skipped (local Rails bundle missing gems)",
+      "details": null,
+      "cost_usd": 2.3753208,
+      "total_tokens": 21497
     },
     {
       "agent": "pr-follow-up-check",
