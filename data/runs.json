@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-29T08:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 179.6,
+      "status": "success",
+      "summary": "This was try 1 of 4 today, and I sent Amaury nothing because I didn't find a Strong idea. I saved the best candidate for the later tries: a drop-in tool that keeps small AI chatbot makers within Color",
+      "details": null,
+      "cost_usd": 1.3416522000000002,
+      "total_tokens": 7540
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
