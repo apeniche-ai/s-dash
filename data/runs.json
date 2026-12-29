@@ -165,10 +165,12 @@
     {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-29T02:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Goal Progress Reconciliation...",
-      "details": null
+      "duration_seconds": 16.3,
+      "status": "success",
+      "summary": "No goal tasks changed tonight, so I didn't send a Telegram message. Every task is either already marked done or has nothing new to match it.",
+      "details": null,
+      "cost_usd": 0.38164319999999996,
+      "total_tokens": 266
     },
     {
       "agent": "slack-watch",
