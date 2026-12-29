@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T11:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 189.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5117 [TTPAI-480] Store each Quantitative Comparison question in the knowledge base with its Quantity A, Quantity B and answer choices → Changes Requested (branch conflicts with master",
+      "details": null,
+      "cost_usd": 1.6866996,
+      "total_tokens": 12957
     },
     {
       "agent": "pr-reviewer",
