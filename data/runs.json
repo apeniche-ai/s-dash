@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T16:00:01Z",
+      "duration_seconds": 1.2,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-29T15:30:01Z",
       "duration_seconds": 1.0,
       "status": "success",
@@ -4809,16 +4817,6 @@
       "details": null,
       "cost_usd": 1.227793,
       "total_tokens": 7153
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T19:00:55Z",
-      "duration_seconds": 199.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5160 [6701] Stop rendering the lesson when a note is edited → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
-      "details": null,
-      "cost_usd": 1.1621876,
-      "total_tokens": 5100
     }
   ]
 }
