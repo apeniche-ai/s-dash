@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-29T11:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T10:30:01Z",
       "duration_seconds": 251.3,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.9208104000000001,
       "total_tokens": 6056
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T13:31:09Z",
-      "duration_seconds": 261.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5019 [TTPAI-416/419] Admin AI Dashboard: Cost & Quality Tabs → Approved + Browser QA Skipped (local bundle missing gems) (⚠️ no Jira context)",
-      "details": null,
-      "cost_usd": 1.3681234000000002,
-      "total_tokens": 7958
     }
   ]
 }
