@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T16:30:03Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-29T16:00:01Z",
       "duration_seconds": 1.2,
       "status": "success",
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 1.4389308,
       "total_tokens": 8768
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T19:30:04Z",
-      "duration_seconds": 289.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5161 [6701] Add a config var to turn on YJIT for web dynos → Approved + Browser QA Skipped (config-only, off by default)",
-      "details": null,
-      "cost_usd": 1.227793,
-      "total_tokens": 7153
     }
   ]
 }
