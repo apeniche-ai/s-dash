@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T15:00:01Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-29T14:33:24Z",
       "duration_seconds": 20.6,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.5684972,
       "total_tokens": 395
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T18:30:04Z",
-      "duration_seconds": 207.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5159 [6701] Compute lesson example numbers once per lesson → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
-      "details": null,
-      "cost_usd": 1.1581360000000003,
-      "total_tokens": 5710
     }
   ]
 }
