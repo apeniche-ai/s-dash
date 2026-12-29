@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T17:30:27Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 300.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5177 [6728] Fix security findings from audit → Approved + Browser QA Skipped (local Rails gems not installed)",
+      "details": null,
+      "cost_usd": 2.0601682000000006,
+      "total_tokens": 14213
     },
     {
       "agent": "slack-watch",
