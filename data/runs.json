@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-29T14:33:24Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Delivery (morning)...",
-      "details": null
+      "duration_seconds": 20.6,
+      "status": "success",
+      "summary": "Both pending messages were already sent, so nothing new is waiting.",
+      "details": null,
+      "cost_usd": 0.48933260000000006,
+      "total_tokens": 222
     },
     {
       "agent": "pr-reviewer",
