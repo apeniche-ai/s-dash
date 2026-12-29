@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2026-12-29T14:33:24Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T14:30:01Z",
       "duration_seconds": 204.5,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 1.1581360000000003,
       "total_tokens": 5710
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T18:00:04Z",
-      "duration_seconds": 222.0,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5158 [6701] Run fewer queries when the study plan refreshes → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
-      "details": null,
-      "cost_usd": 1.2011958000000003,
-      "total_tokens": 6759
     }
   ]
 }
