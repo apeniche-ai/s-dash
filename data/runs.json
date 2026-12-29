@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T17:00:58Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-29T17:00:00Z",
       "duration_seconds": 56.2,
@@ -4809,14 +4817,6 @@
       "details": null,
       "cost_usd": 0.2533238,
       "total_tokens": 352
-    },
-    {
-      "agent": "admissions-pr-reviewer",
-      "timestamp": "2026-12-15T20:15:02Z",
-      "duration_seconds": 1.1,
-      "status": "success",
-      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
-      "details": null
     }
   ]
 }
