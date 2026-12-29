@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T12:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 161.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5193 [6703] Speed up share image on production → Approved + Browser QA Skipped (local Rails can't boot until the gems are updated, and the bug only happens with production's font file",
+      "details": null,
+      "cost_usd": 1.0405353999999998,
+      "total_tokens": 5134
     },
     {
       "agent": "pr-reviewer",
