@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T12:30:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-29T12:00:01Z",
       "duration_seconds": 161.7,
       "status": "success",
@@ -4815,16 +4823,6 @@
       "details": null,
       "cost_usd": 1.1251584000000001,
       "total_tokens": 5084
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T14:31:23Z",
-      "duration_seconds": 476.6,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5139 [TTPAI-500] Fill and judge the GMAT and GRE exercise bank from the ranked list → Approved + Browser QA Skipped (backend-only)",
-      "details": null,
-      "cost_usd": 1.391895,
-      "total_tokens": 7916
     }
   ]
 }
