@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "admissions-pr-reviewer",
+      "timestamp": "2026-12-29T14:15:01Z",
+      "duration_seconds": 0.9,
+      "status": "success",
+      "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T14:01:56Z",
       "duration_seconds": 1.1,
@@ -4815,16 +4823,6 @@
       "details": null,
       "cost_usd": 0.256772,
       "total_tokens": 347
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T17:30:03Z",
-      "duration_seconds": 488.3,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5157 [6701] Remove unused work from frequent background requests → Approved + Browser QA Skipped (bundle install needed in ~/Desktop/ttp)",
-      "details": null,
-      "cost_usd": 1.5480554,
-      "total_tokens": 9350
     }
   ]
 }
