@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-29T03:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "goal-progress-reconciliation",
       "timestamp": "2026-12-29T02:30:01Z",
       "duration_seconds": 16.3,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 0.7013454000000001,
       "total_tokens": 3100
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-15T12:30:03Z",
-      "duration_seconds": 367.4,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5139 [TTPAI-500] Fill and judge the GMAT and GRE exercise bank from the ranked list → Approved + Browser QA Skipped (offline data migrations only)",
-      "details": null,
-      "cost_usd": 1.2697710000000002,
-      "total_tokens": 6995
     }
   ]
 }
