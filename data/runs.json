@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-29T21:30:02Z",
+      "duration_seconds": 1.7,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-29T21:00:02Z",
       "duration_seconds": 1.1,
       "status": "success",
@@ -4805,16 +4813,6 @@
       "details": null,
       "cost_usd": 1.3110466,
       "total_tokens": 7777
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-16T10:30:01Z",
-      "duration_seconds": 187.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5139 [TTPAI-500] Fill and judge the GMAT and GRE exercise bank from the ranked list → Changes Requested (new GRE \"easier\" reading passages get no easy level text, so each one is paid ",
-      "details": null,
-      "cost_usd": 1.6030934,
-      "total_tokens": 12101
     }
   ]
 }
