@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T17:00:58Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 203.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5174 [6728] Give Intercom only the signed-in student's data → Approved + Browser QA Skipped (local Rails gems not installed)",
+      "details": null,
+      "cost_usd": 1.3257767999999996,
+      "total_tokens": 7472
     },
     {
       "agent": "passive-income-discovery-scan",
