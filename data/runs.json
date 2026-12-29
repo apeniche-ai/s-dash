@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T11:02:03Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 206.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5193 [6703] Speed up share image on production → Changes Requested (font fetch failures are swallowed, so the fallback never runs and the image keeps the wrong font until reload) + Br",
+      "details": null,
+      "cost_usd": 1.1438161999999998,
+      "total_tokens": 8121
     },
     {
       "agent": "passive-income-research-loop",
