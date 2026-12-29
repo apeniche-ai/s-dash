@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T14:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 204.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5195 [6728] Keep the chat off the password reset pages → Approved + Browser QA Skipped (local environment can't boot Rails)",
+      "details": null,
+      "cost_usd": 1.1480356000000003,
+      "total_tokens": 6945
     },
     {
       "agent": "admissions-pr-reviewer",
