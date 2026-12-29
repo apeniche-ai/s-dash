@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-29T07:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 120.3,
+      "status": "success",
+      "summary": "silent: nothing passed tonight, and nothing is queued for the morning message.",
+      "details": null,
+      "cost_usd": 1.2135882,
+      "total_tokens": 6315
     },
     {
       "agent": "passive-income-research-loop",
