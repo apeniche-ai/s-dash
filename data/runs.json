@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-research-(overnight)",
+      "timestamp": "2026-12-29T07:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Research (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2026-12-29T03:00:00Z",
       "duration_seconds": 23.5,
@@ -4813,16 +4821,6 @@
       "details": null,
       "cost_usd": 1.2984695999999998,
       "total_tokens": 6639
-    },
-    {
-      "agent": "pr-follow-up-check",
-      "timestamp": "2026-12-15T13:00:01Z",
-      "duration_seconds": 152.2,
-      "status": "success",
-      "summary": "I sent one alert to the PR Reviews channel on Telegram, and it was delivered.",
-      "details": null,
-      "cost_usd": 0.7013454000000001,
-      "total_tokens": 3100
     }
   ]
 }
