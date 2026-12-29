@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-29T14:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 114.9,
+      "status": "success",
+      "summary": "I didn't send Amaury anything on try 3 (9 AM Bogotá), because I didn't find a Strong idea. I saved one weaker candidate, rated Long shot: a kit that helps small teams move off the custom-trained AI mo",
+      "details": null,
+      "cost_usd": 1.1232891999999997,
+      "total_tokens": 6445
     },
     {
       "agent": "pr-reviewer",
