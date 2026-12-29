@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-29T10:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 251.3,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5188 [TTPAI-512] Show Maren's saved reply without a reload → Approved + Browser QA Skipped (local Rails environment can't boot)",
+      "details": null,
+      "cost_usd": 1.4623456,
+      "total_tokens": 9483
     },
     {
       "agent": "pr-reviewer",
