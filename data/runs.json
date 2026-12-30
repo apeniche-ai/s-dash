@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T16:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 169.7,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5199 [TTPAI-513] Show the real wait on the too-quickly card → Approved + Browser QA Skipped (local Rails won't boot: bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.2841002000000004,
+      "total_tokens": 8487
     },
     {
       "agent": "pr-reviewer",
