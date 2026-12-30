@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-30T11:00:27Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 148.4,
+      "status": "success",
+      "summary": "This 6 AM try sent nothing because no idea reached Strong. I saved the best one, rated \"Worth a look, high end\", for the 9 AM and noon tries: a visa service for foreigners moving to Colombia. The site",
+      "details": null,
+      "cost_usd": 1.1980126,
+      "total_tokens": 7462
     },
     {
       "agent": "pr-reviewer",
