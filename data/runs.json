@@ -173,10 +173,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T14:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 240.0,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5188 [TTPAI-494/498/499/512][6734][6733] Show Maren's saved reply without a reload, name the student's picks, end the signup diagnostic on leaving, and check bookmarks before saving →",
+      "details": null,
+      "cost_usd": 1.4709443999999998,
+      "total_tokens": 8508
     },
     {
       "agent": "admissions-pr-reviewer",
