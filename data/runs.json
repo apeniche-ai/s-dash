@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-30T10:00:01Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-30T08:00:01Z",
       "duration_seconds": 140.4,
@@ -4805,16 +4813,6 @@
       "details": null,
       "cost_usd": 0.24242160000000001,
       "total_tokens": 206
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-12-16T13:15:00Z",
-      "duration_seconds": 18.9,
-      "status": "success",
-      "summary": "I didn't send a digest today. Nothing changed since the last run.",
-      "details": null,
-      "cost_usd": 0.30514660000000005,
-      "total_tokens": 914
     }
   ]
 }
