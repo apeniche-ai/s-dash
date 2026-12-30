@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T13:30:30Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 181.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5142 [TTPAI-489] Add an admin chat guard log → Approved + Browser QA Skipped (local env missing gems)",
+      "details": null,
+      "cost_usd": 1.2708545999999998,
+      "total_tokens": 6362
     },
     {
       "agent": "slack-watch",
