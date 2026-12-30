@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2026-12-30T20:30:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-30T20:15:01Z",
       "duration_seconds": 0.8,
@@ -4811,16 +4819,6 @@
       "details": null,
       "cost_usd": 1.7730291999999996,
       "total_tokens": 9852
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-12-17T07:00:01Z",
-      "duration_seconds": 140.8,
-      "status": "success",
-      "summary": "silent: I checked every part-time CTO listing open to Latin America that showed up tonight. The best one, at Empirical (a Latin American contracting firm), is live, but it's an unpaid talent pool and ",
-      "details": null,
-      "cost_usd": 1.6105474000000002,
-      "total_tokens": 9225
     }
   ]
 }
