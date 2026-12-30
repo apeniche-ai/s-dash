@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-30T11:00:27Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T11:00:27Z",
       "duration_seconds": 1.4,
@@ -4802,14 +4810,6 @@
       "duration_seconds": 0.8,
       "status": "success",
       "summary": "No PRs to review (admissions) — 7 open, all skipped (labeled/draft)",
-      "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-16T14:01:46Z",
-      "duration_seconds": 1.3,
-      "status": "success",
-      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
     }
   ]
