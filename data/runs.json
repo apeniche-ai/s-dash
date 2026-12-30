@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T13:01:36Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 329.5,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5018 [6570] Add the Whiteboard Walkthrough lesson tool → Approved + Browser QA Skipped (local env missing gems)",
+      "details": null,
+      "cost_usd": 1.5550395999999997,
+      "total_tokens": 9423
     },
     {
       "agent": "pr-follow-up-check",
