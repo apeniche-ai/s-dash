@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-30T16:00:02Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running PR Reviewer...",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-30T15:30:01Z",
       "duration_seconds": 836.1,
       "status": "success",
@@ -4817,16 +4825,6 @@
       "details": null,
       "cost_usd": 1.6738538000000003,
       "total_tokens": 9147
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-16T19:00:34Z",
-      "duration_seconds": 337.0,
-      "status": "success",
-      "summary": "Waiting for the last two CI jobs on #5139 to finish before I submit the verdict.",
-      "details": null,
-      "cost_usd": 1.6106627999999998,
-      "total_tokens": 11431
     }
   ]
 }
