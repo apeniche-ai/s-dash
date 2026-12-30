@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-30T22:30:02Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-30T22:00:02Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4807,16 +4815,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-17T11:00:26Z",
-      "duration_seconds": 122.3,
-      "status": "success",
-      "summary": "Try 2 found no Strong idea, so Amaury got nothing this round. I saved the best candidate for the 9 AM and noon tries. It's a self-serve developer API for Sage 50, an old desktop accounting program. Th",
-      "details": null,
-      "cost_usd": 1.1436178,
-      "total_tokens": 6904
     }
   ]
 }
