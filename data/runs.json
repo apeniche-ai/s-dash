@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-30T15:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 278.6,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5198 [TTPAI-517] Load the support answers and start the idle chat check in the Maren launch deploy → Approved + Browser QA Skipped (backend-only)",
+      "details": null,
+      "cost_usd": 1.4253206,
+      "total_tokens": 10533
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
