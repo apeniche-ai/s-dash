@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2026-12-30T08:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-30T07:00:00Z",
       "duration_seconds": 164.2,
@@ -4805,16 +4813,6 @@
       "details": null,
       "cost_usd": 0.30514660000000005,
       "total_tokens": 914
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-16T13:02:34Z",
-      "duration_seconds": 326.2,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5167 [6417] Enforce student upload privacy in code → Changes Requested (backfill leaves the resized score report copies public, reviewer email can go over the size limit with full-siz",
-      "details": null,
-      "cost_usd": 1.9908330000000003,
-      "total_tokens": 17393
     }
   ]
 }
