@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-30T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 164.2,
+      "status": "success",
+      "summary": "silent: I found no CTO, investor or engineering-leader forum with open registration in reach of Medellín for early 2027. The Riviera Partners executive-search firm was ruled out because its only way i",
+      "details": null,
+      "cost_usd": 1.5303588000000008,
+      "total_tokens": 7695
     },
     {
       "agent": "passive-income-research-loop",
