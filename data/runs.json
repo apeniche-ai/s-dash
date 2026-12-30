@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2026-12-30T17:30:01Z",
+      "duration_seconds": 1.2,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2026-12-30T17:15:01Z",
       "duration_seconds": 1.2,
@@ -4817,16 +4825,6 @@
       "status": "success",
       "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
       "details": null
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-16T20:30:31Z",
-      "duration_seconds": 210.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5168 [6710] Fix page errors and restore student profile updates → Approved + Browser QA Skipped (local app won't start, gems need installing)",
-      "details": null,
-      "cost_usd": 1.1641266000000003,
-      "total_tokens": 7436
     }
   ]
 }
