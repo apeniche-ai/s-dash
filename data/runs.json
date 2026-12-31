@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-31T14:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 182.5,
+      "status": "success",
+      "summary": "I sent nothing on this third try. Nothing reached Strong. The best new find was a Long shot: rebuilding a Chrome extension that Google deleted on Aug 31, 2026 under its new extension rules, where the ",
+      "details": null,
+      "cost_usd": 1.3167041999999998,
+      "total_tokens": 8633
     },
     {
       "agent": "pr-reviewer",
