@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-31T12:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 282.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5200 [TTPAI-518] Keep the trial look until the last reply arrives → Approved + Browser QA Skipped (local env: bundle install needed)",
+      "details": null,
+      "cost_usd": 1.746143,
+      "total_tokens": 12015
     },
     {
       "agent": "pr-reviewer",
