@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2026-12-31T21:00:03Z",
+      "duration_seconds": 2.1,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2026-12-31T20:30:28Z",
       "duration_seconds": 1.3,
       "status": "success",
@@ -4815,16 +4823,6 @@
       "details": null,
       "cost_usd": 1.7915828,
       "total_tokens": 16625
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-18T10:00:01Z",
-      "duration_seconds": 169.8,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5126 [TTPAI-358] Staff see struggling students from a daily saved check → Approved + Browser QA Skipped (local env broken)",
-      "details": null,
-      "cost_usd": 1.3170902,
-      "total_tokens": 6328
     }
   ]
 }
