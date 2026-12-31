@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-31T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 70.8,
+      "status": "success",
+      "summary": "No try today found a Strong idea, so on this final noon try I sent the best one of the day, rated \"Worth a look.\" It's a Spanish website that writes the complaint and tutela papers Colombians need whe",
+      "details": null,
+      "cost_usd": 0.7693985999999999,
+      "total_tokens": 3822
     },
     {
       "agent": "pr-reviewer",
