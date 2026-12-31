@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-31T11:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 218.4,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5169 [TTPAI-502] Pending QA findings from the Maren launch PR → Approved + Browser QA Skipped (local bundle missing gems)",
+      "details": null,
+      "cost_usd": 1.1272326000000001,
+      "total_tokens": 5624
     },
     {
       "agent": "pr-reviewer",
