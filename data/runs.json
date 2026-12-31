@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2026-12-31T23:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-31T22:30:01Z",
       "duration_seconds": 1.3,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 1.3132994,
       "total_tokens": 7430
-    },
-    {
-      "agent": "pr-reviewer",
-      "timestamp": "2026-12-18T11:02:40Z",
-      "duration_seconds": 307.1,
-      "status": "success",
-      "summary": "Reviewed 1 PRs: #5136 [TTPAI-494/498/499] Tell Maren the student's multi-part choices and selected sentence → Approved + Browser QA Skipped (local bundle missing gems)",
-      "details": null,
-      "cost_usd": 1.6059164000000001,
-      "total_tokens": 10719
     }
   ]
 }
