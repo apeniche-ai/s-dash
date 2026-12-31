@@ -165,10 +165,12 @@
     {
       "agent": "pr-reviewer",
       "timestamp": "2026-12-31T10:00:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Reviewer...",
-      "details": null
+      "duration_seconds": 260.9,
+      "status": "success",
+      "summary": "Reviewed 1 PRs: #5169 [TTPAI-502] Pending QA findings from the Maren launch PR → Changes Requested (the new panel-transition commit breaks ai_assist_streaming_spec.rb:473 in CI; spec fix provided) + B",
+      "details": null,
+      "cost_usd": 1.7199946000000002,
+      "total_tokens": 13315
     },
     {
       "agent": "passive-income-discovery-scan",
