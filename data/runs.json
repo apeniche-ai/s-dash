@@ -173,10 +173,12 @@
     {
       "agent": "opportunity-scout-delivery-(morning)",
       "timestamp": "2026-12-31T14:30:02Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Delivery (morning)...",
-      "details": null
+      "duration_seconds": 21.5,
+      "status": "success",
+      "summary": "Both pending messages are already marked as delivered, so nothing new is queued.",
+      "details": null,
+      "cost_usd": 0.493116,
+      "total_tokens": 254
     },
     {
       "agent": "admissions-pr-reviewer",
