@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2026-12-31T08:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 183.0,
+      "status": "success",
+      "summary": "I didn't send anything on this first try because nothing reached Strong. I saved one idea rated \"Worth a look\": an AI voice that phones aging parents in Colombia every day in Spanish and sends their c",
+      "details": null,
+      "cost_usd": 1.3002712000000003,
+      "total_tokens": 8334
     },
     {
       "agent": "opportunity-scout-research-(overnight)",
