@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2026-12-31T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 169.5,
+      "status": "success",
+      "summary": "silent — I checked paid AI red-teaming networks (expert testing of AI models), and neither one clears $150/hr: OpenAI's network has been closed to new applicants since Dec 2023, and Cinder's own job l",
+      "details": null,
+      "cost_usd": 1.2984339999999999,
+      "total_tokens": 6933
     },
     {
       "agent": "passive-income-research-loop",
