@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2027-01-01T10:30:02Z",
+      "duration_seconds": 1.4,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2027-01-01T10:00:02Z",
       "duration_seconds": 1.5,
       "status": "success",
@@ -4805,16 +4813,6 @@
       "details": null,
       "cost_usd": 0.24359340000000002,
       "total_tokens": 206
-    },
-    {
-      "agent": "daily-todo-digest",
-      "timestamp": "2026-12-18T13:16:10Z",
-      "duration_seconds": 18.8,
-      "status": "success",
-      "summary": "I didn't send a digest today, because nothing has changed since the last one.",
-      "details": null,
-      "cost_usd": 0.28363320000000003,
-      "total_tokens": 716
     }
   ]
 }
