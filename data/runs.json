@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "slack-watch",
+      "timestamp": "2027-01-01T20:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Slack Watch...",
+      "details": null
+    },
+    {
       "agent": "admissions-pr-reviewer",
       "timestamp": "2027-01-01T20:15:02Z",
       "duration_seconds": 1.1,
@@ -4795,16 +4803,6 @@
       "details": null,
       "cost_usd": 1.3043686,
       "total_tokens": 9514
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-12-19T07:00:01Z",
-      "duration_seconds": 109.2,
-      "status": "success",
-      "summary": "silent: StartCo 2027, Medellín's big startup event (Apr 22–23), is a paid crowd event with investor access only for funds and selected startups. Colombia's national AI plan has no open call for outsid",
-      "details": null,
-      "cost_usd": 1.231517,
-      "total_tokens": 5321
     }
   ]
 }
