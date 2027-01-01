@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "pr-reviewer",
+      "timestamp": "2027-01-01T11:04:30Z",
+      "duration_seconds": 1.5,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2027-01-01T11:04:02Z",
       "duration_seconds": 26.5,
@@ -4803,16 +4811,6 @@
       "details": null,
       "cost_usd": 1.8326504000000001,
       "total_tokens": 12418
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-18T14:00:01Z",
-      "duration_seconds": 124.2,
-      "status": "success",
-      "summary": "Nothing sent on this run. This was the third of today's four tries (9 AM Bogotá), and it didn't find a Strong idea.",
-      "details": null,
-      "cost_usd": 1.0473138000000002,
-      "total_tokens": 6552
     }
   ]
 }
