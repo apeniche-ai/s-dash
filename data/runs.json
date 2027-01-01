@@ -165,10 +165,12 @@
     {
       "agent": "pr-follow-up-check",
       "timestamp": "2027-01-01T13:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running PR Follow-up Check...",
-      "details": null
+      "duration_seconds": 91.6,
+      "status": "success",
+      "summary": "I didn't send a message today. Nine PRs are stuck waiting on a fix, and Amaury has already been told about every one of them.",
+      "details": null,
+      "cost_usd": 0.6944177999999999,
+      "total_tokens": 2320
     },
     {
       "agent": "pr-reviewer",
