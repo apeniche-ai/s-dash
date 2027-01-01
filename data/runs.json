@@ -164,6 +164,14 @@
   "runs": [
     {
       "agent": "pr-reviewer",
+      "timestamp": "2027-01-01T22:00:02Z",
+      "duration_seconds": 1.3,
+      "status": "success",
+      "summary": "No PRs to review — 50 open, all skipped (labeled/draft)",
+      "details": null
+    },
+    {
+      "agent": "pr-reviewer",
       "timestamp": "2027-01-01T21:30:02Z",
       "duration_seconds": 1.4,
       "status": "success",
@@ -4789,16 +4797,6 @@
       "details": null,
       "cost_usd": 0.493946,
       "total_tokens": 312
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-19T14:00:01Z",
-      "duration_seconds": 115.7,
-      "status": "success",
-      "summary": "I sent nothing this try (9 AM, try 3 of 4), because nothing rated Strong. The noon try will send the best idea of the day.",
-      "details": null,
-      "cost_usd": 1.332528,
-      "total_tokens": 7948
     }
   ]
 }
