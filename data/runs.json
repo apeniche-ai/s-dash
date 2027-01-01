@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-research-(overnight)",
+      "timestamp": "2027-01-01T07:00:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Research (overnight)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-research-loop",
       "timestamp": "2027-01-01T03:00:00Z",
       "duration_seconds": 23.9,
@@ -4807,16 +4815,6 @@
       "details": null,
       "cost_usd": 1.6170284000000001,
       "total_tokens": 11119
-    },
-    {
-      "agent": "pr-follow-up-check",
-      "timestamp": "2026-12-18T13:00:00Z",
-      "duration_seconds": 87.4,
-      "status": "success",
-      "summary": "I didn't send anything today because no PR is newly stuck.",
-      "details": null,
-      "cost_usd": 0.6951278000000002,
-      "total_tokens": 2284
     }
   ]
 }
