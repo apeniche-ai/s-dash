@@ -165,10 +165,12 @@
     {
       "agent": "opportunity-scout-research-(overnight)",
       "timestamp": "2027-01-01T07:00:00Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Opportunity Scout Research (overnight)...",
-      "details": null
+      "duration_seconds": 116.1,
+      "status": "success",
+      "summary": "silent: I checked VC scout programs and Proxify and none of them work. Scout programs either have no open applications (0 of 258 on the main directory), run full-time (16VC), or pay only in a share of",
+      "details": null,
+      "cost_usd": 1.2454070000000002,
+      "total_tokens": 5693
     },
     {
       "agent": "passive-income-research-loop",
