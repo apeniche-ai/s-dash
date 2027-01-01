@@ -165,10 +165,12 @@
     {
       "agent": "performance-check-in-(fri)",
       "timestamp": "2027-01-01T13:15:19Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Performance Check-in (Fri)...",
-      "details": null
+      "duration_seconds": 63.2,
+      "status": "success",
+      "summary": "I sent Amaury a short New Year's note on the coaching channel, and Telegram confirmed it arrived.",
+      "details": null,
+      "cost_usd": 0.8013298000000001,
+      "total_tokens": 2922
     },
     {
       "agent": "daily-todo-digest",
