@@ -165,10 +165,12 @@
     {
       "agent": "slack-watch",
       "timestamp": "2027-01-01T23:30:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Slack Watch...",
-      "details": null
+      "duration_seconds": 24.7,
+      "status": "success",
+      "summary": "silent",
+      "details": null,
+      "cost_usd": 0.2422452,
+      "total_tokens": 206
     },
     {
       "agent": "passive-income-research-loop",
