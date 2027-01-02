@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2027-01-02T17:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 75.5,
+      "status": "success",
+      "summary": "I sent today's idea, rated Worth a look, and Telegram confirmed it arrived: a Spanish website that helps Latin American engineers negotiate a job offer from a US company, at about $39 per offer. None ",
+      "details": null,
+      "cost_usd": 0.8665748000000001,
+      "total_tokens": 3589
     },
     {
       "agent": "system-health-audit",
