@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "opportunity-scout-delivery-(morning)",
+      "timestamp": "2027-01-02T14:30:00Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Opportunity Scout Delivery (morning)...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2027-01-02T14:00:00Z",
       "duration_seconds": 143.3,
@@ -4785,16 +4793,6 @@
       "details": null,
       "cost_usd": 0.5716742,
       "total_tokens": 372
-    },
-    {
-      "agent": "passive-income-discovery-scan",
-      "timestamp": "2026-12-20T11:00:00Z",
-      "duration_seconds": 140.5,
-      "status": "success",
-      "summary": "This was try 2 (6 AM), and it didn't find a Strong idea, so nothing went to Amaury. I saved the best find for the next tries. It's only a Long shot: an app that alerts small Colombian contractors to m",
-      "details": null,
-      "cost_usd": 1.1129980000000002,
-      "total_tokens": 6938
     }
   ]
 }
