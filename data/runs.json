@@ -165,10 +165,12 @@
     {
       "agent": "system-health-audit",
       "timestamp": "2027-01-02T15:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running System Health Audit...",
-      "details": null
+      "duration_seconds": 30.5,
+      "status": "success",
+      "summary": "Nothing is broken or degraded, so I sent no Telegram message. I created no new suggestions, because the one real issue already has an open one.",
+      "details": null,
+      "cost_usd": 0.39266740000000006,
+      "total_tokens": 2402
     },
     {
       "agent": "opportunity-scout-delivery-(morning)",
