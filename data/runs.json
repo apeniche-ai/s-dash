@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-discovery-scan",
+      "timestamp": "2027-01-02T17:00:01Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Discovery Scan...",
+      "details": null
+    },
+    {
       "agent": "system-health-audit",
       "timestamp": "2027-01-02T15:00:01Z",
       "duration_seconds": 30.5,
@@ -4785,16 +4793,6 @@
       "details": null,
       "cost_usd": 1.2701254,
       "total_tokens": 8530
-    },
-    {
-      "agent": "side-income-delivery-(morning)",
-      "timestamp": "2026-12-20T14:00:01Z",
-      "duration_seconds": 20.4,
-      "status": "success",
-      "summary": "nothing-queued",
-      "details": null,
-      "cost_usd": 0.3863532,
-      "total_tokens": 292
     }
   ]
 }
