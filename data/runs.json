@@ -165,10 +165,12 @@
     {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2027-01-02T11:00:01Z",
-      "duration_seconds": null,
-      "status": "running",
-      "summary": "Running Passive Income Discovery Scan...",
-      "details": null
+      "duration_seconds": 124.8,
+      "status": "success",
+      "summary": "This was the 6 AM try. It found nothing Strong, so I sent Amaury nothing. I saved the best find for the later tries: a Spanish AI tool (around $29–49 per offer) that helps Latin American professionals",
+      "details": null,
+      "cost_usd": 1.1614276000000001,
+      "total_tokens": 6210
     },
     {
       "agent": "passive-income-discovery-scan",
