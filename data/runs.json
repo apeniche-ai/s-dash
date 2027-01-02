@@ -163,6 +163,14 @@
   },
   "runs": [
     {
+      "agent": "passive-income-research-loop",
+      "timestamp": "2027-01-02T11:02:05Z",
+      "duration_seconds": null,
+      "status": "running",
+      "summary": "Running Passive Income Research Loop...",
+      "details": null
+    },
+    {
       "agent": "passive-income-discovery-scan",
       "timestamp": "2027-01-02T11:00:01Z",
       "duration_seconds": 124.8,
@@ -4785,16 +4793,6 @@
       "details": null,
       "cost_usd": 1.6604511999999998,
       "total_tokens": 9989
-    },
-    {
-      "agent": "opportunity-scout-research-(overnight)",
-      "timestamp": "2026-12-20T07:00:00Z",
-      "duration_seconds": 149.0,
-      "status": "success",
-      "summary": "silent: the best new find was G2i, which pays engineers to judge Claude Code and Codex output, but it caps Latin American contractors at $150/hr and asks for 10–20 hours a week, so it misses his rate ",
-      "details": null,
-      "cost_usd": 1.5791206000000002,
-      "total_tokens": 6567
     }
   ]
 }
